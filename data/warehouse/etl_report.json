@@ -1,0 +1,21 @@
+{
+  "run_date": "2026-06-05T12:25:19.616508",
+  "status": "SUCCESS",
+  "tables": {
+    "dim_temps": 1837,
+    "dim_client": 1000,
+    "dim_segment": 4,
+    "dim_ville": 10,
+    "dim_motif": 12,
+    "dim_service": 2033,
+    "fact_churn": 1422,
+    "v_kpi_globaux": 1,
+    "v_churn_par_segment": 3,
+    "v_churn_par_motif": 12,
+    "v_tendance_mensuelle": 56,
+    "v_satisfaction_vs_churn": 4,
+    "v_churn_par_ville": 10,
+    "v_clients_a_risque": 200
+  },
+  "total_rows": 6604
+}

@@ -1,0 +1,93 @@
+[2026-06-05 12:23:20] [INFO] ============================================================
+[2026-06-05 12:23:20] [INFO]    TUNISIE TELECOM -- PIPELINE ETL CHURN
+[2026-06-05 12:23:20] [INFO]    Demarrage : 2026-06-05 12:23:20
+[2026-06-05 12:23:20] [INFO] ============================================================
+[2026-06-05 12:23:20] [INFO] === PHASE EXTRACTION ===
+[2026-06-05 12:23:20] [INFO]   Extrait  [clients] : 1,000 lignes, 14 colonnes
+[2026-06-05 12:23:20] [INFO]   Extrait  [churn] : 211 lignes, 6 colonnes
+[2026-06-05 12:23:20] [INFO]   Extrait  [services] : 2,033 lignes, 11 colonnes
+[2026-06-05 12:23:20] [INFO]   Extrait  [paiements] : 8,626 lignes, 6 colonnes
+[2026-06-05 12:23:20] [INFO]   Extrait  [support] : 2,964 lignes, 7 colonnes
+[2026-06-05 12:23:21] [INFO]   Extrait  [equipements] : 1,494 lignes, 5 colonnes
+[2026-06-05 12:23:21] [INFO]   Extrait  [campagnes] : 1,534 lignes, 7 colonnes
+[2026-06-05 12:23:21] [INFO]   Total extrait : 17,862 lignes sur 7 tables
+[2026-06-05 12:23:21] [INFO] === PHASE TRANSFORMATION ===
+[2026-06-05 12:23:21] [INFO]   Building Dim_Client...
+[2026-06-05 12:23:21] [INFO]   Building Dim_Service...
+[2026-06-05 12:23:21] [INFO]   Building Dim_Temps...
+[2026-06-05 12:23:21] [INFO]   Building Dim_Motif...
+[2026-06-05 12:23:21] [INFO]   Building Dim_Ville...
+[2026-06-05 12:23:21] [INFO]   Building Dim_Segment...
+[2026-06-05 12:23:21] [INFO]   Building Fact_Churn...
+[2026-06-05 12:25:17] [INFO] ============================================================
+[2026-06-05 12:25:17] [INFO]    TUNISIE TELECOM -- PIPELINE ETL CHURN
+[2026-06-05 12:25:17] [INFO]    Demarrage : 2026-06-05 12:25:17
+[2026-06-05 12:25:17] [INFO] ============================================================
+[2026-06-05 12:25:17] [INFO] === PHASE EXTRACTION ===
+[2026-06-05 12:25:17] [INFO]   Extrait  [clients] : 1,000 lignes, 14 colonnes
+[2026-06-05 12:25:17] [INFO]   Extrait  [churn] : 211 lignes, 6 colonnes
+[2026-06-05 12:25:17] [INFO]   Extrait  [services] : 2,033 lignes, 11 colonnes
+[2026-06-05 12:25:17] [INFO]   Extrait  [paiements] : 8,626 lignes, 6 colonnes
+[2026-06-05 12:25:17] [INFO]   Extrait  [support] : 2,964 lignes, 7 colonnes
+[2026-06-05 12:25:17] [INFO]   Extrait  [equipements] : 1,494 lignes, 5 colonnes
+[2026-06-05 12:25:17] [INFO]   Extrait  [campagnes] : 1,534 lignes, 7 colonnes
+[2026-06-05 12:25:17] [INFO]   Total extrait : 17,862 lignes sur 7 tables
+[2026-06-05 12:25:17] [INFO] === PHASE TRANSFORMATION ===
+[2026-06-05 12:25:17] [INFO]   Building Dim_Client...
+[2026-06-05 12:25:17] [INFO]   Building Dim_Service...
+[2026-06-05 12:25:17] [INFO]   Building Dim_Temps...
+[2026-06-05 12:25:17] [INFO]   Building Dim_Motif...
+[2026-06-05 12:25:17] [INFO]   Building Dim_Ville...
+[2026-06-05 12:25:17] [INFO]   Building Dim_Segment...
+[2026-06-05 12:25:17] [INFO]   Building Fact_Churn...
+[2026-06-05 12:25:18] [INFO]   Transforme [dim_client] : 1,000 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [dim_service] : 2,033 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [dim_temps] : 1,837 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [dim_motif] : 12 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [dim_ville] : 10 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [dim_segment] : 4 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [fact_churn] : 1,422 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [v_kpi_globaux] : 1 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [v_churn_par_segment] : 3 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [v_churn_par_motif] : 12 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [v_tendance_mensuelle] : 56 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [v_satisfaction_vs_churn] : 4 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [v_churn_par_ville] : 10 lignes
+[2026-06-05 12:25:18] [INFO]   Transforme [v_clients_a_risque] : 200 lignes
+[2026-06-05 12:25:18] [INFO] === PHASE CHARGEMENT ===
+[2026-06-05 12:25:18] [INFO]   Charge [dim_temps] -> ./data/warehouse/dim_temps.csv (1,837 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [dim_client] -> ./data/warehouse/dim_client.csv (1,000 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [dim_segment] -> ./data/warehouse/dim_segment.csv (4 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [dim_ville] -> ./data/warehouse/dim_ville.csv (10 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [dim_motif] -> ./data/warehouse/dim_motif.csv (12 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [dim_service] -> ./data/warehouse/dim_service.csv (2,033 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [fact_churn] -> ./data/warehouse/fact_churn.csv (1,422 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [v_kpi_globaux] -> ./data/warehouse/v_kpi_globaux.csv (1 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [v_churn_par_segment] -> ./data/warehouse/v_churn_par_segment.csv (3 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [v_churn_par_motif] -> ./data/warehouse/v_churn_par_motif.csv (12 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [v_tendance_mensuelle] -> ./data/warehouse/v_tendance_mensuelle.csv (56 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [v_satisfaction_vs_churn] -> ./data/warehouse/v_satisfaction_vs_churn.csv (4 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [v_churn_par_ville] -> ./data/warehouse/v_churn_par_ville.csv (10 lignes)
+[2026-06-05 12:25:18] [INFO]   Charge [v_clients_a_risque] -> ./data/warehouse/v_clients_a_risque.csv (200 lignes)
+[2026-06-05 12:25:18] [INFO]   Generation du classeur Power BI (Excel multi-feuilles)...
+[2026-06-05 12:25:18] [INFO]     Feuille [Fact_Churn] : 1,422 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Dim_Client] : 1,000 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Dim_Service] : 2,033 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Dim_Temps] : 1,837 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Dim_Segment] : 4 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Dim_Ville] : 10 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Dim_Motif] : 12 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [KPI_Globaux] : 1 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Churn_Par_Segment] : 3 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Churn_Par_Motif] : 12 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Tendance_Mensuelle] : 56 lignes
+[2026-06-05 12:25:18] [INFO]     Feuille [Satisfaction_Churn] : 4 lignes
+[2026-06-05 12:25:19] [INFO]     Feuille [Churn_Par_Ville] : 10 lignes
+[2026-06-05 12:25:19] [INFO]     Feuille [Clients_A_Risque] : 200 lignes
+[2026-06-05 12:25:19] [INFO]   OK Classeur Power BI genere -> ./data/powerbi/tt_churn_powerbi.xlsx
+[2026-06-05 12:25:19] [INFO]   Rapport ETL sauvegarde.
+[2026-06-05 12:25:19] [INFO]   Total charge : 6,604 lignes sur 14 tables
+[2026-06-05 12:25:19] [INFO] 
+  OK Pipeline termine en 2.0s
+[2026-06-05 12:25:19] [INFO]   OK Statut : SUCCESS
+[2026-06-05 12:25:19] [INFO]   OK Classeur Power BI : ./data/powerbi/tt_churn_powerbi.xlsx

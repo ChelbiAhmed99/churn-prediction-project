@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Tunisie Telecom — Dashboard Churn Client</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --tt-red:#E1251B; --tt-red2:#D85A30; --tt-blue:#1a3c6e;
+    --tt-light:#f8f9fa; --sidebar-w:230px;
+    --card-bg:#fff; --text:#1a1a2e; --muted:#6c757d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',sans-serif;}
+  body{display:flex;min-height:100vh;background:var(--tt-light);color:var(--text);}
+
+  /* SIDEBAR */
+  .sidebar{width:var(--sidebar-w);background:var(--tt-blue);color:#fff;
+    display:flex;flex-direction:column;position:fixed;height:100vh;z-index:100;}
+  .sidebar-logo{padding:24px 20px;border-bottom:1px solid rgba(255,255,255,0.15);}
+  .sidebar-logo .brand{font-size:17px;font-weight:700;letter-spacing:.5px;}
+  .sidebar-logo .sub{font-size:11px;opacity:.7;margin-top:2px;}
+  .sidebar-logo .badge{background:var(--tt-red);color:#fff;font-size:10px;
+    padding:2px 8px;border-radius:12px;margin-top:8px;display:inline-block;}
+  .nav-menu{flex:1;padding:16px 0;overflow-y:auto;}
+  .nav-item{display:flex;align-items:center;gap:10px;padding:11px 20px;
+    cursor:pointer;font-size:13px;opacity:.75;transition:.2s;border-left:3px solid transparent;}
+  .nav-item:hover{opacity:1;background:rgba(255,255,255,.08);}
+  .nav-item.active{opacity:1;background:rgba(255,255,255,.12);border-left-color:var(--tt-red);}
+  .nav-icon{font-size:16px;width:20px;text-align:center;}
+  .sidebar-footer{padding:16px 20px;border-top:1px solid rgba(255,255,255,.15);
+    font-size:11px;opacity:.6;}
+
+  /* MAIN */
+  .main{margin-left:var(--sidebar-w);flex:1;padding:24px;max-width:100%;}
+  .page-header{margin-bottom:24px;}
+  .page-header h1{font-size:22px;font-weight:700;color:var(--tt-blue);}
+  .page-header p{font-size:13px;color:var(--muted);margin-top:4px;}
+  .section{display:none;}
+  .section.active{display:block;}
+
+  /* KPI CARDS */
+  .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:24px;}
+  .kpi-card{background:var(--card-bg);border-radius:12px;padding:18px 20px;
+    box-shadow:0 1px 4px rgba(0,0,0,.08);border-left:4px solid #ddd;}
+  .kpi-card.red{border-left-color:var(--tt-red);}
+  .kpi-card.blue{border-left-color:#378ADD;}
+  .kpi-card.green{border-left-color:#1D9E75;}
+  .kpi-card.amber{border-left-color:#BA7517;}
+  .kpi-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px;}
+  .kpi-value{font-size:28px;font-weight:700;color:var(--text);line-height:1;}
+  .kpi-sub{font-size:12px;color:var(--muted);margin-top:5px;}
+
+  /* CHARTS */
+  .charts-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+  .charts-row-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-bottom:16px;}
+  .chart-card{background:var(--card-bg);border-radius:12px;padding:20px;
+    box-shadow:0 1px 4px rgba(0,0,0,.08);}
+  .chart-card-full{background:var(--card-bg);border-radius:12px;padding:20px;
+    box-shadow:0 1px 4px rgba(0,0,0,.08);margin-bottom:16px;}
+  .chart-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:4px;}
+  .chart-sub{font-size:12px;color:var(--muted);margin-bottom:16px;}
+
+  /* TABLE */
+  .data-table{width:100%;border-collapse:collapse;font-size:13px;}
+  .data-table th{background:#f1f5f9;padding:10px 12px;text-align:left;
+    font-weight:600;font-size:11px;text-transform:uppercase;color:var(--muted);
+    border-bottom:1px solid #e9ecef;}
+  .data-table td{padding:10px 12px;border-bottom:1px solid #f1f5f9;}
+  .data-table tr:hover td{background:#fafbfc;}
+  .badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;font-weight:600;}
+  .badge-danger{background:#FCEBEB;color:#A32D2D;}
+  .badge-warning{background:#FAEEDA;color:#854F0B;}
+  .badge-success{background:#EAF3DE;color:#3B6D11;}
+  .badge-info{background:#E6F1FB;color:#185FA5;}
+
+  /* RISK BAR */
+  .risk-bar{height:6px;border-radius:3px;background:#e9ecef;}
+  .risk-fill{height:100%;border-radius:3px;background:var(--tt-red);}
+
+  /* INSIGHT */
+  .insight{background:#fff8f8;border-left:4px solid var(--tt-red);border-radius:0 8px 8px 0;
+    padding:12px 16px;margin-bottom:12px;}
+  .insight strong{color:var(--tt-blue);}
+  .insight p{font-size:13px;color:#444;line-height:1.6;}
+
+  /* LOADER */
+  .loader{display:flex;align-items:center;justify-content:center;height:160px;color:var(--muted);}
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <div class="sidebar-logo">
+    <div class="brand">🔴 Tunisie Telecom</div>
+    <div class="sub">Dashboard Churn BI</div>
+    <span class="badge">1 000 clients</span>
+  </div>
+  <nav class="nav-menu">
+    <div class="nav-item active" onclick="showSection('vue-globale',this)">
+      <span class="nav-icon">📊</span>Vue globale
+    </div>
+    <div class="nav-item" onclick="showSection('segments',this)">
+      <span class="nav-icon">👥</span>Segments
+    </div>
+    <div class="nav-item" onclick="showSection('services',this)">
+      <span class="nav-icon">📱</span>Services & Paiements
+    </div>
+    <div class="nav-item" onclick="showSection('support',this)">
+      <span class="nav-icon">🎧</span>Support Client
+    </div>
+    <div class="nav-item" onclick="showSection('marketing',this)">
+      <span class="nav-icon">📣</span>Marketing
+    </div>
+    <div class="nav-item" onclick="showSection('risque',this)">
+      <span class="nav-icon">⚠️</span>Clients à risque
+    </div>
+  </nav>
+  <div class="sidebar-footer">PFE · Tunisie Telecom · 2025<br/>Analyse Churn Client</div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <!-- VUE GLOBALE -->
+  <div id="vue-globale" class="section active">
+    <div class="page-header">
+      <h1>Vue Globale — Analyse du Churn</h1>
+      <p>Tableau de bord principal · Tunisie Telecom · 1 000 clients analysés</p>
+    </div>
+    <div class="kpi-grid" id="kpi-container">
+      <div class="loader">Chargement des KPIs...</div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <div class="chart-title">Évolution annuelle du churn</div>
+        <div class="chart-sub">Nombre de départs 2020–2024</div>
+        <div style="height:200px"><canvas id="churnAnneeChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Motifs de churn</div>
+        <div class="chart-sub">Répartition des 211 départs</div>
+        <div style="height:200px"><canvas id="motifsChart"></canvas></div>
+      </div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <div class="chart-title">Impact des churns</div>
+        <div class="chart-sub">Conséquences métier</div>
+        <div style="height:200px"><canvas id="impactChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Statut des clients</div>
+        <div class="chart-sub">817 actifs · 183 inactifs</div>
+        <div style="height:200px"><canvas id="statutChart"></canvas></div>
+      </div>
+    </div>
+    <div class="chart-card-full">
+      <div class="chart-title">Insights automatiques</div>
+      <div class="chart-sub">Faits saillants de l'analyse exploratoire</div>
+      <div style="margin-top:12px;">
+        <div class="insight"><p><strong>⚠ Segment VIP le plus à risque :</strong> Taux de churn de 25.5% — paradoxalement, les clients premium sont les plus susceptibles de quitter Tunisie Telecom. Une stratégie de rétention dédiée est impérative.</p></div>
+        <div class="insight"><p><strong>🔧 Problèmes techniques dominants :</strong> 56 churns liés à des problèmes techniques + 55 à la facturation erronée. Ces deux motifs représentent 52.1% des départs totaux.</p></div>
+        <div class="insight"><p><strong>💰 Impact financier estimé :</strong> Avec un revenu moyen de 480 TND par client churné, la perte potentielle totale est estimée à ~101 000 TND.</p></div>
+        <div class="insight"><p><strong>📊 Satisfaction peu discriminante seule :</strong> La satisfaction moyenne des clients churned (3.14) est quasi-identique aux retenus (3.01). Elle doit être croisée avec d'autres variables.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEGMENTS -->
+  <div id="segments" class="section">
+    <div class="page-header">
+      <h1>Analyse par Segment Client</h1>
+      <p>4 segments · Postpayé, Prépayé, Entreprises, VIP</p>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi-card red"><div class="kpi-label">VIP</div><div class="kpi-value">25.5%</div><div class="kpi-sub">66 churns / 259 clients</div></div>
+      <div class="kpi-card amber"><div class="kpi-label">Prépayé</div><div class="kpi-value">22.9%</div><div class="kpi-sub">56 churns / 245 clients</div></div>
+      <div class="kpi-card blue"><div class="kpi-label">Entreprises</div><div class="kpi-value">18.7%</div><div class="kpi-sub">47 churns / 252 clients</div></div>
+      <div class="kpi-card green"><div class="kpi-label">Postpayé</div><div class="kpi-value">17.2%</div><div class="kpi-sub">42 churns / 244 clients</div></div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <div class="chart-title">Taux de churn par segment</div>
+        <div class="chart-sub">Comparaison des 4 segments</div>
+        <div style="height:220px"><canvas id="segmentChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Top 10 villes — clients & churns</div>
+        <div class="chart-sub">Distribution géographique</div>
+        <div style="height:220px"><canvas id="villesChart"></canvas></div>
+      </div>
+    </div>
+    <div class="chart-card-full">
+      <div class="chart-title">Tableau récapitulatif par segment</div>
+      <div class="chart-sub">Analyse détaillée · population, churn, risque</div>
+      <table class="data-table" style="margin-top:12px">
+        <thead><tr><th>Segment</th><th>Total</th><th>Churns</th><th>Taux</th><th>Risque</th><th>Priorité retention</th></tr></thead>
+        <tbody>
+          <tr><td><strong>VIP</strong></td><td>259</td><td>66</td><td>25.5%</td><td><span class="badge badge-danger">Élevé</span></td><td><div class="risk-bar"><div class="risk-fill" style="width:100%"></div></div></td></tr>
+          <tr><td><strong>Prépayé</strong></td><td>245</td><td>56</td><td>22.9%</td><td><span class="badge badge-danger">Élevé</span></td><td><div class="risk-bar"><div class="risk-fill" style="width:85%"></div></div></td></tr>
+          <tr><td><strong>Entreprises</strong></td><td>252</td><td>47</td><td>18.7%</td><td><span class="badge badge-warning">Moyen</span></td><td><div class="risk-bar"><div class="risk-fill" style="width:65%"></div></div></td></tr>
+          <tr><td><strong>Postpayé</strong></td><td>244</td><td>42</td><td>17.2%</td><td><span class="badge badge-success">Faible</span></td><td><div class="risk-bar"><div class="risk-fill" style="width:55%"></div></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- SERVICES & PAIEMENTS -->
+  <div id="services" class="section">
+    <div class="page-header">
+      <h1>Services & Paiements</h1>
+      <p>2 033 services · 8 626 transactions · 473 000 TND de revenus</p>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi-card blue"><div class="kpi-label">Services souscrits</div><div class="kpi-value">2 033</div><div class="kpi-sub">Moy. 2 par client</div></div>
+      <div class="kpi-card green"><div class="kpi-label">Revenus totaux</div><div class="kpi-value">473K</div><div class="kpi-sub">TND générés</div></div>
+      <div class="kpi-card amber"><div class="kpi-label">Paiement moyen</div><div class="kpi-value">54.9</div><div class="kpi-sub">TND par transaction</div></div>
+      <div class="kpi-card red"><div class="kpi-label">Équipements</div><div class="kpi-value">1 494</div><div class="kpi-sub">Livrés aux clients</div></div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <div class="chart-title">Types de services souscrits</div>
+        <div class="chart-sub">Répartition des 2 033 souscriptions</div>
+        <div style="height:220px"><canvas id="servicesChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Modes de paiement</div>
+        <div class="chart-sub">8 626 transactions analysées</div>
+        <div style="height:220px"><canvas id="paiementsChart"></canvas></div>
+      </div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <div class="chart-title">États des équipements</div>
+        <div class="chart-sub">1 494 équipements recensés</div>
+        <div style="height:200px"><canvas id="equipChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Revenus par type de service (TND)</div>
+        <div class="chart-sub">Facturation mensuelle cumulée</div>
+        <div style="height:200px"><canvas id="revSvcChart"></canvas></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPORT -->
+  <div id="support" class="section">
+    <div class="page-header">
+      <h1>Support Client</h1>
+      <p>2 964 interactions · 3 canaux · Notes 1–5</p>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi-card blue"><div class="kpi-label">Interactions totales</div><div class="kpi-value">2 964</div><div class="kpi-sub">3 canaux couverts</div></div>
+      <div class="kpi-card amber"><div class="kpi-label">Satisfaction (churned)</div><div class="kpi-value">3.14</div><div class="kpi-sub">sur 5 · clients partis</div></div>
+      <div class="kpi-card green"><div class="kpi-label">Satisfaction (retenus)</div><div class="kpi-value">3.01</div><div class="kpi-sub">sur 5 · clients actifs</div></div>
+      <div class="kpi-card red"><div class="kpi-label">Notes critiques (≤2)</div><div class="kpi-value">1 125</div><div class="kpi-sub">notes 1 ou 2 sur 5</div></div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <div class="chart-title">Distribution des notes de satisfaction</div>
+        <div class="chart-sub">2 964 évaluations clients</div>
+        <div style="height:220px"><canvas id="satChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Canaux de support</div>
+        <div class="chart-sub">Répartition équilibrée sur 3 canaux</div>
+        <div style="height:220px"><canvas id="canauxChart"></canvas></div>
+      </div>
+    </div>
+    <div class="chart-card-full">
+      <div class="chart-title">Problèmes les plus signalés</div>
+      <div class="chart-sub">Top problèmes — toutes interactions confondues</div>
+      <table class="data-table" style="margin-top:12px">
+        <thead><tr><th>Problème</th><th>Occurrences</th><th>Part</th><th>Lien churn</th></tr></thead>
+        <tbody>
+          <tr><td>Problème de couverture</td><td>765</td><td>25.8%</td><td><span class="badge badge-danger">Fort</span></td></tr>
+          <tr><td>Problème technique</td><td>746</td><td>25.2%</td><td><span class="badge badge-danger">Fort</span></td></tr>
+          <tr><td>Facturation erronée</td><td>728</td><td>24.6%</td><td><span class="badge badge-danger">Fort</span></td></tr>
+          <tr><td>Service client insatisfaisant</td><td>725</td><td>24.5%</td><td><span class="badge badge-warning">Moyen</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- MARKETING -->
+  <div id="marketing" class="section">
+    <div class="page-header">
+      <h1>Campagnes Marketing</h1>
+      <p>1 534 campagnes · 4 types d'offres · Taux de réponse : 49.1%</p>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi-card blue"><div class="kpi-label">Campagnes lancées</div><div class="kpi-value">1 534</div><div class="kpi-sub">4 types d'offres</div></div>
+      <div class="kpi-card green"><div class="kpi-label">Offres acceptées</div><div class="kpi-value">753</div><div class="kpi-sub">49.1% de réponse</div></div>
+      <div class="kpi-card red"><div class="kpi-label">Refus</div><div class="kpi-value">781</div><div class="kpi-sub">50.9% non intéressés</div></div>
+      <div class="kpi-card amber"><div class="kpi-label">Meilleure offre</div><div class="kpi-value" style="font-size:16px">Bonus data</div><div class="kpi-sub">400 campagnes</div></div>
+    </div>
+    <div class="charts-row">
+      <div class="chart-card">
+        <div class="chart-title">Réponses aux campagnes</div>
+        <div class="chart-sub">753 acceptées vs 781 refusées</div>
+        <div style="height:220px"><canvas id="repChart"></canvas></div>
+      </div>
+      <div class="chart-card">
+        <div class="chart-title">Types d'offres promotionnelles</div>
+        <div class="chart-sub">Distribution des 4 types</div>
+        <div style="height:220px"><canvas id="offresChart"></canvas></div>
+      </div>
+    </div>
+    <div class="chart-card-full">
+      <div class="chart-title">Taux d'acceptation par segment</div>
+      <div class="chart-sub">Performance des campagnes selon le type de client</div>
+      <table class="data-table" style="margin-top:12px">
+        <thead><tr><th>Segment</th><th>Campagnes</th><th>Acceptées</th><th>Taux</th><th>Efficacité</th></tr></thead>
+        <tbody>
+          <tr><td>Entreprises</td><td>415</td><td>198</td><td>47.7%</td><td><span class="badge badge-success">Bonne</span></td></tr>
+          <tr><td>VIP</td><td>378</td><td>193</td><td>51.1%</td><td><span class="badge badge-success">Bonne</span></td></tr>
+          <tr><td>Postpayé</td><td>368</td><td>189</td><td>51.4%</td><td><span class="badge badge-success">Bonne</span></td></tr>
+          <tr><td>Prépayé</td><td>373</td><td>173</td><td>46.4%</td><td><span class="badge badge-warning">Moyenne</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- CLIENTS À RISQUE -->
+  <div id="risque" class="section">
+    <div class="page-header">
+      <h1>Clients Actifs à Risque</h1>
+      <p>Score de risque calculé · Clients non churned priorisés pour la rétention</p>
+    </div>
+    <div class="kpi-grid">
+      <div class="kpi-card red"><div class="kpi-label">Score risque max</div><div class="kpi-value">6/6</div><div class="kpi-sub">3 critères pondérés</div></div>
+      <div class="kpi-card amber"><div class="kpi-label">Clients score ≥ 4</div><div class="kpi-value">~120</div><div class="kpi-sub">Action urgente requise</div></div>
+      <div class="kpi-card blue"><div class="kpi-label">Critères évalués</div><div class="kpi-value">5</div><div class="kpi-sub">Satisfaction, segment, svc...</div></div>
+      <div class="kpi-card green"><div class="kpi-label">Économie potentielle</div><div class="kpi-value">~57K</div><div class="kpi-sub">TND si 50% rétention</div></div>
+    </div>
+    <div class="chart-card-full">
+      <div class="chart-title">Top 20 clients actifs à risque de churn</div>
+      <div class="chart-sub">Scoring basé sur : segment (VIP/Prépayé), satisfaction &lt; 2.5, services interrompus</div>
+      <div id="risk-table-container" style="margin-top:12px">
+        <div class="loader">Calcul du scoring en cours...</div>
+      </div>
+    </div>
+    <div class="insight" style="margin-top:16px">
+      <p><strong>Méthodologie du score de risque :</strong> Score = (Satisfaction &lt; 2.5 → +3 pts) + (Service interrompu → +2 pts) + (Segment VIP ou Prépayé → +1 pt). Maximum = 6. Les clients avec score ≥ 4 sont en zone rouge et doivent recevoir une offre de rétention en priorité.</p>
+    </div>
+  </div>
+
+</div><!-- /main -->
+
+<script>
+const RED='#E1251B',RED2='#D85A30',BLUE='#378ADD',TEAL='#1D9E75',AMBER='#BA7517',GREEN='#639922',GRAY='#888780';
+const NAVY='#1a3c6e';
+
+// ─── Navigation ───
+function showSection(id, el) {
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  if(el) el.classList.add('active');
+}
+
+// ─── API fetch helper ───
+async function fetchAPI(endpoint) {
+  const r = await fetch('/api/' + endpoint);
+  return r.json();
+}
+
+// ─── KPIs Globaux ───
+async function loadKPIs() {
+  const d = await fetchAPI('kpis');
+  document.getElementById('kpi-container').innerHTML = `
+    <div class="kpi-card red"><div class="kpi-label">Taux de churn</div><div class="kpi-value">${d.taux_churn}%</div><div class="kpi-sub">${d.total_churnes} clients perdus</div></div>
+    <div class="kpi-card blue"><div class="kpi-label">Total clients</div><div class="kpi-value">${d.total_clients.toLocaleString()}</div><div class="kpi-sub">${d.total_clients - d.total_churnes} actifs actuellement</div></div>
+    <div class="kpi-card green"><div class="kpi-label">Revenus totaux</div><div class="kpi-value">${(d.revenu_total/1000).toFixed(0)}K</div><div class="kpi-sub">TND · ${d.nb_paiements.toLocaleString()} transactions</div></div>
+    <div class="kpi-card amber"><div class="kpi-label">Satisfaction moy.</div><div class="kpi-value">${d.satisfaction_moy}/5</div><div class="kpi-sub">${d.nb_interactions.toLocaleString()} interactions</div></div>
+  `;
+}
+
+// ─── Chart helpers ───
+function mkChart(id, type, labels, data, colors, opts={}) {
+  const ctx = document.getElementById(id);
+  if(!ctx) return;
+  return new Chart(ctx, {
+    type, data: { labels, datasets: [{ data, backgroundColor: colors, borderWidth: 2, borderColor:'transparent', borderRadius: type==='bar'?4:0 }] },
+    options: { responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}}, ...opts }
+  });
+}
+
+// ─── Vue Globale Charts ───
+async function loadGlobalCharts() {
+  const [annee, motifs, impact, statuts] = await Promise.all([
+    fetchAPI('churn/par-annee'), fetchAPI('churn/par-motif'),
+    fetchAPI('churn/impact'),    fetchAPI('clients/statuts')
+  ]);
+
+  mkChart('churnAnneeChart','bar',
+    annee.map(r=>r.annee), annee.map(r=>r.count),
+    annee.map(r=>r.count===49?RED:GRAY),
+    {scales:{x:{grid:{display:false}},y:{beginAtZero:true}}}
+  );
+  mkChart('motifsChart','doughnut',
+    motifs.map(r=>r.motif.replace('Problème','Prob.')),
+    motifs.map(r=>r.count),
+    [RED,RED2,'#F09595','#FAEEDA']
+  );
+  mkChart('impactChart','bar',
+    impact.map(r=>r.impact), impact.map(r=>r.count),
+    [RED,RED2,'#F09595'],
+    {indexAxis:'y',scales:{x:{grid:{color:'rgba(0,0,0,.05)'}},y:{grid:{display:false}}}}
+  );
+  mkChart('statutChart','doughnut',
+    statuts.map(r=>r.statut), statuts.map(r=>r.count),
+    [TEAL,RED]
+  );
+}
+
+// ─── Segments Chart ───
+async function loadSegmentCharts() {
+  const [segs, villes] = await Promise.all([
+    fetchAPI('churn/par-segment'), fetchAPI('clients/villes')
+  ]);
+  mkChart('segmentChart','bar',
+    segs.map(r=>r.segment), segs.map(r=>r.taux),
+    [RED,RED2,AMBER,TEAL],
+    {scales:{y:{max:30,ticks:{callback:v=>v+'%'}},x:{grid:{display:false}}}}
+  );
+  mkChart('villesChart','bar',
+    villes.map(r=>r.ville), villes.map(r=>r.count),
+    BLUE,
+    {indexAxis:'y',scales:{x:{grid:{color:'rgba(0,0,0,.05)'}},y:{grid:{display:false},ticks:{font:{size:10}}}}}
+  );
+}
+
+// ─── Services Charts ───
+async function loadServicesCharts() {
+  const [svc, pay, eq] = await Promise.all([
+    fetchAPI('services/types'), fetchAPI('paiements/modes'), fetchAPI('equipements/etats')
+  ]);
+  mkChart('servicesChart','doughnut',
+    svc.map(r=>r.type), svc.map(r=>r.count),
+    [BLUE,TEAL,GREEN,AMBER]
+  );
+  mkChart('paiementsChart','doughnut',
+    pay.map(r=>r.mode), pay.map(r=>r.count),
+    [BLUE,TEAL,AMBER]
+  );
+  mkChart('equipChart','bar',
+    eq.map(r=>r.etat), eq.map(r=>r.count),
+    [GREEN,AMBER,RED],
+    {scales:{x:{grid:{display:false}},y:{beginAtZero:true}}}
+  );
+  mkChart('revSvcChart','bar',
+    ['Mobile','TV','Internet Fixe','Serv. Financiers'],
+    [27479,28686,27446,26336],
+    [BLUE,TEAL,GREEN,AMBER],
+    {scales:{x:{grid:{display:false}},y:{ticks:{callback:v=>v.toLocaleString()+' TND'}}}}
+  );
+}
+
+// ─── Support Charts ───
+async function loadSupportCharts() {
+  const [sat, canaux] = await Promise.all([
+    fetchAPI('support/satisfaction'), fetchAPI('support/canaux')
+  ]);
+  mkChart('satChart','bar',
+    sat.map(r=>r.note+' ★'), sat.map(r=>r.count),
+    [RED,RED2,AMBER,TEAL,GREEN],
+    {scales:{x:{grid:{display:false}},y:{beginAtZero:true}}}
+  );
+  mkChart('canauxChart','doughnut',
+    canaux.map(r=>r.canal), canaux.map(r=>r.count),
+    [BLUE,TEAL,AMBER]
+  );
+}
+
+// ─── Marketing Charts ───
+async function loadMarketingCharts() {
+  const [rep, offres] = await Promise.all([
+    fetchAPI('marketing/reponses'), fetchAPI('marketing/offres')
+  ]);
+  mkChart('repChart','doughnut',
+    rep.map(r=>r.reponse), rep.map(r=>r.count),
+    [TEAL,RED]
+  );
+  mkChart('offresChart','bar',
+    offres.map(r=>r.offre.replace('sur le prix','prix')),
+    offres.map(r=>r.count),
+    [BLUE,TEAL,GREEN,RED],
+    {scales:{x:{grid:{display:false},ticks:{font:{size:10}}},y:{beginAtZero:true}}}
+  );
+}
+
+// ─── Risk Table ───
+async function loadRiskTable() {
+  const clients = await fetchAPI('clients/risque');
+  const rows = clients.map(c=>`
+    <tr>
+      <td><strong>${c.Client_ID}</strong></td>
+      <td><span class="badge ${c.Segment_Client==='VIP'?'badge-danger':'badge-info'}">${c.Segment_Client}</span></td>
+      <td>${c.Ville_Client}</td>
+      <td>${c.revenu.toFixed(0)} TND</td>
+      <td>${c.satisfaction.toFixed(1)}/5</td>
+      <td>${c.svc_interrompus}</td>
+      <td><span class="badge ${c.score_risque>=4?'badge-danger':c.score_risque>=2?'badge-warning':'badge-success'}">${c.score_risque}/6</span></td>
+    </tr>
+  `).join('');
+  document.getElementById('risk-table-container').innerHTML = `
+    <table class="data-table">
+      <thead><tr><th>Client ID</th><th>Segment</th><th>Ville</th><th>Revenu</th><th>Satisfaction</th><th>Svc interrompus</th><th>Score risque</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+  `;
+}
+
+// ─── Init ───
+loadKPIs();
+loadGlobalCharts();
+loadSegmentCharts();
+loadServicesCharts();
+loadSupportCharts();
+loadMarketingCharts();
+loadRiskTable();
+</script>
+</body>
+</html>

@@ -1,0 +1,2034 @@
+﻿Service_ID,Client_ID,Type_Service,Detail_Service,Facture_Mensuelle,Utilisation_Mensuelle,Service_Interrompu,Date_Souscription,Type_Consommation
+S6453,1,Mobile,Internet 100Mbps,41.27,661,1,2020-09-13,SMS
+S5331,1,Services Financiers,Internet 100Mbps,46.79,102,0,2023-01-19,SMS
+S2252,2,Tv,Internet 100Mbps,10.96,477,1,2020-07-01,Data
+S7300,3,Mobile,Service Bancaire,89.25,988,1,2021-10-26,Appels vocaux
+S2417,3,Services Financiers,Forfait 4G 20Go,63.64,101,0,2021-06-02,Data
+S6593,3,Internet Fixe,Forfait 4G 20Go,87.62,648,1,2024-05-08,Data
+S8967,4,Internet Fixe,Forfait 4G 20Go,95.68,824,0,2023-10-31,Data
+S7345,4,Tv,Service Bancaire,19.69,241,0,2024-09-14,Data
+S1483,5,Services Financiers,Service Bancaire,37.44,807,1,2022-02-27,SMS
+S8501,5,Services Financiers,Service Bancaire,93.66,545,0,2021-12-07,TV
+S9786,5,Services Financiers,Forfait 4G 20Go,44.77,329,1,2022-10-06,Data
+S1939,6,Mobile,Forfait 4G 20Go,55.06,67,1,2023-08-02,Appels vocaux
+S3248,6,Mobile,Service Bancaire,28.35,461,0,2021-07-17,Appels vocaux
+S8572,7,Mobile,Forfait 4G 20Go,94.0,165,0,2023-06-13,TV
+S9594,8,Tv,Internet 100Mbps,50.45,246,1,2023-01-06,TV
+S3512,8,Tv,Forfait 4G 20Go,15.51,292,1,2020-01-24,Appels vocaux
+S7254,8,Internet Fixe,Tv Payante,34.11,660,0,2021-06-19,Data
+S5216,9,Internet Fixe,Internet 100Mbps,30.07,650,0,2024-11-23,Data
+S5357,10,Mobile,Internet 100Mbps,99.91,179,0,2022-11-22,TV
+S4630,10,Mobile,Service Bancaire,58.77,527,0,2024-12-13,SMS
+S6432,11,Tv,Service Bancaire,61.97,349,0,2024-08-26,Appels vocaux
+S9146,11,Services Financiers,Forfait 4G 20Go,44.14,968,1,2020-10-03,TV
+S1486,12,Tv,Tv Payante,23.03,504,1,2024-07-29,TV
+S9249,12,Mobile,Service Bancaire,60.66,410,1,2023-02-02,Data
+S7990,13,Services Financiers,Forfait 4G 20Go,59.42,328,0,2020-02-22,SMS
+S5916,14,Services Financiers,Forfait 4G 20Go,73.53,1,0,2022-02-10,TV
+S9955,14,Services Financiers,Service Bancaire,77.18,346,0,2023-05-23,TV
+S7682,15,Tv,Internet 100Mbps,47.45,310,0,2022-02-14,Data
+S9888,15,Tv,Tv Payante,90.06,124,1,2024-06-14,SMS
+S5454,16,Tv,Internet 100Mbps,46.07,130,1,2020-11-07,SMS
+S2679,16,Services Financiers,Tv Payante,14.9,329,1,2020-01-24,Data
+S4671,17,Tv,Tv Payante,99.38,243,0,2024-08-02,TV
+S6541,17,Services Financiers,Forfait 4G 20Go,37.87,239,0,2022-12-06,Appels vocaux
+S5759,18,Services Financiers,Internet 100Mbps,71.85,774,1,2022-09-19,TV
+S1297,19,Tv,Service Bancaire,63.76,420,0,2021-05-27,TV
+S8955,19,Internet Fixe,Internet 100Mbps,25.84,422,0,2020-01-03,Data
+S2196,19,Tv,Service Bancaire,86.97,236,0,2021-08-16,Appels vocaux
+S7444,20,Tv,Forfait 4G 20Go,93.68,693,0,2024-02-21,Data
+S8182,20,Tv,Internet 100Mbps,29.92,482,1,2023-01-03,Data
+S6751,20,Services Financiers,Service Bancaire,15.3,352,0,2022-10-03,Appels vocaux
+S9787,21,Services Financiers,Forfait 4G 20Go,43.83,989,1,2020-07-24,Appels vocaux
+S8496,22,Mobile,Tv Payante,22.76,187,1,2020-07-20,Appels vocaux
+S1536,23,Tv,Service Bancaire,23.2,634,0,2022-08-02,Data
+S4155,23,Services Financiers,Tv Payante,89.83,103,0,2021-06-22,Appels vocaux
+S9888,24,Mobile,Internet 100Mbps,36.61,877,0,2021-07-05,Appels vocaux
+S3528,24,Mobile,Tv Payante,94.48,541,0,2024-08-07,SMS
+S6232,25,Tv,Tv Payante,99.43,996,1,2022-09-30,SMS
+S2171,26,Internet Fixe,Forfait 4G 20Go,63.42,99,0,2020-03-11,SMS
+S5144,26,Services Financiers,Internet 100Mbps,35.52,753,0,2021-09-17,TV
+S3755,27,Internet Fixe,Service Bancaire,11.43,712,1,2021-09-21,Data
+S4093,28,Mobile,Internet 100Mbps,64.48,174,1,2024-02-05,Data
+S2748,28,Services Financiers,Forfait 4G 20Go,24.28,287,0,2022-05-04,Data
+S6044,29,Mobile,Service Bancaire,89.17,223,0,2021-02-26,Appels vocaux
+S9015,29,Tv,Forfait 4G 20Go,37.34,777,0,2022-12-07,Data
+S4009,30,Services Financiers,Tv Payante,15.46,346,0,2021-05-23,Data
+S2835,31,Tv,Tv Payante,55.8,800,0,2023-11-06,Data
+S6103,31,Internet Fixe,Service Bancaire,90.61,34,0,2020-04-24,TV
+S2884,32,Services Financiers,Internet 100Mbps,62.8,101,0,2020-10-31,Data
+S8425,32,Internet Fixe,Tv Payante,46.41,974,0,2021-10-16,TV
+S8834,33,Internet Fixe,Tv Payante,30.29,11,1,2022-03-18,SMS
+S7553,33,Tv,Forfait 4G 20Go,98.96,406,1,2020-07-16,Appels vocaux
+S7405,33,Tv,Internet 100Mbps,95.75,687,1,2023-05-20,Appels vocaux
+S1147,34,Services Financiers,Forfait 4G 20Go,33.88,402,0,2020-12-02,Data
+S6791,35,Services Financiers,Internet 100Mbps,44.17,600,0,2020-03-06,Appels vocaux
+S4653,35,Mobile,Internet 100Mbps,21.85,843,1,2024-05-03,Appels vocaux
+S5120,35,Internet Fixe,Forfait 4G 20Go,96.98,696,1,2022-01-05,Data
+S5015,36,Tv,Forfait 4G 20Go,49.86,827,0,2021-03-13,TV
+S8480,36,Tv,Internet 100Mbps,12.52,195,0,2021-05-20,Appels vocaux
+S5965,36,Mobile,Tv Payante,82.6,166,1,2022-03-01,TV
+S6366,37,Tv,Internet 100Mbps,75.53,57,0,2021-11-22,Appels vocaux
+S1738,37,Mobile,Tv Payante,72.86,511,1,2022-03-05,Appels vocaux
+S7489,38,Internet Fixe,Tv Payante,47.77,72,1,2020-01-06,Appels vocaux
+S9042,39,Tv,Service Bancaire,32.92,975,0,2023-04-23,TV
+S8172,40,Mobile,Service Bancaire,60.69,625,1,2022-09-06,Appels vocaux
+S8675,41,Services Financiers,Tv Payante,38.76,347,1,2022-03-17,SMS
+S9633,41,Mobile,Forfait 4G 20Go,21.03,551,1,2022-03-17,Appels vocaux
+S8663,41,Tv,Internet 100Mbps,95.64,501,1,2022-02-04,SMS
+S7009,42,Mobile,Service Bancaire,21.8,410,1,2021-05-10,TV
+S9284,43,Tv,Forfait 4G 20Go,32.43,171,0,2020-04-06,Data
+S9871,43,Tv,Tv Payante,21.37,748,1,2022-11-23,TV
+S6785,43,Services Financiers,Service Bancaire,59.39,363,0,2020-05-02,Appels vocaux
+S8997,44,Services Financiers,Tv Payante,61.7,782,0,2020-06-23,Appels vocaux
+S4434,44,Services Financiers,Service Bancaire,97.85,617,1,2021-08-11,SMS
+S9205,45,Internet Fixe,Forfait 4G 20Go,57.27,790,0,2020-04-17,TV
+S9781,45,Mobile,Internet 100Mbps,71.56,260,0,2021-03-09,TV
+S7576,45,Mobile,Service Bancaire,46.79,379,1,2024-12-05,Appels vocaux
+S9877,46,Services Financiers,Service Bancaire,99.28,872,1,2025-01-06,TV
+S5874,47,Services Financiers,Service Bancaire,96.44,597,1,2023-04-01,SMS
+S4902,47,Tv,Tv Payante,91.48,239,0,2022-11-11,TV
+S2952,48,Mobile,Forfait 4G 20Go,21.22,129,0,2024-09-16,TV
+S3825,48,Services Financiers,Service Bancaire,42.23,227,1,2024-04-20,Appels vocaux
+S2654,48,Internet Fixe,Forfait 4G 20Go,48.02,185,0,2022-11-03,Data
+S5913,49,Tv,Internet 100Mbps,72.59,210,0,2024-11-16,TV
+S5434,49,Tv,Forfait 4G 20Go,29.15,580,0,2023-05-03,Appels vocaux
+S8501,49,Tv,Service Bancaire,46.63,231,1,2021-11-04,Appels vocaux
+S5338,50,Services Financiers,Internet 100Mbps,85.1,94,1,2024-11-05,Data
+S1331,50,Internet Fixe,Tv Payante,30.63,2,1,2020-04-08,SMS
+S5655,51,Services Financiers,Service Bancaire,46.91,191,0,2024-06-26,Appels vocaux
+S6411,51,Services Financiers,Internet 100Mbps,88.07,352,1,2023-04-15,TV
+S3967,52,Tv,Forfait 4G 20Go,79.73,764,1,2020-01-13,Data
+S7246,53,Mobile,Tv Payante,14.21,676,0,2021-03-19,Appels vocaux
+S2433,53,Internet Fixe,Internet 100Mbps,74.95,1,1,2022-10-09,TV
+S5935,53,Internet Fixe,Tv Payante,15.55,867,1,2020-01-03,TV
+S6103,54,Services Financiers,Internet 100Mbps,98.51,21,0,2020-05-10,Appels vocaux
+S4458,55,Tv,Forfait 4G 20Go,41.14,689,1,2024-04-05,SMS
+S1627,55,Internet Fixe,Tv Payante,13.09,231,1,2022-07-28,SMS
+S8624,56,Tv,Service Bancaire,52.52,491,1,2020-10-19,Data
+S7821,57,Mobile,Forfait 4G 20Go,34.68,904,0,2021-09-29,SMS
+S2746,57,Mobile,Service Bancaire,35.71,761,0,2022-09-08,TV
+S8669,58,Mobile,Tv Payante,21.89,249,1,2022-09-18,Appels vocaux
+S5477,58,Tv,Forfait 4G 20Go,33.16,2,1,2022-05-18,Data
+S9938,59,Tv,Internet 100Mbps,21.83,880,1,2023-08-04,Appels vocaux
+S4704,59,Services Financiers,Internet 100Mbps,32.83,670,0,2023-08-18,SMS
+S2870,59,Internet Fixe,Tv Payante,67.1,28,0,2021-10-31,Appels vocaux
+S9173,60,Tv,Service Bancaire,68.44,230,0,2020-03-04,Appels vocaux
+S4220,60,Tv,Forfait 4G 20Go,68.79,391,1,2021-07-20,Appels vocaux
+S9283,61,Internet Fixe,Forfait 4G 20Go,33.49,832,1,2023-10-03,Data
+S8905,61,Mobile,Internet 100Mbps,69.07,704,0,2021-11-17,SMS
+S1959,61,Internet Fixe,Tv Payante,99.12,912,0,2024-01-19,TV
+S9844,62,Mobile,Forfait 4G 20Go,50.76,799,0,2024-10-05,SMS
+S6317,62,Services Financiers,Service Bancaire,41.79,318,1,2022-08-08,SMS
+S8382,63,Internet Fixe,Service Bancaire,24.33,648,0,2022-12-27,TV
+S8859,63,Mobile,Service Bancaire,15.25,316,1,2020-04-30,Data
+S5988,64,Mobile,Internet 100Mbps,23.74,901,0,2022-04-03,Appels vocaux
+S2360,65,Mobile,Internet 100Mbps,12.94,591,0,2023-05-22,SMS
+S2183,65,Mobile,Service Bancaire,84.49,72,0,2024-11-21,SMS
+S8225,66,Mobile,Service Bancaire,34.7,123,0,2020-09-08,SMS
+S6873,66,Internet Fixe,Tv Payante,95.84,965,0,2023-09-25,TV
+S7490,67,Internet Fixe,Internet 100Mbps,65.6,579,0,2024-06-25,SMS
+S6446,67,Tv,Tv Payante,26.93,573,0,2022-03-11,TV
+S8511,67,Mobile,Service Bancaire,50.78,881,1,2021-02-19,Data
+S6470,68,Services Financiers,Internet 100Mbps,24.24,317,1,2022-09-17,TV
+S3411,68,Mobile,Tv Payante,88.98,450,1,2020-03-14,TV
+S5353,68,Internet Fixe,Forfait 4G 20Go,49.11,93,0,2024-12-21,Appels vocaux
+S5645,69,Tv,Forfait 4G 20Go,91.67,487,1,2023-01-08,Appels vocaux
+S9201,69,Internet Fixe,Forfait 4G 20Go,93.22,991,0,2022-12-21,Appels vocaux
+S7984,69,Internet Fixe,Forfait 4G 20Go,79.41,391,0,2023-09-06,Data
+S7853,70,Internet Fixe,Service Bancaire,93.83,771,1,2021-07-20,TV
+S3166,70,Services Financiers,Service Bancaire,94.6,191,1,2022-06-14,Data
+S8704,70,Tv,Internet 100Mbps,80.99,741,1,2021-03-28,Appels vocaux
+S3133,71,Mobile,Internet 100Mbps,30.84,634,1,2024-05-29,Data
+S7240,71,Mobile,Internet 100Mbps,68.27,349,1,2024-04-15,Appels vocaux
+S3379,71,Internet Fixe,Forfait 4G 20Go,49.65,666,1,2025-01-04,SMS
+S9910,72,Services Financiers,Internet 100Mbps,42.14,691,1,2021-03-03,Appels vocaux
+S3476,73,Internet Fixe,Service Bancaire,38.63,755,1,2021-01-16,TV
+S9513,73,Tv,Internet 100Mbps,17.51,618,0,2021-12-09,Data
+S1974,74,Services Financiers,Tv Payante,14.47,885,1,2023-11-02,SMS
+S7990,75,Internet Fixe,Forfait 4G 20Go,58.25,578,1,2020-07-29,Data
+S2819,75,Tv,Tv Payante,48.0,413,1,2022-10-16,TV
+S8177,76,Mobile,Internet 100Mbps,78.92,419,0,2022-01-14,SMS
+S8870,76,Services Financiers,Tv Payante,98.35,334,0,2022-01-21,SMS
+S2606,76,Services Financiers,Service Bancaire,52.28,723,0,2021-06-14,SMS
+S2731,77,Internet Fixe,Forfait 4G 20Go,89.83,884,1,2023-02-12,Appels vocaux
+S8637,77,Mobile,Tv Payante,65.04,195,0,2022-12-11,SMS
+S1874,77,Services Financiers,Internet 100Mbps,81.26,215,1,2020-11-24,SMS
+S4049,78,Tv,Tv Payante,30.89,222,1,2021-07-25,Appels vocaux
+S3875,79,Mobile,Service Bancaire,43.85,293,0,2024-09-04,Appels vocaux
+S3455,79,Mobile,Internet 100Mbps,10.81,817,1,2020-10-12,TV
+S7093,79,Services Financiers,Internet 100Mbps,95.05,413,0,2021-01-30,TV
+S5219,80,Mobile,Service Bancaire,88.54,115,1,2024-05-27,SMS
+S5896,81,Tv,Forfait 4G 20Go,66.72,753,1,2020-02-12,Data
+S2786,81,Internet Fixe,Forfait 4G 20Go,73.58,523,0,2020-04-23,TV
+S9267,82,Tv,Tv Payante,81.97,352,1,2024-11-18,SMS
+S9473,82,Mobile,Forfait 4G 20Go,78.41,401,0,2023-03-07,SMS
+S7942,82,Mobile,Internet 100Mbps,65.64,934,0,2023-04-13,Appels vocaux
+S5997,83,Tv,Forfait 4G 20Go,66.21,756,1,2021-12-16,Data
+S6718,83,Services Financiers,Tv Payante,19.21,513,1,2020-02-15,Appels vocaux
+S6467,83,Tv,Internet 100Mbps,17.97,890,1,2022-12-29,TV
+S5624,84,Internet Fixe,Forfait 4G 20Go,36.62,182,1,2023-11-28,Appels vocaux
+S3106,85,Mobile,Forfait 4G 20Go,69.41,881,1,2023-06-04,TV
+S1916,85,Tv,Internet 100Mbps,27.96,833,1,2020-03-15,Appels vocaux
+S3620,86,Services Financiers,Internet 100Mbps,56.59,828,0,2022-05-02,TV
+S5506,87,Tv,Service Bancaire,93.5,440,1,2022-04-04,Data
+S6703,87,Mobile,Internet 100Mbps,64.63,213,0,2020-08-25,Appels vocaux
+S5609,87,Services Financiers,Tv Payante,17.68,462,0,2021-09-26,TV
+S9583,88,Services Financiers,Forfait 4G 20Go,50.98,866,1,2020-06-29,TV
+S9804,88,Services Financiers,Forfait 4G 20Go,85.9,496,1,2023-04-01,Data
+S2340,89,Tv,Forfait 4G 20Go,72.68,102,0,2023-11-19,Appels vocaux
+S2458,89,Mobile,Tv Payante,86.1,237,0,2022-05-23,SMS
+S3043,90,Mobile,Tv Payante,59.7,344,0,2021-02-08,SMS
+S4098,91,Tv,Tv Payante,80.8,889,0,2023-07-22,SMS
+S5613,91,Mobile,Service Bancaire,72.6,734,1,2023-05-08,Appels vocaux
+S8182,91,Services Financiers,Service Bancaire,81.11,176,0,2024-10-27,Data
+S2838,92,Tv,Service Bancaire,92.56,292,1,2024-01-22,Data
+S9585,92,Tv,Service Bancaire,78.81,357,1,2022-10-27,SMS
+S3303,92,Tv,Service Bancaire,24.72,729,0,2023-02-10,TV
+S1687,93,Mobile,Service Bancaire,52.86,40,0,2024-11-17,SMS
+S1871,93,Internet Fixe,Tv Payante,62.72,789,0,2023-09-26,Appels vocaux
+S7524,94,Services Financiers,Service Bancaire,75.48,837,1,2023-01-20,Appels vocaux
+S1717,94,Tv,Tv Payante,30.11,752,1,2024-02-29,Appels vocaux
+S2008,95,Mobile,Service Bancaire,63.11,404,0,2021-01-28,TV
+S3946,95,Internet Fixe,Tv Payante,91.1,506,0,2022-09-23,SMS
+S7207,95,Mobile,Service Bancaire,96.5,747,0,2024-10-30,SMS
+S6121,96,Internet Fixe,Tv Payante,15.04,81,0,2020-11-12,Appels vocaux
+S9233,96,Internet Fixe,Forfait 4G 20Go,79.16,293,1,2020-10-13,TV
+S1602,97,Mobile,Service Bancaire,76.95,845,1,2023-09-18,Appels vocaux
+S9703,97,Services Financiers,Tv Payante,22.18,566,1,2023-01-24,Appels vocaux
+S8650,98,Internet Fixe,Forfait 4G 20Go,83.49,134,1,2025-01-13,Data
+S7336,98,Tv,Forfait 4G 20Go,93.6,783,0,2021-05-17,SMS
+S5813,98,Services Financiers,Service Bancaire,81.04,528,1,2022-09-05,Appels vocaux
+S8050,99,Mobile,Tv Payante,23.18,511,0,2024-06-30,Appels vocaux
+S1947,99,Mobile,Tv Payante,23.88,90,1,2021-11-19,SMS
+S9278,100,Services Financiers,Forfait 4G 20Go,50.2,562,0,2023-08-28,SMS
+S9921,100,Services Financiers,Tv Payante,98.34,839,0,2022-11-24,Data
+S1536,100,Tv,Internet 100Mbps,19.99,144,0,2022-09-02,TV
+S2808,101,Tv,Tv Payante,55.34,440,0,2022-05-09,Data
+S7652,101,Mobile,Forfait 4G 20Go,55.1,451,1,2021-10-24,TV
+S9565,101,Mobile,Forfait 4G 20Go,37.21,843,0,2021-01-13,Data
+S9985,102,Mobile,Internet 100Mbps,67.53,319,1,2022-08-03,Data
+S7198,102,Tv,Tv Payante,98.02,397,1,2021-09-26,Appels vocaux
+S1970,102,Internet Fixe,Internet 100Mbps,52.83,910,0,2023-08-01,Appels vocaux
+S7660,103,Mobile,Tv Payante,25.61,52,1,2022-01-06,TV
+S1848,104,Tv,Forfait 4G 20Go,63.64,928,0,2021-03-11,Appels vocaux
+S2859,104,Internet Fixe,Service Bancaire,39.1,96,0,2021-03-05,SMS
+S2388,105,Tv,Service Bancaire,12.9,915,0,2021-10-14,TV
+S7866,106,Tv,Forfait 4G 20Go,70.65,228,0,2021-04-18,SMS
+S5115,106,Internet Fixe,Tv Payante,12.12,876,0,2024-11-15,SMS
+S4408,107,Tv,Tv Payante,59.57,521,0,2023-11-09,TV
+S8543,107,Mobile,Service Bancaire,48.56,799,1,2023-06-12,SMS
+S5021,107,Tv,Internet 100Mbps,33.18,118,0,2022-03-26,Data
+S9021,108,Mobile,Forfait 4G 20Go,98.07,475,1,2021-10-02,TV
+S9877,109,Mobile,Internet 100Mbps,28.4,495,1,2022-04-23,Appels vocaux
+S5405,110,Mobile,Service Bancaire,42.93,962,0,2022-10-09,TV
+S8678,110,Internet Fixe,Tv Payante,40.84,681,1,2022-03-13,Appels vocaux
+S2257,111,Services Financiers,Service Bancaire,81.2,429,0,2021-12-14,SMS
+S7071,112,Mobile,Tv Payante,34.82,741,1,2021-04-13,Data
+S1023,112,Services Financiers,Tv Payante,97.26,450,0,2022-05-21,Appels vocaux
+S2376,112,Internet Fixe,Tv Payante,69.73,898,0,2020-10-31,TV
+S4522,113,Tv,Internet 100Mbps,18.79,994,1,2022-01-10,Appels vocaux
+S7906,113,Mobile,Service Bancaire,20.47,804,1,2024-06-14,TV
+S2385,114,Internet Fixe,Tv Payante,36.86,942,1,2020-06-01,SMS
+S8426,115,Internet Fixe,Tv Payante,34.14,522,1,2023-10-23,TV
+S6810,115,Internet Fixe,Tv Payante,28.57,365,1,2023-09-26,Appels vocaux
+S5650,116,Services Financiers,Service Bancaire,36.19,787,0,2022-06-30,Appels vocaux
+S9365,117,Mobile,Tv Payante,42.39,74,0,2021-05-07,SMS
+S3431,117,Mobile,Forfait 4G 20Go,44.42,592,0,2024-10-08,TV
+S9831,117,Internet Fixe,Internet 100Mbps,16.96,847,1,2023-05-23,Appels vocaux
+S8551,118,Services Financiers,Service Bancaire,31.83,114,1,2020-02-04,TV
+S7065,118,Mobile,Internet 100Mbps,29.91,403,1,2020-08-25,Appels vocaux
+S2589,118,Internet Fixe,Service Bancaire,92.79,296,0,2023-09-12,TV
+S5151,119,Tv,Internet 100Mbps,45.19,418,1,2022-10-16,Data
+S3904,119,Tv,Forfait 4G 20Go,24.64,199,0,2020-07-24,SMS
+S2849,119,Mobile,Service Bancaire,79.6,158,0,2022-05-21,Appels vocaux
+S9186,120,Mobile,Service Bancaire,28.21,513,1,2021-01-19,SMS
+S8120,120,Tv,Internet 100Mbps,58.39,8,1,2023-09-02,Appels vocaux
+S7327,121,Services Financiers,Service Bancaire,70.67,183,0,2022-05-15,Appels vocaux
+S9196,121,Tv,Internet 100Mbps,51.16,782,0,2020-04-04,TV
+S9672,122,Mobile,Forfait 4G 20Go,54.93,594,0,2022-08-30,TV
+S1486,123,Mobile,Service Bancaire,39.22,464,0,2023-12-03,Data
+S5603,123,Services Financiers,Forfait 4G 20Go,61.16,256,0,2022-04-28,SMS
+S1472,123,Tv,Internet 100Mbps,35.8,472,0,2021-08-04,TV
+S5674,124,Services Financiers,Forfait 4G 20Go,80.26,609,0,2023-09-28,SMS
+S7504,125,Mobile,Tv Payante,17.46,836,1,2024-04-18,SMS
+S3195,125,Tv,Tv Payante,20.24,660,1,2021-03-26,SMS
+S2552,126,Internet Fixe,Tv Payante,87.86,282,1,2021-10-29,TV
+S4600,126,Mobile,Service Bancaire,42.98,424,1,2024-10-01,TV
+S2842,126,Mobile,Service Bancaire,10.04,464,1,2024-06-08,Data
+S3892,127,Mobile,Service Bancaire,38.27,255,1,2024-09-02,SMS
+S4868,127,Internet Fixe,Internet 100Mbps,14.63,494,0,2024-05-12,Appels vocaux
+S2982,127,Internet Fixe,Service Bancaire,44.2,822,0,2020-04-28,Data
+S2650,128,Tv,Service Bancaire,98.04,497,0,2021-12-14,Data
+S9633,129,Tv,Tv Payante,46.97,60,0,2024-10-31,Appels vocaux
+S4980,129,Internet Fixe,Tv Payante,35.9,139,0,2024-10-15,Appels vocaux
+S6055,130,Internet Fixe,Tv Payante,28.4,720,0,2023-02-13,TV
+S5878,130,Tv,Tv Payante,53.3,315,1,2024-09-05,Appels vocaux
+S8723,131,Mobile,Service Bancaire,32.39,357,0,2020-12-08,TV
+S3855,131,Services Financiers,Internet 100Mbps,54.96,327,1,2021-06-07,SMS
+S7921,132,Tv,Internet 100Mbps,81.13,99,1,2021-01-03,SMS
+S1535,133,Mobile,Tv Payante,37.68,34,0,2020-01-06,Data
+S7934,133,Mobile,Tv Payante,21.27,936,0,2024-02-10,Appels vocaux
+S6838,134,Tv,Internet 100Mbps,68.16,698,0,2021-10-20,Data
+S1736,134,Mobile,Internet 100Mbps,30.47,945,1,2021-05-04,TV
+S7892,134,Tv,Service Bancaire,28.49,159,0,2022-07-05,Appels vocaux
+S3753,135,Services Financiers,Internet 100Mbps,80.45,567,1,2022-08-14,Data
+S9447,135,Internet Fixe,Forfait 4G 20Go,29.25,239,1,2024-03-12,Appels vocaux
+S8628,135,Mobile,Forfait 4G 20Go,81.25,881,0,2020-02-17,Appels vocaux
+S9474,136,Tv,Forfait 4G 20Go,20.18,870,0,2024-09-14,Appels vocaux
+S9231,136,Mobile,Service Bancaire,90.39,785,1,2022-01-24,SMS
+S1159,137,Internet Fixe,Forfait 4G 20Go,70.33,65,0,2021-05-27,TV
+S2262,137,Services Financiers,Tv Payante,65.4,365,1,2022-11-25,Data
+S7474,137,Mobile,Internet 100Mbps,27.6,884,1,2023-05-08,TV
+S2141,138,Services Financiers,Service Bancaire,75.51,535,1,2023-07-30,TV
+S1690,138,Mobile,Forfait 4G 20Go,29.99,359,1,2021-09-28,Appels vocaux
+S1800,138,Mobile,Forfait 4G 20Go,82.48,492,1,2022-07-05,SMS
+S9160,139,Services Financiers,Internet 100Mbps,48.42,963,0,2023-03-22,SMS
+S3630,139,Services Financiers,Service Bancaire,16.02,970,0,2024-05-29,SMS
+S6155,140,Mobile,Internet 100Mbps,20.0,175,0,2022-02-09,Appels vocaux
+S3749,140,Services Financiers,Internet 100Mbps,35.47,841,0,2024-12-18,SMS
+S6278,140,Tv,Tv Payante,11.39,888,0,2021-10-01,SMS
+S4185,141,Services Financiers,Service Bancaire,60.22,909,1,2023-01-22,TV
+S3144,142,Services Financiers,Forfait 4G 20Go,97.03,520,0,2024-12-14,Appels vocaux
+S9266,143,Services Financiers,Service Bancaire,54.09,183,0,2021-08-24,Data
+S5367,143,Mobile,Forfait 4G 20Go,92.78,418,0,2021-08-23,TV
+S2350,143,Mobile,Internet 100Mbps,93.44,702,1,2023-05-31,Appels vocaux
+S3225,144,Services Financiers,Forfait 4G 20Go,39.89,112,0,2022-06-02,Data
+S7697,144,Mobile,Service Bancaire,16.11,832,0,2024-10-03,TV
+S3341,144,Tv,Tv Payante,96.13,611,1,2023-10-25,Appels vocaux
+S6353,145,Services Financiers,Service Bancaire,49.42,808,0,2024-07-23,Data
+S1959,146,Internet Fixe,Service Bancaire,55.02,410,1,2024-04-09,Data
+S3122,146,Tv,Forfait 4G 20Go,57.16,312,0,2024-11-30,Appels vocaux
+S1014,146,Tv,Service Bancaire,89.68,306,0,2024-08-06,SMS
+S2609,147,Services Financiers,Forfait 4G 20Go,23.16,939,0,2020-11-15,TV
+S8920,147,Mobile,Internet 100Mbps,31.45,115,1,2023-11-08,TV
+S4065,147,Services Financiers,Internet 100Mbps,85.02,964,0,2020-07-19,Data
+S1645,148,Tv,Internet 100Mbps,68.37,144,0,2020-07-13,TV
+S4439,148,Services Financiers,Service Bancaire,46.44,682,1,2024-03-09,Data
+S4507,148,Mobile,Forfait 4G 20Go,93.39,277,1,2022-12-27,Data
+S8443,149,Mobile,Service Bancaire,44.87,157,1,2023-04-25,TV
+S3191,149,Tv,Forfait 4G 20Go,88.48,994,0,2022-03-01,SMS
+S3112,150,Mobile,Service Bancaire,84.76,169,0,2024-01-30,Data
+S6444,151,Tv,Internet 100Mbps,30.55,747,0,2024-10-26,Data
+S3217,151,Internet Fixe,Internet 100Mbps,57.5,365,0,2022-06-25,Appels vocaux
+S9501,151,Mobile,Internet 100Mbps,21.05,200,1,2023-03-13,TV
+S2406,152,Tv,Tv Payante,40.1,853,0,2024-10-11,Data
+S2362,153,Mobile,Forfait 4G 20Go,44.05,610,1,2020-11-18,Appels vocaux
+S7701,153,Internet Fixe,Internet 100Mbps,48.79,443,0,2024-03-13,Appels vocaux
+S3332,153,Mobile,Service Bancaire,43.93,613,0,2021-06-29,Data
+S9368,154,Internet Fixe,Internet 100Mbps,18.66,259,1,2021-06-14,Data
+S8281,154,Internet Fixe,Tv Payante,80.53,189,1,2024-08-06,Appels vocaux
+S4594,155,Internet Fixe,Tv Payante,36.58,110,1,2024-10-29,TV
+S3742,155,Internet Fixe,Service Bancaire,20.39,945,1,2023-10-17,Appels vocaux
+S1731,156,Internet Fixe,Tv Payante,12.23,681,1,2024-01-23,Appels vocaux
+S5949,157,Services Financiers,Service Bancaire,66.97,749,1,2022-02-12,Data
+S5350,157,Tv,Forfait 4G 20Go,46.96,91,1,2024-09-19,Data
+S1497,158,Services Financiers,Internet 100Mbps,22.44,133,1,2021-08-09,Data
+S3269,159,Mobile,Forfait 4G 20Go,64.02,122,1,2023-01-21,Data
+S1303,159,Services Financiers,Service Bancaire,90.38,92,1,2024-07-04,SMS
+S2247,160,Internet Fixe,Service Bancaire,63.43,374,1,2021-11-30,SMS
+S2408,161,Tv,Forfait 4G 20Go,99.55,984,0,2025-01-13,TV
+S6036,162,Internet Fixe,Service Bancaire,47.46,301,0,2023-11-10,Appels vocaux
+S1417,163,Internet Fixe,Service Bancaire,41.88,255,1,2023-06-04,SMS
+S9401,163,Internet Fixe,Service Bancaire,69.35,241,0,2023-01-01,SMS
+S7895,163,Tv,Service Bancaire,31.86,647,0,2023-04-08,SMS
+S8709,164,Tv,Tv Payante,40.65,687,0,2023-09-12,Appels vocaux
+S1918,165,Mobile,Forfait 4G 20Go,44.34,527,1,2021-12-19,Appels vocaux
+S6511,165,Services Financiers,Forfait 4G 20Go,95.69,249,0,2022-02-19,TV
+S8242,166,Mobile,Tv Payante,36.27,905,1,2021-09-16,Data
+S4395,166,Mobile,Service Bancaire,64.5,376,0,2024-03-20,TV
+S8497,166,Internet Fixe,Tv Payante,34.15,823,1,2023-01-15,Data
+S7352,167,Tv,Forfait 4G 20Go,70.49,132,1,2023-10-31,SMS
+S4311,167,Services Financiers,Tv Payante,39.06,578,1,2022-02-10,TV
+S7355,167,Internet Fixe,Tv Payante,11.97,330,1,2021-09-17,TV
+S7354,168,Services Financiers,Forfait 4G 20Go,72.75,949,1,2023-01-21,Appels vocaux
+S5178,169,Internet Fixe,Service Bancaire,27.87,841,1,2022-06-03,SMS
+S7854,169,Tv,Service Bancaire,35.21,190,1,2023-01-10,Appels vocaux
+S7862,170,Mobile,Internet 100Mbps,15.5,758,0,2025-01-11,Appels vocaux
+S3780,171,Mobile,Tv Payante,38.31,217,0,2020-02-04,SMS
+S7601,171,Mobile,Service Bancaire,28.2,930,0,2021-09-08,Data
+S8509,172,Services Financiers,Service Bancaire,46.98,476,0,2020-10-16,TV
+S2336,172,Internet Fixe,Internet 100Mbps,57.49,800,0,2024-06-16,Data
+S9407,172,Internet Fixe,Forfait 4G 20Go,13.81,625,1,2022-09-28,SMS
+S3375,173,Mobile,Internet 100Mbps,85.34,175,0,2020-09-14,TV
+S2199,173,Internet Fixe,Tv Payante,97.39,284,1,2021-05-20,Data
+S7574,173,Services Financiers,Tv Payante,31.88,261,0,2023-03-31,Data
+S2257,174,Tv,Forfait 4G 20Go,63.25,343,1,2023-10-12,Appels vocaux
+S5887,174,Internet Fixe,Forfait 4G 20Go,38.65,118,0,2022-11-26,TV
+S1604,174,Tv,Service Bancaire,16.15,801,1,2023-07-18,SMS
+S6934,175,Mobile,Internet 100Mbps,60.38,782,0,2024-05-02,Appels vocaux
+S1656,176,Services Financiers,Tv Payante,92.7,849,0,2023-06-29,Appels vocaux
+S4735,176,Tv,Tv Payante,84.22,730,1,2024-06-08,Data
+S5581,176,Mobile,Service Bancaire,52.46,137,0,2022-09-09,TV
+S8608,177,Internet Fixe,Forfait 4G 20Go,85.45,974,0,2022-09-24,Data
+S3067,177,Mobile,Tv Payante,51.25,324,1,2023-10-02,SMS
+S4424,177,Services Financiers,Internet 100Mbps,43.77,523,1,2021-07-22,Appels vocaux
+S2292,178,Mobile,Internet 100Mbps,82.66,879,1,2020-09-15,Appels vocaux
+S4702,179,Tv,Forfait 4G 20Go,81.5,221,0,2023-06-02,SMS
+S5261,179,Services Financiers,Forfait 4G 20Go,62.71,340,1,2024-07-14,Appels vocaux
+S3863,179,Tv,Service Bancaire,92.42,834,1,2021-08-21,TV
+S9592,180,Services Financiers,Tv Payante,51.18,793,0,2024-05-05,TV
+S6097,180,Internet Fixe,Tv Payante,63.26,273,0,2023-12-21,TV
+S2557,181,Services Financiers,Tv Payante,85.39,396,1,2020-12-01,Appels vocaux
+S3142,182,Tv,Tv Payante,85.58,99,1,2024-07-23,Appels vocaux
+S4906,182,Mobile,Service Bancaire,58.15,93,1,2024-06-09,TV
+S1131,183,Internet Fixe,Service Bancaire,82.61,354,1,2021-03-08,Appels vocaux
+S8903,183,Internet Fixe,Internet 100Mbps,95.4,661,0,2024-06-15,Data
+S4376,184,Internet Fixe,Internet 100Mbps,50.84,668,0,2024-04-19,Appels vocaux
+S5982,184,Tv,Internet 100Mbps,96.66,385,0,2024-05-07,Appels vocaux
+S2950,185,Mobile,Service Bancaire,49.34,56,0,2023-06-17,SMS
+S9855,186,Internet Fixe,Internet 100Mbps,34.51,903,1,2022-04-29,SMS
+S3413,187,Mobile,Forfait 4G 20Go,70.07,206,0,2023-03-28,Data
+S3965,187,Services Financiers,Internet 100Mbps,52.31,324,1,2020-01-22,Data
+S8591,188,Services Financiers,Service Bancaire,10.72,822,0,2024-09-22,Data
+S3352,188,Mobile,Internet 100Mbps,90.26,664,1,2021-12-18,SMS
+S6706,189,Mobile,Internet 100Mbps,47.29,997,0,2022-02-11,TV
+S6189,190,Internet Fixe,Forfait 4G 20Go,14.78,542,1,2024-04-04,SMS
+S7543,190,Services Financiers,Service Bancaire,29.71,317,1,2025-01-10,TV
+S5951,190,Tv,Tv Payante,93.87,814,0,2024-02-28,Data
+S6822,191,Mobile,Tv Payante,25.73,717,0,2020-11-01,Appels vocaux
+S5040,191,Services Financiers,Forfait 4G 20Go,93.16,599,1,2023-11-02,Data
+S5003,192,Mobile,Forfait 4G 20Go,27.06,193,1,2024-10-26,TV
+S3982,193,Tv,Tv Payante,17.81,929,1,2022-08-16,TV
+S9437,193,Services Financiers,Forfait 4G 20Go,43.83,144,1,2024-11-01,Data
+S9401,194,Tv,Internet 100Mbps,44.87,209,0,2022-01-07,Appels vocaux
+S7140,194,Tv,Forfait 4G 20Go,23.33,227,0,2020-12-30,SMS
+S3633,194,Mobile,Service Bancaire,23.21,191,0,2024-11-01,Data
+S3024,195,Services Financiers,Tv Payante,24.92,699,0,2023-08-22,Appels vocaux
+S9340,195,Services Financiers,Tv Payante,95.6,592,0,2023-09-27,TV
+S2415,195,Services Financiers,Forfait 4G 20Go,90.64,187,1,2023-03-14,Data
+S7329,196,Internet Fixe,Service Bancaire,74.17,1,0,2021-05-29,Data
+S3043,196,Internet Fixe,Service Bancaire,80.28,530,1,2023-04-03,Appels vocaux
+S8707,197,Mobile,Tv Payante,61.56,919,1,2021-12-11,Appels vocaux
+S6555,197,Services Financiers,Internet 100Mbps,66.85,253,0,2020-07-18,Data
+S8622,198,Internet Fixe,Service Bancaire,28.41,18,1,2023-10-01,Appels vocaux
+S8679,199,Services Financiers,Forfait 4G 20Go,25.87,777,0,2024-07-04,Appels vocaux
+S3542,200,Mobile,Service Bancaire,56.06,361,1,2020-07-02,Data
+S2090,201,Tv,Forfait 4G 20Go,65.07,185,1,2020-06-25,SMS
+S4445,201,Tv,Internet 100Mbps,12.39,764,1,2021-11-28,TV
+S4079,201,Services Financiers,Tv Payante,77.25,962,1,2023-11-26,SMS
+S7917,202,Services Financiers,Service Bancaire,16.55,310,1,2021-01-12,Data
+S9698,203,Tv,Forfait 4G 20Go,39.0,416,1,2020-12-20,SMS
+S3832,203,Tv,Service Bancaire,36.08,329,1,2024-10-25,Data
+S5448,204,Services Financiers,Tv Payante,36.1,970,0,2022-01-09,Data
+S4808,205,Tv,Tv Payante,80.02,195,0,2024-08-24,TV
+S8195,205,Services Financiers,Forfait 4G 20Go,33.98,244,0,2024-03-01,Data
+S4910,206,Services Financiers,Tv Payante,30.41,855,0,2021-09-19,TV
+S8973,206,Tv,Service Bancaire,12.83,518,1,2023-08-11,TV
+S1250,207,Services Financiers,Service Bancaire,72.04,778,0,2022-02-27,SMS
+S6346,207,Internet Fixe,Tv Payante,87.26,355,0,2022-03-02,Appels vocaux
+S2235,208,Tv,Tv Payante,32.25,587,1,2023-08-03,Data
+S3231,208,Tv,Internet 100Mbps,65.14,585,1,2021-06-17,TV
+S8352,208,Internet Fixe,Tv Payante,15.0,444,0,2022-06-19,SMS
+S7175,209,Internet Fixe,Forfait 4G 20Go,34.76,597,0,2024-11-27,Appels vocaux
+S3229,209,Internet Fixe,Forfait 4G 20Go,95.12,306,1,2023-06-18,Data
+S3948,209,Services Financiers,Internet 100Mbps,95.53,331,0,2022-09-03,Data
+S8836,210,Tv,Tv Payante,56.21,505,0,2021-10-02,Appels vocaux
+S4860,210,Tv,Tv Payante,87.24,315,0,2020-11-26,Data
+S5488,211,Tv,Internet 100Mbps,79.11,412,1,2020-11-23,Appels vocaux
+S8205,211,Services Financiers,Service Bancaire,21.97,920,1,2022-08-22,SMS
+S4983,211,Services Financiers,Service Bancaire,93.79,687,1,2021-08-30,Appels vocaux
+S1301,212,Internet Fixe,Tv Payante,43.05,307,1,2020-07-09,Data
+S1856,212,Internet Fixe,Internet 100Mbps,50.08,237,0,2022-01-25,TV
+S8128,213,Mobile,Forfait 4G 20Go,23.5,175,1,2022-04-12,TV
+S8664,214,Tv,Tv Payante,64.93,604,1,2021-07-06,TV
+S2793,215,Mobile,Internet 100Mbps,93.88,935,0,2022-01-14,Data
+S7394,215,Services Financiers,Tv Payante,22.75,930,0,2021-05-09,SMS
+S7460,216,Internet Fixe,Forfait 4G 20Go,53.14,482,0,2021-09-17,Data
+S6584,216,Tv,Forfait 4G 20Go,71.81,553,0,2023-10-29,Appels vocaux
+S5065,217,Internet Fixe,Forfait 4G 20Go,46.07,539,0,2024-01-14,Appels vocaux
+S8281,217,Mobile,Forfait 4G 20Go,72.69,264,0,2022-06-22,Data
+S8104,217,Mobile,Forfait 4G 20Go,34.25,659,1,2024-12-09,SMS
+S3729,218,Internet Fixe,Internet 100Mbps,90.73,365,0,2021-03-15,SMS
+S1193,218,Tv,Forfait 4G 20Go,96.18,81,0,2020-05-29,SMS
+S2337,218,Services Financiers,Tv Payante,39.45,644,0,2022-07-07,Data
+S5693,219,Tv,Service Bancaire,42.21,258,1,2021-06-11,SMS
+S8161,220,Services Financiers,Service Bancaire,78.33,896,1,2020-08-05,SMS
+S3074,220,Mobile,Internet 100Mbps,86.43,994,0,2023-07-03,SMS
+S4722,221,Services Financiers,Tv Payante,89.59,448,0,2023-04-27,Data
+S8037,222,Mobile,Forfait 4G 20Go,46.07,747,1,2024-08-06,Appels vocaux
+S3644,223,Services Financiers,Internet 100Mbps,17.29,417,0,2021-02-02,SMS
+S7889,223,Tv,Tv Payante,84.3,298,0,2024-06-17,Data
+S4973,224,Internet Fixe,Forfait 4G 20Go,98.3,144,1,2023-07-28,TV
+S5031,224,Internet Fixe,Forfait 4G 20Go,63.64,350,0,2022-11-17,TV
+S1853,224,Services Financiers,Internet 100Mbps,41.49,510,1,2020-01-07,Appels vocaux
+S1406,225,Services Financiers,Internet 100Mbps,55.62,118,0,2024-04-14,Data
+S1846,225,Internet Fixe,Tv Payante,90.86,302,0,2021-10-14,SMS
+S2125,225,Services Financiers,Tv Payante,33.12,105,1,2022-06-10,Appels vocaux
+S2196,226,Mobile,Internet 100Mbps,95.21,44,0,2022-11-23,TV
+S1133,227,Mobile,Forfait 4G 20Go,80.7,842,1,2021-08-15,TV
+S1256,227,Internet Fixe,Service Bancaire,35.76,606,1,2024-01-03,Data
+S2661,228,Services Financiers,Forfait 4G 20Go,98.2,205,0,2020-03-04,Appels vocaux
+S4704,228,Internet Fixe,Forfait 4G 20Go,90.79,397,0,2022-11-21,Data
+S8956,229,Mobile,Tv Payante,57.64,362,0,2023-11-11,Appels vocaux
+S6492,229,Mobile,Tv Payante,94.36,825,1,2022-11-03,SMS
+S2142,229,Internet Fixe,Forfait 4G 20Go,47.55,117,0,2023-10-25,TV
+S6029,230,Services Financiers,Internet 100Mbps,81.42,193,0,2023-08-31,Data
+S1424,231,Tv,Forfait 4G 20Go,90.16,728,1,2020-06-07,SMS
+S1702,232,Mobile,Service Bancaire,15.52,878,1,2020-09-14,Appels vocaux
+S8175,232,Tv,Tv Payante,75.24,286,1,2020-08-16,TV
+S4615,233,Mobile,Service Bancaire,30.58,949,0,2021-03-11,SMS
+S4638,234,Internet Fixe,Internet 100Mbps,80.28,792,1,2024-09-30,SMS
+S4437,234,Tv,Internet 100Mbps,21.17,979,1,2024-02-29,Appels vocaux
+S5443,234,Tv,Tv Payante,27.62,213,0,2023-01-12,Data
+S6295,235,Mobile,Internet 100Mbps,75.73,929,1,2022-01-04,Data
+S2188,235,Mobile,Tv Payante,31.98,605,1,2024-09-12,TV
+S6413,236,Mobile,Service Bancaire,25.27,444,0,2020-11-12,TV
+S5402,237,Internet Fixe,Service Bancaire,81.37,197,1,2021-03-24,SMS
+S4438,237,Services Financiers,Internet 100Mbps,31.65,882,1,2021-07-01,Appels vocaux
+S4444,238,Internet Fixe,Forfait 4G 20Go,63.4,820,1,2023-04-17,Appels vocaux
+S5168,238,Internet Fixe,Forfait 4G 20Go,53.29,892,1,2021-02-11,Data
+S4023,238,Services Financiers,Forfait 4G 20Go,40.43,144,0,2023-07-30,Appels vocaux
+S1267,239,Services Financiers,Service Bancaire,14.69,686,1,2024-08-07,Data
+S2401,239,Services Financiers,Service Bancaire,71.92,384,0,2023-05-30,Appels vocaux
+S3070,240,Tv,Service Bancaire,47.43,334,0,2023-11-22,Data
+S8815,240,Internet Fixe,Forfait 4G 20Go,35.84,339,1,2020-06-26,Data
+S6655,241,Tv,Forfait 4G 20Go,98.83,512,0,2024-05-30,Appels vocaux
+S3724,241,Internet Fixe,Forfait 4G 20Go,17.9,426,0,2024-06-04,Appels vocaux
+S7022,241,Internet Fixe,Tv Payante,38.68,244,0,2023-05-14,Data
+S4087,242,Internet Fixe,Tv Payante,59.41,440,1,2020-02-21,Data
+S2584,243,Services Financiers,Internet 100Mbps,64.66,171,1,2023-08-08,Data
+S3358,243,Mobile,Service Bancaire,60.25,134,0,2023-10-17,SMS
+S1222,244,Mobile,Tv Payante,56.81,992,0,2021-04-12,TV
+S4821,245,Services Financiers,Tv Payante,36.64,548,0,2022-03-01,Appels vocaux
+S6210,246,Mobile,Service Bancaire,66.02,886,1,2022-12-26,TV
+S2592,247,Tv,Internet 100Mbps,61.67,964,1,2022-05-27,SMS
+S2231,247,Tv,Internet 100Mbps,87.34,755,0,2024-01-24,Appels vocaux
+S4469,248,Internet Fixe,Forfait 4G 20Go,46.81,787,1,2020-10-16,TV
+S3861,248,Tv,Forfait 4G 20Go,89.38,116,0,2021-12-31,TV
+S8095,248,Services Financiers,Forfait 4G 20Go,92.08,264,1,2022-01-23,Appels vocaux
+S7869,249,Tv,Tv Payante,93.71,666,0,2022-01-26,Data
+S2215,249,Tv,Tv Payante,48.22,607,1,2024-08-21,TV
+S8660,250,Mobile,Service Bancaire,85.36,117,1,2023-11-28,SMS
+S6809,250,Internet Fixe,Forfait 4G 20Go,18.45,331,0,2024-04-24,TV
+S3951,250,Services Financiers,Forfait 4G 20Go,36.49,897,0,2020-07-18,Appels vocaux
+S4731,251,Tv,Tv Payante,38.19,936,1,2024-11-09,Data
+S7814,251,Services Financiers,Internet 100Mbps,33.88,399,1,2020-07-23,TV
+S3092,252,Tv,Forfait 4G 20Go,11.28,734,1,2023-07-03,TV
+S8190,252,Services Financiers,Forfait 4G 20Go,59.83,888,1,2022-04-04,Data
+S4157,252,Mobile,Service Bancaire,38.77,371,1,2024-10-20,Data
+S1320,253,Tv,Service Bancaire,27.27,868,1,2024-08-01,SMS
+S3040,253,Mobile,Internet 100Mbps,90.08,549,1,2021-11-30,Appels vocaux
+S8510,254,Internet Fixe,Internet 100Mbps,40.62,700,0,2024-09-01,SMS
+S6540,255,Services Financiers,Forfait 4G 20Go,26.16,463,0,2024-03-08,TV
+S9190,256,Services Financiers,Service Bancaire,51.0,988,0,2022-01-01,Data
+S4886,256,Services Financiers,Forfait 4G 20Go,52.77,428,1,2024-09-19,SMS
+S7482,257,Internet Fixe,Tv Payante,63.4,26,0,2022-11-08,Appels vocaux
+S7248,257,Internet Fixe,Service Bancaire,55.91,944,0,2022-04-30,Data
+S4524,257,Services Financiers,Tv Payante,77.3,316,0,2020-09-05,Appels vocaux
+S7525,258,Internet Fixe,Service Bancaire,97.17,715,0,2021-01-04,Appels vocaux
+S2319,258,Services Financiers,Internet 100Mbps,46.78,336,1,2020-10-05,Data
+S8970,258,Tv,Service Bancaire,32.77,73,0,2023-01-07,Data
+S2764,259,Tv,Forfait 4G 20Go,47.03,285,0,2021-06-28,Data
+S3084,260,Services Financiers,Forfait 4G 20Go,10.55,539,1,2022-11-18,Data
+S5183,261,Mobile,Forfait 4G 20Go,29.13,314,1,2022-09-28,Data
+S3855,261,Mobile,Service Bancaire,46.47,232,1,2020-02-18,TV
+S7720,262,Internet Fixe,Tv Payante,59.61,252,0,2024-12-02,TV
+S5389,262,Tv,Forfait 4G 20Go,93.59,427,1,2024-04-22,SMS
+S5734,262,Tv,Internet 100Mbps,86.15,777,1,2020-04-05,TV
+S5673,263,Tv,Service Bancaire,96.46,667,0,2023-09-05,Data
+S5522,264,Services Financiers,Tv Payante,28.46,583,0,2023-01-01,TV
+S9718,265,Tv,Internet 100Mbps,84.55,259,1,2020-10-21,TV
+S8552,266,Internet Fixe,Forfait 4G 20Go,41.2,344,1,2024-07-11,Appels vocaux
+S6765,267,Services Financiers,Forfait 4G 20Go,26.51,476,0,2020-12-28,SMS
+S6590,267,Mobile,Internet 100Mbps,39.07,31,1,2020-01-09,TV
+S8333,267,Internet Fixe,Tv Payante,42.87,307,0,2024-01-30,Appels vocaux
+S4362,268,Services Financiers,Service Bancaire,26.27,580,1,2021-11-03,TV
+S6485,269,Tv,Service Bancaire,29.68,676,1,2023-04-05,Appels vocaux
+S4710,269,Tv,Internet 100Mbps,30.09,737,1,2022-11-10,Data
+S3543,269,Tv,Tv Payante,74.25,164,0,2022-12-29,Data
+S7655,270,Services Financiers,Tv Payante,47.76,185,0,2021-11-10,TV
+S7475,270,Tv,Tv Payante,49.68,347,0,2023-08-22,Data
+S7345,270,Tv,Tv Payante,19.44,946,1,2024-07-13,Data
+S9507,271,Tv,Service Bancaire,16.32,309,0,2024-06-07,SMS
+S2846,271,Services Financiers,Tv Payante,80.23,613,1,2020-12-29,Appels vocaux
+S3044,271,Tv,Tv Payante,23.79,763,0,2022-04-27,SMS
+S5844,272,Internet Fixe,Service Bancaire,45.07,564,1,2022-05-08,Appels vocaux
+S9575,272,Services Financiers,Internet 100Mbps,70.79,399,1,2022-04-28,Appels vocaux
+S9909,273,Tv,Tv Payante,62.31,122,0,2022-07-27,Data
+S9061,274,Internet Fixe,Internet 100Mbps,26.39,305,0,2022-06-27,Appels vocaux
+S8014,274,Services Financiers,Internet 100Mbps,93.06,339,1,2022-03-15,TV
+S7886,274,Mobile,Tv Payante,47.73,289,0,2022-09-11,SMS
+S9055,275,Services Financiers,Forfait 4G 20Go,12.84,737,0,2024-06-17,SMS
+S5354,275,Mobile,Forfait 4G 20Go,66.5,645,0,2024-06-26,TV
+S9745,276,Internet Fixe,Forfait 4G 20Go,33.92,35,1,2022-05-30,Data
+S9943,276,Mobile,Service Bancaire,56.56,361,0,2023-03-19,Data
+S6881,277,Tv,Service Bancaire,47.1,196,0,2020-12-26,Appels vocaux
+S3015,278,Internet Fixe,Tv Payante,78.5,534,1,2020-02-11,Data
+S4447,278,Internet Fixe,Service Bancaire,33.82,592,1,2024-11-19,Data
+S6810,279,Mobile,Forfait 4G 20Go,30.72,626,1,2022-05-23,Data
+S9437,279,Mobile,Tv Payante,36.3,149,0,2021-04-13,SMS
+S3390,279,Internet Fixe,Forfait 4G 20Go,99.52,957,1,2020-10-12,Appels vocaux
+S2068,280,Mobile,Tv Payante,41.15,848,1,2022-11-24,Appels vocaux
+S8971,280,Services Financiers,Internet 100Mbps,41.21,144,0,2024-02-11,Appels vocaux
+S8133,281,Internet Fixe,Forfait 4G 20Go,87.06,983,0,2022-07-31,Data
+S1278,281,Internet Fixe,Forfait 4G 20Go,16.08,456,0,2024-01-26,SMS
+S5189,282,Internet Fixe,Tv Payante,63.1,404,0,2020-08-23,TV
+S3804,282,Tv,Service Bancaire,53.52,864,0,2023-04-27,SMS
+S5208,282,Tv,Forfait 4G 20Go,29.74,804,0,2023-08-19,Appels vocaux
+S1971,283,Internet Fixe,Service Bancaire,12.71,742,1,2022-05-29,TV
+S5529,283,Mobile,Tv Payante,58.97,543,0,2023-03-24,Appels vocaux
+S6993,284,Mobile,Tv Payante,36.5,112,1,2021-07-14,TV
+S1418,284,Internet Fixe,Internet 100Mbps,46.8,305,1,2022-07-10,Appels vocaux
+S1729,285,Services Financiers,Forfait 4G 20Go,87.63,897,1,2021-01-01,Data
+S4631,285,Mobile,Forfait 4G 20Go,35.87,759,1,2021-05-21,SMS
+S7017,285,Mobile,Tv Payante,24.67,642,0,2024-10-28,Data
+S3928,286,Services Financiers,Internet 100Mbps,29.15,161,1,2021-10-30,Data
+S6149,287,Mobile,Service Bancaire,55.0,856,1,2021-12-21,Appels vocaux
+S7339,287,Tv,Tv Payante,39.84,333,1,2024-04-13,TV
+S6249,288,Tv,Forfait 4G 20Go,42.51,318,0,2024-08-05,SMS
+S4928,289,Tv,Service Bancaire,67.46,668,1,2023-06-26,Appels vocaux
+S9644,289,Internet Fixe,Forfait 4G 20Go,48.43,41,1,2023-11-13,Appels vocaux
+S6897,289,Services Financiers,Tv Payante,73.64,58,1,2022-01-20,SMS
+S6164,290,Services Financiers,Forfait 4G 20Go,33.16,427,0,2023-05-02,Data
+S2893,290,Internet Fixe,Internet 100Mbps,42.1,233,1,2023-11-21,SMS
+S2064,291,Services Financiers,Forfait 4G 20Go,52.42,934,1,2020-01-12,Data
+S9808,291,Services Financiers,Internet 100Mbps,77.72,310,0,2020-08-30,TV
+S5152,291,Mobile,Tv Payante,63.06,2,1,2024-05-22,Data
+S2929,292,Services Financiers,Internet 100Mbps,59.4,273,0,2020-12-31,Data
+S2338,293,Services Financiers,Tv Payante,22.37,42,1,2020-02-19,SMS
+S9279,293,Tv,Forfait 4G 20Go,35.66,798,1,2020-07-06,TV
+S4316,293,Internet Fixe,Internet 100Mbps,77.41,294,1,2020-11-10,TV
+S6438,294,Internet Fixe,Tv Payante,86.52,778,1,2024-07-27,Data
+S7152,294,Mobile,Service Bancaire,94.38,166,1,2023-05-16,SMS
+S5792,295,Tv,Tv Payante,77.71,683,1,2023-06-07,TV
+S8460,295,Internet Fixe,Forfait 4G 20Go,11.42,784,0,2022-02-11,TV
+S7751,296,Services Financiers,Tv Payante,99.89,827,1,2020-06-30,Data
+S4947,297,Internet Fixe,Service Bancaire,31.03,906,0,2023-07-15,SMS
+S2032,297,Services Financiers,Forfait 4G 20Go,45.31,677,0,2025-01-07,Data
+S3659,298,Internet Fixe,Tv Payante,85.94,15,0,2023-10-29,TV
+S1235,298,Tv,Internet 100Mbps,54.03,504,0,2022-08-06,Appels vocaux
+S9825,298,Internet Fixe,Forfait 4G 20Go,56.14,777,1,2021-03-13,Appels vocaux
+S8958,299,Internet Fixe,Forfait 4G 20Go,75.53,405,0,2024-03-11,SMS
+S7131,299,Tv,Forfait 4G 20Go,94.3,26,1,2020-12-07,TV
+S5275,299,Internet Fixe,Forfait 4G 20Go,28.91,430,1,2023-07-25,Appels vocaux
+S5619,300,Services Financiers,Tv Payante,32.12,937,1,2024-06-10,TV
+S6063,300,Mobile,Forfait 4G 20Go,78.82,616,1,2024-09-15,SMS
+S6133,301,Mobile,Internet 100Mbps,39.15,737,1,2023-11-05,TV
+S7417,302,Mobile,Internet 100Mbps,65.84,748,1,2024-03-18,SMS
+S1580,303,Services Financiers,Forfait 4G 20Go,68.0,574,0,2020-10-21,Data
+S1225,303,Tv,Internet 100Mbps,28.7,362,1,2025-01-07,Appels vocaux
+S9877,303,Mobile,Internet 100Mbps,10.55,1,0,2021-03-22,Appels vocaux
+S5884,304,Internet Fixe,Forfait 4G 20Go,69.14,940,1,2021-09-29,Appels vocaux
+S4149,304,Services Financiers,Tv Payante,15.28,48,1,2020-05-28,TV
+S5519,305,Services Financiers,Forfait 4G 20Go,32.6,631,1,2021-02-26,Appels vocaux
+S8164,306,Internet Fixe,Service Bancaire,97.98,342,0,2023-06-17,Data
+S7725,306,Mobile,Forfait 4G 20Go,53.51,863,1,2021-03-04,Appels vocaux
+S9356,306,Internet Fixe,Internet 100Mbps,19.98,931,0,2024-12-01,SMS
+S4711,307,Internet Fixe,Service Bancaire,74.71,655,1,2021-01-09,Appels vocaux
+S3604,307,Mobile,Tv Payante,95.75,710,1,2022-01-29,SMS
+S9191,307,Mobile,Service Bancaire,52.85,140,0,2020-07-10,Appels vocaux
+S2426,308,Services Financiers,Forfait 4G 20Go,47.64,309,0,2024-09-20,TV
+S5982,308,Mobile,Service Bancaire,27.31,980,0,2023-03-14,TV
+S7128,308,Internet Fixe,Service Bancaire,11.27,977,1,2022-05-22,Data
+S1354,309,Mobile,Forfait 4G 20Go,35.64,469,0,2023-06-14,Data
+S2283,309,Internet Fixe,Service Bancaire,33.53,349,0,2024-09-27,Appels vocaux
+S4747,309,Mobile,Forfait 4G 20Go,99.52,591,0,2020-06-21,Appels vocaux
+S2827,310,Tv,Internet 100Mbps,48.6,598,1,2022-08-31,TV
+S4984,310,Services Financiers,Service Bancaire,31.97,513,1,2024-11-08,TV
+S4723,310,Services Financiers,Internet 100Mbps,41.37,794,0,2023-04-18,TV
+S9978,311,Mobile,Internet 100Mbps,54.33,827,0,2020-03-11,TV
+S4014,311,Tv,Service Bancaire,38.26,217,1,2023-08-07,SMS
+S3669,312,Internet Fixe,Forfait 4G 20Go,13.48,234,1,2022-12-24,Data
+S9819,312,Internet Fixe,Tv Payante,75.23,123,1,2023-05-23,SMS
+S3308,313,Internet Fixe,Service Bancaire,49.33,931,1,2022-10-25,SMS
+S4766,313,Internet Fixe,Tv Payante,20.91,79,0,2020-02-18,Appels vocaux
+S9344,313,Services Financiers,Service Bancaire,99.17,209,0,2021-10-09,Appels vocaux
+S4071,314,Internet Fixe,Tv Payante,23.62,256,1,2020-07-12,TV
+S3131,314,Tv,Service Bancaire,31.91,469,1,2020-02-08,Data
+S5823,314,Services Financiers,Internet 100Mbps,63.86,737,0,2020-08-08,SMS
+S9954,315,Internet Fixe,Tv Payante,23.77,104,0,2020-02-22,TV
+S7169,315,Tv,Service Bancaire,64.05,843,1,2022-10-26,TV
+S6268,316,Services Financiers,Forfait 4G 20Go,54.2,165,1,2022-01-09,Appels vocaux
+S1672,316,Services Financiers,Forfait 4G 20Go,18.17,936,1,2023-09-26,Appels vocaux
+S1538,316,Tv,Internet 100Mbps,23.12,933,0,2021-03-13,Data
+S7663,317,Mobile,Forfait 4G 20Go,91.97,993,1,2020-12-07,Data
+S5137,317,Internet Fixe,Service Bancaire,70.03,567,0,2020-10-27,TV
+S4875,318,Internet Fixe,Tv Payante,50.97,637,1,2022-03-16,TV
+S9835,319,Internet Fixe,Tv Payante,21.32,526,0,2020-01-19,Appels vocaux
+S4297,319,Mobile,Forfait 4G 20Go,81.05,736,1,2024-09-01,Appels vocaux
+S9037,320,Internet Fixe,Internet 100Mbps,17.66,101,1,2022-04-17,Appels vocaux
+S1661,321,Internet Fixe,Forfait 4G 20Go,69.87,379,1,2020-12-04,SMS
+S2751,322,Tv,Service Bancaire,66.46,888,1,2022-01-30,SMS
+S8185,322,Mobile,Internet 100Mbps,95.3,14,1,2022-12-16,Appels vocaux
+S3452,322,Tv,Internet 100Mbps,83.51,703,0,2023-01-14,TV
+S2742,323,Internet Fixe,Service Bancaire,10.48,731,0,2023-01-25,Data
+S3719,323,Services Financiers,Service Bancaire,26.77,343,1,2020-08-28,Appels vocaux
+S9972,324,Tv,Tv Payante,15.86,806,1,2022-07-29,TV
+S6778,324,Services Financiers,Service Bancaire,19.8,493,0,2023-05-08,SMS
+S2937,325,Internet Fixe,Tv Payante,37.11,641,1,2022-05-16,SMS
+S1892,325,Tv,Service Bancaire,88.59,747,1,2024-09-13,Appels vocaux
+S5095,326,Mobile,Service Bancaire,50.07,443,1,2021-06-05,TV
+S8322,327,Tv,Forfait 4G 20Go,99.23,971,0,2020-03-08,Data
+S9804,328,Tv,Forfait 4G 20Go,73.37,923,0,2022-08-27,Appels vocaux
+S6505,329,Mobile,Tv Payante,22.82,276,1,2021-05-10,SMS
+S2694,330,Tv,Internet 100Mbps,16.93,943,1,2020-03-03,Data
+S9239,330,Mobile,Internet 100Mbps,77.94,769,0,2024-10-27,Appels vocaux
+S9434,330,Internet Fixe,Tv Payante,46.39,962,1,2023-01-30,Data
+S4244,331,Tv,Tv Payante,15.65,145,0,2021-03-10,SMS
+S7547,331,Internet Fixe,Service Bancaire,91.78,590,1,2022-12-10,SMS
+S2267,331,Services Financiers,Tv Payante,60.96,491,0,2023-01-12,Appels vocaux
+S3235,332,Tv,Internet 100Mbps,60.31,176,0,2023-10-15,SMS
+S6510,332,Internet Fixe,Forfait 4G 20Go,78.45,710,0,2021-07-06,Data
+S4751,332,Tv,Forfait 4G 20Go,52.95,727,1,2024-03-27,Data
+S8689,333,Tv,Forfait 4G 20Go,82.57,203,1,2020-06-27,Appels vocaux
+S3711,333,Tv,Forfait 4G 20Go,20.64,774,0,2024-07-15,TV
+S5781,333,Internet Fixe,Internet 100Mbps,72.68,416,0,2023-01-14,Data
+S3148,334,Tv,Internet 100Mbps,70.7,431,1,2023-06-25,SMS
+S6536,334,Mobile,Internet 100Mbps,61.45,665,0,2023-03-29,TV
+S3864,334,Tv,Tv Payante,61.86,674,0,2023-02-07,SMS
+S7405,335,Services Financiers,Service Bancaire,76.24,149,1,2024-07-02,Appels vocaux
+S1508,336,Internet Fixe,Internet 100Mbps,12.4,46,0,2021-03-12,TV
+S2442,337,Internet Fixe,Tv Payante,27.47,117,0,2023-11-19,Data
+S4382,338,Internet Fixe,Internet 100Mbps,47.04,22,0,2024-04-05,Appels vocaux
+S1840,338,Tv,Internet 100Mbps,39.35,951,0,2023-03-19,SMS
+S4161,338,Mobile,Service Bancaire,77.16,744,0,2022-08-10,SMS
+S9982,339,Services Financiers,Internet 100Mbps,20.59,906,0,2021-06-29,Data
+S6737,340,Services Financiers,Tv Payante,86.88,460,0,2022-09-10,Appels vocaux
+S7521,341,Mobile,Tv Payante,96.45,326,0,2020-02-05,SMS
+S1416,342,Services Financiers,Tv Payante,50.03,871,0,2022-01-22,SMS
+S7488,343,Internet Fixe,Service Bancaire,89.28,772,1,2024-06-23,SMS
+S1695,344,Mobile,Tv Payante,30.93,208,1,2021-11-23,SMS
+S6210,344,Mobile,Tv Payante,40.88,180,1,2021-08-25,Appels vocaux
+S9625,345,Tv,Forfait 4G 20Go,32.1,895,1,2021-04-29,TV
+S6651,345,Mobile,Forfait 4G 20Go,68.79,634,0,2023-08-18,Data
+S5162,345,Tv,Forfait 4G 20Go,56.53,833,1,2023-03-11,Appels vocaux
+S6477,346,Mobile,Forfait 4G 20Go,46.65,574,1,2022-12-08,SMS
+S3631,346,Tv,Internet 100Mbps,27.16,65,0,2021-01-19,Appels vocaux
+S2328,346,Services Financiers,Tv Payante,42.21,110,0,2023-01-19,Data
+S5480,347,Services Financiers,Internet 100Mbps,87.74,34,1,2021-08-21,SMS
+S7237,347,Internet Fixe,Forfait 4G 20Go,67.77,620,0,2022-01-04,SMS
+S4002,348,Services Financiers,Service Bancaire,50.06,362,1,2021-09-13,SMS
+S2341,348,Tv,Tv Payante,73.44,349,0,2021-06-13,Appels vocaux
+S8865,349,Internet Fixe,Forfait 4G 20Go,23.45,847,1,2021-06-30,SMS
+S4121,349,Tv,Tv Payante,69.85,241,1,2024-04-08,Appels vocaux
+S3151,349,Internet Fixe,Internet 100Mbps,80.69,895,1,2024-09-09,SMS
+S5267,350,Internet Fixe,Internet 100Mbps,91.91,732,0,2023-12-26,Data
+S5218,350,Internet Fixe,Tv Payante,40.5,900,0,2022-08-11,Appels vocaux
+S4604,350,Internet Fixe,Service Bancaire,29.73,859,0,2024-01-03,SMS
+S2509,351,Tv,Internet 100Mbps,43.78,318,0,2021-12-04,TV
+S8113,351,Internet Fixe,Internet 100Mbps,84.54,458,0,2020-07-25,SMS
+S9555,352,Services Financiers,Forfait 4G 20Go,93.71,167,0,2024-07-17,Appels vocaux
+S9631,352,Internet Fixe,Service Bancaire,46.25,388,1,2023-05-21,TV
+S6329,352,Internet Fixe,Service Bancaire,60.94,776,1,2023-02-23,TV
+S9333,353,Internet Fixe,Internet 100Mbps,91.33,755,1,2024-10-28,Data
+S6814,354,Mobile,Internet 100Mbps,78.81,473,0,2022-01-12,Appels vocaux
+S8976,354,Services Financiers,Internet 100Mbps,32.46,487,1,2020-04-10,SMS
+S8932,354,Internet Fixe,Forfait 4G 20Go,21.82,869,0,2024-02-01,TV
+S8965,355,Mobile,Tv Payante,30.61,97,1,2023-01-22,Data
+S2043,355,Internet Fixe,Internet 100Mbps,59.23,215,0,2022-03-24,TV
+S5251,356,Internet Fixe,Tv Payante,85.75,976,0,2024-03-24,Data
+S2638,357,Mobile,Internet 100Mbps,74.66,269,1,2024-09-03,Appels vocaux
+S7465,357,Services Financiers,Tv Payante,33.31,105,1,2022-06-30,Data
+S4980,358,Internet Fixe,Service Bancaire,86.46,934,0,2020-03-26,Data
+S5960,359,Mobile,Tv Payante,95.26,399,1,2023-09-20,SMS
+S1902,360,Mobile,Forfait 4G 20Go,69.29,838,0,2020-01-09,SMS
+S1571,360,Tv,Internet 100Mbps,92.25,59,1,2022-02-02,TV
+S2244,361,Tv,Internet 100Mbps,48.89,79,0,2020-11-30,TV
+S2683,362,Internet Fixe,Tv Payante,51.74,279,0,2020-06-28,Appels vocaux
+S9548,363,Mobile,Tv Payante,47.27,359,0,2024-10-12,SMS
+S6765,363,Mobile,Tv Payante,17.99,594,1,2020-02-28,Appels vocaux
+S3113,363,Mobile,Service Bancaire,33.16,394,0,2023-01-15,Data
+S2219,364,Tv,Forfait 4G 20Go,40.77,261,0,2024-10-19,Appels vocaux
+S2871,365,Mobile,Forfait 4G 20Go,19.17,173,0,2021-07-02,Appels vocaux
+S9772,366,Tv,Forfait 4G 20Go,18.08,441,0,2024-03-13,Data
+S8185,367,Tv,Forfait 4G 20Go,82.1,463,0,2020-01-07,SMS
+S8280,367,Mobile,Tv Payante,12.19,667,0,2023-02-24,SMS
+S9235,368,Internet Fixe,Internet 100Mbps,75.81,547,0,2023-10-07,SMS
+S2780,368,Services Financiers,Internet 100Mbps,31.63,723,1,2020-01-23,TV
+S3446,369,Services Financiers,Forfait 4G 20Go,38.5,361,1,2023-02-04,Appels vocaux
+S4912,369,Internet Fixe,Tv Payante,14.35,779,1,2021-04-09,Appels vocaux
+S5886,369,Mobile,Internet 100Mbps,44.87,914,0,2023-08-25,Appels vocaux
+S4769,370,Internet Fixe,Service Bancaire,10.56,403,0,2022-02-11,TV
+S6432,371,Internet Fixe,Service Bancaire,83.9,823,1,2023-01-01,Data
+S3017,372,Internet Fixe,Service Bancaire,31.01,614,0,2021-05-10,SMS
+S5965,372,Services Financiers,Tv Payante,77.8,890,1,2023-08-08,Appels vocaux
+S7019,372,Tv,Service Bancaire,33.04,232,0,2022-12-18,Data
+S1764,373,Internet Fixe,Internet 100Mbps,80.99,829,1,2024-05-18,TV
+S9110,373,Internet Fixe,Service Bancaire,78.33,733,1,2021-06-02,TV
+S3663,373,Mobile,Internet 100Mbps,55.05,182,1,2021-05-05,SMS
+S6354,374,Internet Fixe,Service Bancaire,28.02,63,0,2022-03-05,SMS
+S2022,374,Services Financiers,Tv Payante,88.81,73,0,2022-09-16,Appels vocaux
+S3402,374,Internet Fixe,Service Bancaire,14.73,343,1,2024-07-19,SMS
+S2204,375,Internet Fixe,Service Bancaire,80.47,478,1,2023-08-26,SMS
+S3165,375,Services Financiers,Tv Payante,41.46,348,1,2022-04-04,Appels vocaux
+S7913,376,Mobile,Internet 100Mbps,15.11,234,0,2024-11-07,TV
+S3930,377,Tv,Service Bancaire,22.05,796,1,2021-12-04,SMS
+S5992,378,Tv,Service Bancaire,28.77,432,0,2022-01-23,SMS
+S6750,378,Tv,Forfait 4G 20Go,51.73,185,0,2023-03-29,TV
+S1618,378,Mobile,Forfait 4G 20Go,45.53,153,0,2021-11-13,Data
+S8699,379,Tv,Service Bancaire,72.41,326,0,2022-07-26,Data
+S3309,379,Internet Fixe,Forfait 4G 20Go,86.28,149,0,2024-06-24,SMS
+S8506,380,Tv,Service Bancaire,32.76,743,1,2021-12-25,Appels vocaux
+S9349,380,Internet Fixe,Service Bancaire,85.62,636,0,2021-07-22,Data
+S4534,380,Tv,Tv Payante,99.66,170,0,2022-12-09,Data
+S2100,381,Services Financiers,Service Bancaire,82.74,493,1,2020-09-07,SMS
+S3929,382,Services Financiers,Tv Payante,57.64,288,0,2022-10-11,Appels vocaux
+S5211,382,Internet Fixe,Tv Payante,82.06,310,1,2022-08-03,SMS
+S7797,383,Mobile,Service Bancaire,69.88,973,0,2020-07-05,Data
+S2202,384,Tv,Internet 100Mbps,66.36,849,0,2020-08-19,SMS
+S1322,384,Tv,Forfait 4G 20Go,86.66,806,1,2023-11-30,Appels vocaux
+S7764,384,Internet Fixe,Service Bancaire,80.84,788,0,2022-08-23,Data
+S3671,385,Internet Fixe,Tv Payante,19.89,840,0,2021-02-13,TV
+S7396,385,Mobile,Tv Payante,88.56,361,0,2024-07-23,Appels vocaux
+S8774,386,Internet Fixe,Forfait 4G 20Go,47.04,556,0,2021-12-25,Appels vocaux
+S7650,386,Services Financiers,Internet 100Mbps,38.57,153,0,2020-10-15,SMS
+S2286,387,Services Financiers,Tv Payante,49.86,282,0,2020-09-18,Data
+S5220,387,Internet Fixe,Internet 100Mbps,17.52,745,1,2022-03-08,SMS
+S1211,388,Mobile,Service Bancaire,80.24,767,1,2021-05-18,Data
+S6534,388,Mobile,Tv Payante,53.98,744,1,2023-08-06,TV
+S1778,388,Mobile,Forfait 4G 20Go,99.0,505,0,2024-05-31,Data
+S7924,389,Internet Fixe,Tv Payante,68.58,307,0,2024-07-22,Data
+S9143,389,Services Financiers,Internet 100Mbps,26.28,438,1,2024-03-11,TV
+S2743,390,Services Financiers,Internet 100Mbps,60.84,665,1,2024-11-26,SMS
+S8555,391,Internet Fixe,Tv Payante,53.76,155,0,2021-06-26,Appels vocaux
+S2316,391,Services Financiers,Service Bancaire,60.77,236,1,2022-01-09,TV
+S4239,392,Tv,Service Bancaire,13.65,218,0,2020-11-24,SMS
+S6431,393,Services Financiers,Internet 100Mbps,51.52,563,0,2024-12-22,TV
+S1393,393,Mobile,Forfait 4G 20Go,16.01,169,0,2022-05-27,Appels vocaux
+S1245,394,Services Financiers,Forfait 4G 20Go,38.89,750,1,2022-12-30,Data
+S6747,395,Tv,Internet 100Mbps,85.84,39,1,2023-10-29,Appels vocaux
+S2048,395,Services Financiers,Service Bancaire,17.28,489,0,2020-05-19,TV
+S9484,395,Services Financiers,Tv Payante,66.47,783,0,2020-12-10,TV
+S7135,396,Internet Fixe,Service Bancaire,21.36,99,1,2024-12-16,Data
+S7563,397,Services Financiers,Internet 100Mbps,29.73,165,1,2021-01-23,TV
+S2287,397,Internet Fixe,Internet 100Mbps,63.21,346,0,2023-09-07,TV
+S9575,398,Services Financiers,Tv Payante,52.09,764,0,2022-12-23,Data
+S9801,399,Internet Fixe,Tv Payante,44.18,657,1,2024-06-16,TV
+S7853,399,Mobile,Forfait 4G 20Go,99.0,75,0,2022-04-25,SMS
+S8377,400,Services Financiers,Service Bancaire,58.81,695,1,2023-12-28,TV
+S6289,401,Internet Fixe,Tv Payante,54.59,847,0,2021-08-20,TV
+S7492,402,Mobile,Service Bancaire,82.62,337,1,2022-11-19,Appels vocaux
+S8099,402,Internet Fixe,Internet 100Mbps,78.03,588,0,2020-05-07,TV
+S5967,402,Mobile,Forfait 4G 20Go,47.91,583,0,2020-04-23,SMS
+S6040,403,Mobile,Service Bancaire,54.23,989,0,2021-12-18,SMS
+S4367,403,Tv,Forfait 4G 20Go,65.78,306,1,2022-05-27,TV
+S4115,403,Mobile,Internet 100Mbps,73.22,573,0,2022-11-03,Data
+S2325,404,Tv,Service Bancaire,40.72,668,1,2023-11-15,Appels vocaux
+S3399,404,Services Financiers,Tv Payante,83.34,341,1,2022-06-24,SMS
+S1300,404,Tv,Service Bancaire,57.31,602,0,2024-06-13,Data
+S6201,405,Internet Fixe,Service Bancaire,12.65,407,0,2022-05-05,SMS
+S6852,405,Tv,Forfait 4G 20Go,12.42,324,1,2020-12-16,Appels vocaux
+S4957,405,Mobile,Internet 100Mbps,80.1,850,0,2020-04-03,SMS
+S1310,406,Mobile,Tv Payante,82.28,291,0,2022-10-23,Appels vocaux
+S2434,406,Services Financiers,Service Bancaire,24.34,743,0,2021-04-30,SMS
+S5379,406,Mobile,Service Bancaire,14.51,657,1,2021-07-27,TV
+S7967,407,Services Financiers,Forfait 4G 20Go,43.7,923,1,2024-12-23,Appels vocaux
+S9568,408,Tv,Internet 100Mbps,80.17,712,1,2023-10-01,SMS
+S3264,408,Mobile,Forfait 4G 20Go,20.02,148,0,2024-02-23,Appels vocaux
+S4051,408,Internet Fixe,Forfait 4G 20Go,95.15,215,0,2020-07-19,SMS
+S9244,409,Mobile,Internet 100Mbps,15.45,712,0,2024-08-24,TV
+S4271,410,Services Financiers,Internet 100Mbps,32.16,277,1,2023-05-27,TV
+S9259,410,Services Financiers,Service Bancaire,88.94,490,1,2020-02-23,SMS
+S7383,411,Internet Fixe,Tv Payante,17.06,908,0,2021-08-20,TV
+S9998,411,Internet Fixe,Tv Payante,74.8,523,1,2023-01-03,Appels vocaux
+S6325,412,Internet Fixe,Forfait 4G 20Go,80.69,53,0,2023-09-06,Appels vocaux
+S1322,412,Mobile,Service Bancaire,75.3,339,1,2022-08-19,Data
+S2684,413,Tv,Service Bancaire,38.87,7,0,2024-11-05,Appels vocaux
+S8493,413,Tv,Tv Payante,33.39,651,0,2023-11-12,TV
+S8415,414,Mobile,Tv Payante,19.24,207,0,2021-02-22,TV
+S8839,414,Tv,Internet 100Mbps,44.37,629,0,2024-08-25,TV
+S7901,415,Internet Fixe,Tv Payante,49.21,800,1,2024-05-17,Appels vocaux
+S4618,416,Internet Fixe,Internet 100Mbps,48.97,950,0,2024-08-26,Data
+S5885,416,Services Financiers,Forfait 4G 20Go,97.02,733,0,2020-02-02,TV
+S4989,417,Mobile,Internet 100Mbps,18.73,105,1,2020-01-09,Appels vocaux
+S2559,417,Tv,Service Bancaire,59.95,671,0,2024-11-28,Data
+S8226,417,Internet Fixe,Service Bancaire,54.41,335,0,2024-06-20,Appels vocaux
+S7501,418,Mobile,Service Bancaire,12.04,367,1,2022-09-30,SMS
+S7813,419,Internet Fixe,Service Bancaire,32.49,41,1,2024-01-18,Appels vocaux
+S9294,420,Services Financiers,Forfait 4G 20Go,20.7,692,1,2024-10-02,SMS
+S9050,420,Tv,Forfait 4G 20Go,13.92,716,0,2022-08-13,Data
+S4768,421,Mobile,Service Bancaire,16.27,325,1,2021-06-09,Appels vocaux
+S9441,421,Tv,Internet 100Mbps,65.05,10,1,2023-04-01,SMS
+S7861,421,Mobile,Internet 100Mbps,74.25,64,0,2023-08-06,SMS
+S4819,422,Tv,Forfait 4G 20Go,88.55,884,1,2022-08-05,Appels vocaux
+S8719,422,Internet Fixe,Service Bancaire,87.64,364,0,2021-01-17,Appels vocaux
+S1467,422,Tv,Service Bancaire,74.89,957,1,2023-10-22,Data
+S4953,423,Mobile,Tv Payante,61.29,829,1,2023-02-05,Data
+S7755,423,Internet Fixe,Internet 100Mbps,86.26,802,0,2022-10-21,TV
+S9448,423,Mobile,Forfait 4G 20Go,63.77,806,0,2023-02-13,Data
+S2656,424,Services Financiers,Service Bancaire,98.56,35,0,2023-10-03,Data
+S5452,424,Internet Fixe,Forfait 4G 20Go,47.63,604,1,2021-11-29,Appels vocaux
+S5216,424,Mobile,Service Bancaire,47.46,422,1,2020-01-04,SMS
+S9925,425,Services Financiers,Service Bancaire,76.23,794,0,2022-12-06,SMS
+S7296,425,Tv,Forfait 4G 20Go,86.4,67,1,2024-02-13,SMS
+S1200,426,Services Financiers,Tv Payante,30.3,983,1,2020-04-05,TV
+S7121,427,Services Financiers,Service Bancaire,34.34,130,1,2023-10-07,Data
+S8000,427,Tv,Internet 100Mbps,31.75,931,0,2022-07-03,Data
+S1520,427,Internet Fixe,Service Bancaire,54.68,536,1,2023-07-04,Appels vocaux
+S1411,428,Mobile,Forfait 4G 20Go,92.39,683,0,2020-07-12,Appels vocaux
+S4225,428,Services Financiers,Forfait 4G 20Go,64.79,536,0,2020-03-13,Data
+S1260,428,Internet Fixe,Forfait 4G 20Go,63.87,695,0,2021-08-07,Appels vocaux
+S6700,429,Tv,Service Bancaire,71.81,479,1,2022-11-30,SMS
+S9417,430,Tv,Internet 100Mbps,34.49,477,1,2022-08-19,TV
+S9984,431,Mobile,Service Bancaire,20.8,638,1,2020-08-23,SMS
+S9434,431,Internet Fixe,Forfait 4G 20Go,63.76,905,0,2024-09-25,Appels vocaux
+S4128,432,Tv,Service Bancaire,40.23,649,0,2022-03-11,Data
+S4317,433,Internet Fixe,Service Bancaire,38.46,946,1,2024-05-17,TV
+S2240,433,Services Financiers,Forfait 4G 20Go,76.82,837,0,2020-09-08,SMS
+S5657,434,Services Financiers,Internet 100Mbps,94.5,378,1,2020-10-30,TV
+S6074,434,Services Financiers,Forfait 4G 20Go,21.48,501,1,2020-09-21,Appels vocaux
+S5231,434,Internet Fixe,Forfait 4G 20Go,76.16,3,1,2022-02-07,SMS
+S1996,435,Tv,Internet 100Mbps,87.78,647,0,2022-08-07,TV
+S1253,435,Internet Fixe,Forfait 4G 20Go,68.16,316,1,2021-03-26,Data
+S6743,436,Tv,Internet 100Mbps,10.45,96,0,2023-09-26,TV
+S1656,436,Services Financiers,Service Bancaire,31.57,864,1,2020-08-09,SMS
+S1104,436,Mobile,Internet 100Mbps,79.14,724,0,2022-08-09,Appels vocaux
+S1668,437,Internet Fixe,Service Bancaire,89.36,473,1,2023-09-21,Appels vocaux
+S7879,437,Internet Fixe,Forfait 4G 20Go,69.86,247,0,2023-09-07,Data
+S2334,438,Services Financiers,Tv Payante,60.19,512,1,2020-09-25,Appels vocaux
+S5822,439,Services Financiers,Tv Payante,63.24,812,1,2023-04-04,SMS
+S7767,439,Services Financiers,Service Bancaire,66.0,762,0,2023-12-29,Appels vocaux
+S2091,440,Tv,Forfait 4G 20Go,88.88,356,1,2024-11-18,Appels vocaux
+S1543,440,Tv,Internet 100Mbps,98.39,244,1,2024-12-11,Appels vocaux
+S5951,441,Services Financiers,Internet 100Mbps,37.37,283,0,2022-02-27,TV
+S3924,442,Mobile,Tv Payante,21.34,42,1,2021-03-25,SMS
+S8206,443,Mobile,Forfait 4G 20Go,14.63,899,0,2022-05-28,TV
+S9189,443,Mobile,Internet 100Mbps,33.2,805,0,2024-08-12,Appels vocaux
+S2531,443,Services Financiers,Tv Payante,84.96,988,1,2021-06-25,Data
+S5192,444,Tv,Forfait 4G 20Go,60.16,512,0,2020-07-22,Appels vocaux
+S7544,444,Services Financiers,Forfait 4G 20Go,99.09,668,1,2022-04-28,TV
+S1526,445,Tv,Internet 100Mbps,36.96,980,1,2023-11-07,Data
+S8476,446,Internet Fixe,Internet 100Mbps,11.97,513,1,2021-06-29,Data
+S8055,446,Internet Fixe,Forfait 4G 20Go,22.77,392,1,2020-10-18,Appels vocaux
+S4708,446,Internet Fixe,Internet 100Mbps,60.91,461,0,2022-11-05,SMS
+S5018,447,Services Financiers,Forfait 4G 20Go,19.21,948,0,2024-08-14,SMS
+S7587,447,Internet Fixe,Internet 100Mbps,15.04,375,0,2023-11-20,SMS
+S9682,448,Internet Fixe,Forfait 4G 20Go,46.57,420,1,2024-03-24,SMS
+S7654,448,Services Financiers,Service Bancaire,63.38,987,0,2021-08-23,SMS
+S6414,448,Internet Fixe,Forfait 4G 20Go,56.61,639,0,2020-08-21,Appels vocaux
+S3795,449,Mobile,Internet 100Mbps,66.45,530,1,2021-12-15,Appels vocaux
+S7150,449,Mobile,Service Bancaire,69.07,633,1,2022-03-17,SMS
+S2223,449,Mobile,Service Bancaire,93.44,655,0,2024-01-01,Data
+S9909,450,Tv,Internet 100Mbps,65.81,839,1,2021-01-09,TV
+S9093,450,Tv,Internet 100Mbps,39.51,300,0,2024-05-11,SMS
+S5407,451,Mobile,Forfait 4G 20Go,13.78,868,0,2021-03-30,Appels vocaux
+S8293,451,Mobile,Tv Payante,51.65,299,1,2020-07-03,Appels vocaux
+S6612,452,Services Financiers,Tv Payante,61.87,75,1,2023-05-10,Appels vocaux
+S5405,452,Internet Fixe,Tv Payante,79.34,207,0,2023-01-01,TV
+S4551,453,Tv,Forfait 4G 20Go,81.08,29,1,2023-09-20,SMS
+S6167,454,Internet Fixe,Service Bancaire,64.94,736,0,2024-10-18,SMS
+S1442,454,Services Financiers,Internet 100Mbps,85.06,302,1,2022-02-02,Appels vocaux
+S6094,454,Internet Fixe,Internet 100Mbps,25.99,419,0,2023-12-28,TV
+S5278,455,Services Financiers,Service Bancaire,69.24,547,1,2023-03-05,TV
+S7381,456,Internet Fixe,Internet 100Mbps,40.77,244,1,2022-08-31,TV
+S8880,456,Internet Fixe,Service Bancaire,55.26,673,0,2021-08-10,Appels vocaux
+S9824,457,Services Financiers,Internet 100Mbps,29.33,963,1,2021-03-24,TV
+S8545,458,Services Financiers,Internet 100Mbps,74.33,11,1,2023-08-28,TV
+S5694,458,Mobile,Tv Payante,99.5,292,0,2024-10-18,Appels vocaux
+S6951,459,Tv,Internet 100Mbps,81.96,541,0,2023-02-14,TV
+S7310,459,Internet Fixe,Internet 100Mbps,13.56,854,1,2023-11-10,TV
+S2037,460,Tv,Internet 100Mbps,30.63,443,0,2024-11-15,TV
+S9827,461,Mobile,Forfait 4G 20Go,92.28,760,0,2023-10-01,Data
+S1896,462,Tv,Forfait 4G 20Go,78.19,929,1,2021-10-29,Data
+S4116,463,Tv,Tv Payante,57.24,693,0,2023-11-11,SMS
+S9789,463,Services Financiers,Tv Payante,84.25,600,0,2021-08-06,Data
+S6129,463,Internet Fixe,Forfait 4G 20Go,83.4,332,1,2020-03-12,Data
+S2520,464,Services Financiers,Service Bancaire,92.48,168,1,2024-04-23,TV
+S8985,464,Tv,Tv Payante,68.22,881,1,2020-04-23,TV
+S2596,464,Tv,Service Bancaire,51.3,605,1,2023-07-10,Appels vocaux
+S4163,465,Services Financiers,Forfait 4G 20Go,70.83,415,0,2021-08-01,Data
+S2233,466,Internet Fixe,Internet 100Mbps,21.65,910,0,2021-09-26,TV
+S5934,466,Tv,Tv Payante,75.9,842,0,2023-10-10,TV
+S1571,466,Services Financiers,Tv Payante,35.11,170,0,2023-10-06,Appels vocaux
+S5289,467,Mobile,Service Bancaire,46.62,171,0,2022-05-30,TV
+S7847,467,Mobile,Service Bancaire,42.8,91,0,2022-08-19,SMS
+S9338,468,Services Financiers,Forfait 4G 20Go,13.99,49,0,2022-11-16,SMS
+S7429,468,Internet Fixe,Internet 100Mbps,64.07,528,0,2023-09-17,Data
+S8706,468,Mobile,Tv Payante,16.79,546,0,2020-05-15,Data
+S1684,469,Tv,Service Bancaire,21.07,371,1,2020-10-02,TV
+S9546,469,Internet Fixe,Service Bancaire,70.58,750,0,2020-05-25,Appels vocaux
+S3637,470,Services Financiers,Internet 100Mbps,22.03,589,0,2023-04-10,TV
+S4803,470,Services Financiers,Internet 100Mbps,67.42,904,1,2024-04-09,Data
+S7699,471,Mobile,Service Bancaire,15.5,733,0,2022-08-19,TV
+S8542,472,Services Financiers,Forfait 4G 20Go,55.85,355,1,2023-11-24,Data
+S9226,473,Tv,Tv Payante,36.01,380,0,2024-08-24,SMS
+S7926,474,Internet Fixe,Tv Payante,35.83,29,1,2021-11-09,Appels vocaux
+S2816,474,Tv,Tv Payante,82.82,553,1,2020-10-26,TV
+S9044,474,Services Financiers,Internet 100Mbps,89.85,757,0,2024-10-28,SMS
+S6457,475,Mobile,Forfait 4G 20Go,42.18,582,1,2024-12-09,Data
+S7586,475,Internet Fixe,Service Bancaire,16.0,288,0,2020-03-08,Data
+S5688,476,Services Financiers,Service Bancaire,16.68,469,0,2024-07-04,Data
+S2173,477,Services Financiers,Internet 100Mbps,60.44,790,1,2024-05-08,TV
+S8582,477,Mobile,Service Bancaire,16.86,193,0,2021-03-26,SMS
+S1872,478,Tv,Forfait 4G 20Go,58.28,951,1,2024-11-17,Appels vocaux
+S2649,478,Internet Fixe,Service Bancaire,67.36,362,1,2020-04-15,TV
+S9476,478,Services Financiers,Service Bancaire,50.39,513,0,2021-03-23,Appels vocaux
+S7180,479,Tv,Internet 100Mbps,91.41,787,0,2024-03-08,Data
+S2207,480,Tv,Forfait 4G 20Go,33.39,219,1,2021-11-24,Appels vocaux
+S3851,480,Internet Fixe,Internet 100Mbps,77.86,500,1,2024-04-08,Data
+S9336,480,Services Financiers,Service Bancaire,10.21,317,0,2020-06-16,Appels vocaux
+S7088,481,Services Financiers,Service Bancaire,21.78,74,0,2022-04-21,TV
+S3638,482,Internet Fixe,Tv Payante,39.14,606,1,2024-07-25,Appels vocaux
+S5398,482,Internet Fixe,Internet 100Mbps,36.72,784,0,2023-07-05,TV
+S8217,483,Mobile,Service Bancaire,79.08,74,0,2023-05-29,SMS
+S5706,483,Tv,Service Bancaire,97.47,742,1,2022-10-30,TV
+S5866,483,Internet Fixe,Tv Payante,41.27,365,1,2022-06-04,TV
+S8705,484,Tv,Tv Payante,50.82,911,1,2022-11-12,Appels vocaux
+S7308,484,Internet Fixe,Internet 100Mbps,51.27,917,1,2021-10-02,SMS
+S8239,484,Services Financiers,Service Bancaire,99.53,387,1,2021-11-30,TV
+S3314,485,Mobile,Internet 100Mbps,29.65,60,0,2023-12-15,Appels vocaux
+S6526,485,Mobile,Service Bancaire,38.55,370,1,2020-01-17,Appels vocaux
+S1354,486,Services Financiers,Tv Payante,11.89,362,0,2025-01-07,SMS
+S5504,486,Mobile,Internet 100Mbps,34.74,749,0,2024-11-29,Appels vocaux
+S1572,487,Services Financiers,Internet 100Mbps,37.82,499,0,2023-09-27,Appels vocaux
+S9988,487,Tv,Internet 100Mbps,54.52,317,1,2020-03-22,TV
+S9122,488,Mobile,Service Bancaire,41.99,179,1,2022-11-10,SMS
+S6061,488,Services Financiers,Service Bancaire,86.32,339,1,2022-05-31,SMS
+S1892,488,Tv,Tv Payante,18.78,451,0,2024-11-05,SMS
+S7034,489,Services Financiers,Tv Payante,12.72,662,1,2024-01-19,TV
+S5333,489,Tv,Forfait 4G 20Go,57.75,572,0,2020-02-12,TV
+S3374,490,Services Financiers,Forfait 4G 20Go,35.34,217,1,2024-02-17,SMS
+S6705,490,Mobile,Service Bancaire,87.37,420,0,2020-08-14,TV
+S4469,490,Services Financiers,Internet 100Mbps,75.04,354,0,2024-10-27,TV
+S4110,491,Services Financiers,Internet 100Mbps,34.82,453,1,2024-01-16,Data
+S8466,491,Internet Fixe,Internet 100Mbps,12.13,343,0,2023-02-26,TV
+S1226,492,Internet Fixe,Service Bancaire,58.68,228,0,2022-09-29,SMS
+S9079,492,Tv,Service Bancaire,25.09,539,0,2023-10-22,Appels vocaux
+S1473,493,Services Financiers,Forfait 4G 20Go,79.73,493,0,2021-06-03,Data
+S3102,493,Tv,Forfait 4G 20Go,45.66,764,1,2023-03-14,Data
+S9403,493,Services Financiers,Forfait 4G 20Go,84.58,827,0,2023-11-26,Appels vocaux
+S2867,494,Tv,Forfait 4G 20Go,63.31,73,1,2021-06-01,TV
+S3048,494,Services Financiers,Internet 100Mbps,69.51,584,1,2022-09-04,Appels vocaux
+S2313,494,Internet Fixe,Service Bancaire,57.44,961,0,2022-12-29,SMS
+S4228,495,Mobile,Tv Payante,46.91,977,0,2022-07-01,Data
+S1935,496,Mobile,Forfait 4G 20Go,15.79,699,1,2021-09-28,TV
+S9131,496,Tv,Tv Payante,10.79,345,0,2024-05-28,TV
+S5595,496,Tv,Service Bancaire,41.53,116,0,2023-03-11,TV
+S4503,497,Internet Fixe,Tv Payante,10.91,566,1,2023-05-19,TV
+S5199,497,Services Financiers,Internet 100Mbps,59.35,282,1,2024-01-11,SMS
+S8460,498,Mobile,Forfait 4G 20Go,38.44,20,0,2020-12-04,TV
+S4923,498,Services Financiers,Service Bancaire,47.97,621,0,2021-10-07,Data
+S7594,498,Internet Fixe,Tv Payante,87.37,329,1,2022-07-15,SMS
+S6181,499,Mobile,Internet 100Mbps,53.78,553,0,2021-07-12,TV
+S9606,499,Internet Fixe,Forfait 4G 20Go,95.76,832,0,2022-01-27,Appels vocaux
+S6712,500,Tv,Service Bancaire,99.72,952,0,2022-07-12,Appels vocaux
+S3873,500,Services Financiers,Service Bancaire,23.57,654,0,2024-07-03,SMS
+S4921,501,Services Financiers,Forfait 4G 20Go,90.65,88,0,2024-07-16,Data
+S1671,501,Services Financiers,Forfait 4G 20Go,21.21,546,1,2022-02-16,Appels vocaux
+S8573,502,Services Financiers,Internet 100Mbps,10.85,683,0,2024-07-19,Data
+S2921,502,Services Financiers,Tv Payante,52.11,161,0,2024-07-23,Appels vocaux
+S3097,502,Services Financiers,Internet 100Mbps,31.06,855,1,2023-09-18,SMS
+S7047,503,Internet Fixe,Service Bancaire,45.21,11,1,2024-08-18,TV
+S5356,503,Mobile,Service Bancaire,19.46,607,0,2024-02-25,TV
+S1365,503,Mobile,Forfait 4G 20Go,24.05,455,0,2022-01-24,Data
+S5510,504,Services Financiers,Forfait 4G 20Go,56.59,902,0,2022-05-25,Data
+S6703,504,Services Financiers,Internet 100Mbps,50.29,651,1,2022-10-20,Data
+S4065,504,Services Financiers,Tv Payante,19.06,144,1,2020-07-28,Data
+S5385,505,Tv,Forfait 4G 20Go,22.65,519,1,2021-06-28,SMS
+S9289,505,Mobile,Forfait 4G 20Go,25.03,281,0,2024-11-13,Appels vocaux
+S6841,506,Tv,Forfait 4G 20Go,41.34,496,0,2020-08-26,Data
+S7429,506,Tv,Internet 100Mbps,62.26,524,1,2021-08-24,SMS
+S1187,507,Tv,Tv Payante,66.02,229,0,2024-07-21,SMS
+S5432,507,Mobile,Tv Payante,28.52,688,1,2022-12-08,SMS
+S3946,508,Tv,Service Bancaire,44.75,433,0,2020-06-11,SMS
+S2780,509,Mobile,Forfait 4G 20Go,79.79,909,1,2020-04-03,Appels vocaux
+S4090,510,Internet Fixe,Internet 100Mbps,16.0,647,0,2020-07-14,Appels vocaux
+S6774,510,Tv,Service Bancaire,17.15,195,0,2022-05-10,Appels vocaux
+S6614,510,Services Financiers,Internet 100Mbps,93.36,291,0,2025-01-12,TV
+S4381,511,Mobile,Forfait 4G 20Go,51.47,150,1,2024-08-14,TV
+S7636,512,Internet Fixe,Forfait 4G 20Go,33.23,149,0,2024-05-03,Appels vocaux
+S5330,512,Internet Fixe,Service Bancaire,86.17,771,0,2022-10-27,Appels vocaux
+S5307,512,Tv,Service Bancaire,49.75,727,0,2024-11-19,Appels vocaux
+S4396,513,Internet Fixe,Forfait 4G 20Go,15.2,520,1,2024-04-02,Appels vocaux
+S8054,513,Internet Fixe,Tv Payante,38.02,894,1,2023-12-05,SMS
+S7735,513,Internet Fixe,Internet 100Mbps,48.38,754,1,2022-11-16,SMS
+S3354,514,Internet Fixe,Service Bancaire,82.4,500,1,2020-10-13,TV
+S6506,514,Mobile,Tv Payante,37.99,110,1,2020-02-09,SMS
+S2737,515,Mobile,Service Bancaire,44.91,801,1,2022-07-10,SMS
+S2093,516,Tv,Internet 100Mbps,77.88,239,0,2023-08-20,Data
+S5879,516,Mobile,Forfait 4G 20Go,10.1,793,0,2024-03-10,SMS
+S1604,516,Services Financiers,Internet 100Mbps,83.74,447,0,2021-03-31,Appels vocaux
+S5533,517,Tv,Forfait 4G 20Go,17.6,116,0,2022-11-25,SMS
+S8212,518,Internet Fixe,Internet 100Mbps,22.0,545,0,2023-10-11,TV
+S8416,518,Services Financiers,Internet 100Mbps,49.59,371,1,2022-05-08,TV
+S5274,518,Tv,Service Bancaire,11.36,63,1,2021-07-02,Appels vocaux
+S2893,519,Tv,Service Bancaire,41.13,877,0,2021-07-29,TV
+S6752,520,Services Financiers,Forfait 4G 20Go,11.91,726,0,2024-02-19,Data
+S5388,520,Mobile,Internet 100Mbps,60.33,567,0,2022-01-13,TV
+S8504,521,Services Financiers,Forfait 4G 20Go,24.9,724,1,2021-12-31,SMS
+S4714,521,Internet Fixe,Forfait 4G 20Go,25.11,640,0,2021-12-12,SMS
+S7675,521,Tv,Forfait 4G 20Go,47.2,786,1,2020-06-04,TV
+S5135,522,Services Financiers,Tv Payante,50.17,980,1,2020-10-04,SMS
+S9654,523,Internet Fixe,Internet 100Mbps,20.27,17,0,2020-04-16,SMS
+S2784,524,Tv,Forfait 4G 20Go,62.46,600,1,2021-09-14,SMS
+S1879,524,Mobile,Internet 100Mbps,75.85,938,0,2023-03-30,Data
+S2891,524,Mobile,Internet 100Mbps,96.39,641,0,2020-09-18,Data
+S7953,525,Tv,Forfait 4G 20Go,18.42,352,1,2022-11-23,Appels vocaux
+S7641,525,Services Financiers,Tv Payante,30.75,728,0,2022-11-25,SMS
+S5736,526,Tv,Service Bancaire,72.2,356,1,2023-12-12,SMS
+S5822,526,Mobile,Internet 100Mbps,14.8,33,1,2022-04-02,Appels vocaux
+S4853,526,Internet Fixe,Forfait 4G 20Go,51.05,972,1,2023-03-23,Data
+S3272,527,Mobile,Tv Payante,44.26,309,1,2023-04-27,Data
+S1926,527,Mobile,Tv Payante,74.54,99,1,2022-05-30,TV
+S4500,528,Tv,Service Bancaire,69.3,7,0,2024-01-08,TV
+S1540,528,Services Financiers,Internet 100Mbps,38.41,770,0,2020-08-13,TV
+S4229,528,Internet Fixe,Internet 100Mbps,81.53,387,0,2020-08-26,Appels vocaux
+S7283,529,Services Financiers,Tv Payante,29.52,967,1,2023-08-19,Data
+S6704,529,Tv,Service Bancaire,81.95,397,0,2024-06-12,Appels vocaux
+S9980,530,Mobile,Tv Payante,21.36,230,0,2023-01-30,Data
+S5586,530,Mobile,Service Bancaire,26.05,550,1,2022-11-21,TV
+S3105,531,Internet Fixe,Service Bancaire,54.96,827,1,2021-08-05,TV
+S1262,531,Services Financiers,Forfait 4G 20Go,98.02,247,1,2024-09-10,Appels vocaux
+S8465,532,Services Financiers,Forfait 4G 20Go,58.47,444,0,2023-07-08,TV
+S5754,532,Mobile,Forfait 4G 20Go,79.26,164,1,2020-02-27,SMS
+S5199,533,Internet Fixe,Service Bancaire,77.8,455,0,2022-12-18,TV
+S3709,533,Mobile,Tv Payante,62.9,515,0,2022-08-15,TV
+S5203,534,Mobile,Internet 100Mbps,67.35,922,0,2021-01-28,Appels vocaux
+S8312,534,Services Financiers,Forfait 4G 20Go,22.37,350,0,2023-11-18,Appels vocaux
+S5848,534,Mobile,Internet 100Mbps,47.06,200,1,2024-12-26,TV
+S6752,535,Services Financiers,Internet 100Mbps,11.76,343,0,2020-04-03,TV
+S3071,536,Internet Fixe,Forfait 4G 20Go,61.23,629,1,2022-07-01,SMS
+S8042,536,Services Financiers,Service Bancaire,47.01,817,0,2023-12-16,TV
+S2252,536,Services Financiers,Tv Payante,95.99,225,0,2024-12-30,SMS
+S3817,537,Services Financiers,Internet 100Mbps,69.01,670,1,2021-12-06,Appels vocaux
+S2520,537,Mobile,Service Bancaire,80.94,776,1,2023-12-12,Appels vocaux
+S2255,538,Mobile,Service Bancaire,49.89,430,0,2021-08-26,Appels vocaux
+S3840,539,Mobile,Service Bancaire,45.63,116,1,2021-12-11,SMS
+S4946,539,Services Financiers,Service Bancaire,42.48,302,1,2021-11-10,Data
+S3738,539,Mobile,Internet 100Mbps,79.29,183,1,2024-11-04,Appels vocaux
+S4924,540,Tv,Tv Payante,70.45,234,1,2020-03-18,TV
+S9295,540,Services Financiers,Forfait 4G 20Go,64.25,892,1,2024-09-12,Data
+S1890,541,Tv,Tv Payante,17.45,188,1,2021-11-20,TV
+S6145,541,Services Financiers,Internet 100Mbps,12.63,13,0,2023-05-08,Data
+S2077,542,Services Financiers,Internet 100Mbps,10.76,816,0,2024-07-18,Appels vocaux
+S9796,542,Internet Fixe,Internet 100Mbps,25.45,43,1,2020-03-18,SMS
+S9299,543,Tv,Forfait 4G 20Go,62.74,307,0,2023-09-24,Data
+S4733,543,Services Financiers,Internet 100Mbps,45.27,671,1,2021-07-02,Data
+S5800,543,Mobile,Internet 100Mbps,52.21,501,1,2023-05-21,Appels vocaux
+S3093,544,Mobile,Forfait 4G 20Go,20.74,465,0,2021-06-25,Data
+S1949,544,Services Financiers,Tv Payante,81.97,947,1,2020-05-16,Data
+S8551,544,Services Financiers,Tv Payante,94.82,559,1,2024-07-15,Data
+S1185,545,Mobile,Forfait 4G 20Go,90.97,350,0,2023-05-13,SMS
+S5860,545,Tv,Tv Payante,72.22,256,1,2024-08-07,TV
+S5727,546,Tv,Forfait 4G 20Go,88.24,110,0,2023-01-29,Data
+S3572,546,Mobile,Tv Payante,63.81,694,0,2025-01-18,SMS
+S3249,546,Mobile,Internet 100Mbps,53.66,356,1,2021-02-06,TV
+S2536,547,Services Financiers,Forfait 4G 20Go,37.13,14,0,2022-12-28,SMS
+S3076,548,Services Financiers,Service Bancaire,24.66,908,0,2022-09-20,SMS
+S3905,548,Tv,Service Bancaire,39.21,879,0,2023-01-18,Appels vocaux
+S9201,548,Mobile,Forfait 4G 20Go,54.01,843,1,2021-03-17,Appels vocaux
+S1054,549,Mobile,Forfait 4G 20Go,59.53,92,1,2024-09-12,Appels vocaux
+S7047,549,Tv,Tv Payante,22.97,479,0,2023-02-25,Data
+S4858,549,Mobile,Tv Payante,62.53,322,0,2024-01-07,SMS
+S9053,550,Mobile,Service Bancaire,86.54,741,1,2020-04-20,TV
+S5470,550,Tv,Internet 100Mbps,14.08,203,0,2020-10-08,TV
+S5213,551,Internet Fixe,Service Bancaire,56.65,247,0,2022-11-06,TV
+S8313,552,Services Financiers,Internet 100Mbps,15.43,927,0,2022-12-11,SMS
+S5573,552,Mobile,Forfait 4G 20Go,13.42,418,1,2021-07-28,TV
+S1011,553,Internet Fixe,Tv Payante,70.62,23,1,2024-02-19,SMS
+S3291,553,Tv,Forfait 4G 20Go,93.66,446,0,2023-04-26,TV
+S9866,553,Internet Fixe,Forfait 4G 20Go,31.3,741,0,2021-03-31,SMS
+S9052,554,Internet Fixe,Service Bancaire,67.75,620,0,2020-06-07,TV
+S6286,554,Services Financiers,Tv Payante,30.79,470,0,2024-01-26,Appels vocaux
+S1911,554,Tv,Forfait 4G 20Go,98.94,19,0,2024-11-19,TV
+S1296,555,Mobile,Service Bancaire,35.82,205,1,2024-04-29,Appels vocaux
+S7839,555,Mobile,Internet 100Mbps,84.78,176,0,2023-01-08,TV
+S6082,555,Mobile,Internet 100Mbps,14.18,821,1,2020-02-14,TV
+S3047,556,Mobile,Service Bancaire,28.1,352,1,2023-03-19,Data
+S1452,556,Services Financiers,Tv Payante,86.1,748,0,2023-12-26,TV
+S5489,556,Mobile,Internet 100Mbps,14.2,28,0,2023-04-18,Data
+S4220,557,Services Financiers,Forfait 4G 20Go,75.97,373,0,2024-08-30,TV
+S6527,557,Tv,Tv Payante,66.77,506,0,2024-03-02,Appels vocaux
+S1485,558,Internet Fixe,Tv Payante,52.33,925,0,2023-05-06,Appels vocaux
+S2224,558,Services Financiers,Internet 100Mbps,89.86,732,0,2020-01-24,Appels vocaux
+S4479,559,Tv,Internet 100Mbps,95.35,155,1,2024-04-02,SMS
+S9559,560,Internet Fixe,Service Bancaire,69.38,305,0,2020-04-17,SMS
+S6942,561,Tv,Tv Payante,49.7,345,1,2024-11-24,TV
+S9863,562,Services Financiers,Service Bancaire,43.51,599,0,2020-07-27,Appels vocaux
+S4134,563,Internet Fixe,Internet 100Mbps,63.92,765,1,2023-06-24,Appels vocaux
+S3105,564,Internet Fixe,Service Bancaire,60.5,726,0,2023-10-26,SMS
+S2524,564,Mobile,Tv Payante,14.58,445,0,2020-01-18,Appels vocaux
+S7841,564,Tv,Tv Payante,56.02,715,0,2020-01-25,Appels vocaux
+S3815,565,Tv,Forfait 4G 20Go,74.8,758,1,2024-05-05,Appels vocaux
+S7288,565,Internet Fixe,Tv Payante,89.58,699,0,2020-11-17,Appels vocaux
+S1006,565,Services Financiers,Tv Payante,56.46,988,0,2021-08-19,TV
+S7439,566,Mobile,Service Bancaire,14.87,394,1,2023-10-12,SMS
+S6988,567,Services Financiers,Tv Payante,61.43,49,1,2023-09-06,Appels vocaux
+S7624,567,Internet Fixe,Forfait 4G 20Go,57.48,55,0,2024-11-29,TV
+S4245,568,Tv,Service Bancaire,72.71,776,0,2022-03-16,Appels vocaux
+S3623,568,Services Financiers,Internet 100Mbps,25.79,394,1,2023-11-25,SMS
+S8398,569,Mobile,Internet 100Mbps,66.93,852,0,2022-02-25,Appels vocaux
+S7322,569,Mobile,Tv Payante,67.36,44,0,2020-09-06,Appels vocaux
+S6614,569,Tv,Service Bancaire,90.54,910,1,2022-12-28,SMS
+S8588,570,Tv,Forfait 4G 20Go,26.02,1,1,2022-10-26,TV
+S3888,570,Internet Fixe,Internet 100Mbps,81.98,110,0,2021-04-09,SMS
+S2342,571,Tv,Internet 100Mbps,56.25,534,1,2023-09-15,SMS
+S9091,571,Tv,Forfait 4G 20Go,59.08,274,1,2024-02-05,TV
+S4680,571,Internet Fixe,Internet 100Mbps,33.46,936,1,2020-05-14,SMS
+S3949,572,Services Financiers,Internet 100Mbps,10.6,685,1,2020-09-27,TV
+S3157,572,Mobile,Service Bancaire,39.19,358,1,2024-02-07,TV
+S1195,573,Internet Fixe,Service Bancaire,83.35,801,0,2021-10-01,Data
+S3072,573,Mobile,Forfait 4G 20Go,98.01,257,1,2021-05-21,SMS
+S8100,574,Tv,Forfait 4G 20Go,87.59,709,1,2023-02-06,Appels vocaux
+S8253,575,Internet Fixe,Forfait 4G 20Go,25.77,902,0,2022-04-18,SMS
+S5436,576,Services Financiers,Internet 100Mbps,12.83,267,1,2022-07-01,SMS
+S6842,576,Mobile,Service Bancaire,10.81,719,0,2023-04-24,Appels vocaux
+S5721,577,Mobile,Service Bancaire,75.3,233,0,2020-05-04,TV
+S9970,577,Internet Fixe,Tv Payante,53.7,99,0,2020-02-26,SMS
+S7629,578,Mobile,Service Bancaire,82.26,149,1,2021-11-09,Appels vocaux
+S9510,579,Tv,Internet 100Mbps,75.21,950,1,2020-10-08,Appels vocaux
+S2906,579,Mobile,Forfait 4G 20Go,22.58,513,0,2021-06-21,TV
+S2778,580,Mobile,Forfait 4G 20Go,72.57,594,0,2023-04-04,TV
+S1801,580,Services Financiers,Service Bancaire,97.25,301,1,2023-06-28,Data
+S6534,580,Tv,Forfait 4G 20Go,48.23,21,0,2022-02-01,Appels vocaux
+S6065,581,Services Financiers,Tv Payante,50.98,99,1,2024-03-31,SMS
+S6290,581,Services Financiers,Forfait 4G 20Go,75.62,912,0,2024-06-08,SMS
+S1106,582,Internet Fixe,Internet 100Mbps,78.14,988,1,2021-01-06,Appels vocaux
+S3015,583,Tv,Tv Payante,39.11,624,1,2023-10-09,SMS
+S4617,583,Tv,Tv Payante,14.91,355,0,2024-10-23,SMS
+S3585,584,Tv,Forfait 4G 20Go,54.97,78,0,2024-06-13,Appels vocaux
+S2441,584,Tv,Forfait 4G 20Go,88.71,788,0,2021-07-11,SMS
+S9558,584,Mobile,Tv Payante,61.8,209,1,2025-01-15,TV
+S2823,585,Internet Fixe,Internet 100Mbps,73.55,409,1,2021-05-26,Data
+S6256,585,Mobile,Forfait 4G 20Go,10.35,619,1,2023-09-14,SMS
+S7063,585,Services Financiers,Forfait 4G 20Go,14.81,194,0,2024-04-02,Data
+S9351,586,Services Financiers,Forfait 4G 20Go,21.24,695,1,2022-12-14,Data
+S2370,586,Internet Fixe,Forfait 4G 20Go,96.88,880,1,2020-12-01,Appels vocaux
+S5431,587,Services Financiers,Internet 100Mbps,22.1,971,1,2022-05-27,SMS
+S6402,588,Mobile,Service Bancaire,62.04,828,1,2020-04-07,Data
+S3437,588,Internet Fixe,Tv Payante,33.09,853,1,2023-04-19,Appels vocaux
+S2563,589,Tv,Tv Payante,93.14,717,0,2020-01-28,Appels vocaux
+S6283,589,Internet Fixe,Tv Payante,33.46,398,1,2024-11-05,TV
+S3261,590,Internet Fixe,Tv Payante,40.1,949,1,2024-06-24,Data
+S4423,590,Tv,Forfait 4G 20Go,50.42,891,0,2020-02-06,Data
+S1177,590,Services Financiers,Internet 100Mbps,45.98,285,1,2022-11-22,Appels vocaux
+S3567,591,Services Financiers,Forfait 4G 20Go,49.87,104,0,2024-07-07,Data
+S4608,591,Internet Fixe,Forfait 4G 20Go,36.54,264,1,2020-02-03,Data
+S1476,591,Mobile,Internet 100Mbps,23.51,477,1,2024-02-12,Appels vocaux
+S6628,592,Tv,Service Bancaire,43.78,669,0,2020-05-09,TV
+S4434,593,Tv,Internet 100Mbps,27.44,649,0,2022-02-21,Data
+S3882,593,Mobile,Service Bancaire,52.64,389,1,2024-10-31,TV
+S2621,594,Services Financiers,Service Bancaire,33.35,175,0,2021-11-03,Data
+S5772,595,Internet Fixe,Service Bancaire,77.35,777,1,2020-10-15,SMS
+S7035,596,Mobile,Service Bancaire,24.2,145,0,2020-09-06,Data
+S3979,596,Tv,Internet 100Mbps,93.91,266,1,2021-01-17,TV
+S1340,597,Services Financiers,Service Bancaire,79.48,291,0,2023-10-24,TV
+S1303,597,Tv,Service Bancaire,32.11,355,1,2020-09-12,Appels vocaux
+S1391,598,Tv,Forfait 4G 20Go,25.57,975,0,2022-02-26,Appels vocaux
+S7831,599,Services Financiers,Tv Payante,10.75,872,1,2024-10-22,Appels vocaux
+S5396,600,Tv,Service Bancaire,76.59,199,0,2021-10-02,Data
+S9657,601,Services Financiers,Service Bancaire,18.39,914,1,2024-06-25,Appels vocaux
+S9881,602,Tv,Tv Payante,51.94,483,0,2020-12-14,Appels vocaux
+S6269,602,Tv,Internet 100Mbps,52.77,596,1,2021-06-11,TV
+S5862,603,Internet Fixe,Service Bancaire,17.07,847,0,2021-05-09,SMS
+S4315,604,Tv,Forfait 4G 20Go,24.35,882,0,2023-04-05,Appels vocaux
+S9035,604,Mobile,Internet 100Mbps,25.84,856,1,2020-09-08,Appels vocaux
+S4244,605,Internet Fixe,Service Bancaire,53.11,997,1,2020-03-03,SMS
+S5508,605,Mobile,Internet 100Mbps,62.17,584,1,2024-07-26,Data
+S7404,606,Mobile,Forfait 4G 20Go,50.72,221,1,2021-01-04,Appels vocaux
+S9605,606,Internet Fixe,Internet 100Mbps,81.87,961,0,2023-06-04,TV
+S9432,606,Internet Fixe,Internet 100Mbps,68.04,832,1,2020-09-30,Data
+S5918,607,Tv,Service Bancaire,98.77,430,1,2020-12-27,Data
+S1340,608,Services Financiers,Internet 100Mbps,39.45,839,0,2020-07-27,SMS
+S8212,608,Internet Fixe,Internet 100Mbps,34.32,71,1,2022-06-30,Appels vocaux
+S4119,608,Services Financiers,Internet 100Mbps,63.16,234,1,2023-05-28,Appels vocaux
+S9058,609,Mobile,Forfait 4G 20Go,67.6,93,0,2020-08-16,TV
+S6717,609,Mobile,Internet 100Mbps,70.16,483,0,2023-06-28,Appels vocaux
+S7496,609,Mobile,Service Bancaire,59.74,67,1,2021-12-08,TV
+S5109,610,Mobile,Tv Payante,62.11,520,1,2021-08-31,Appels vocaux
+S6555,611,Tv,Forfait 4G 20Go,67.62,421,1,2023-05-05,Appels vocaux
+S5978,611,Mobile,Forfait 4G 20Go,65.36,97,0,2022-07-26,TV
+S7850,612,Tv,Internet 100Mbps,33.57,343,1,2023-08-24,Appels vocaux
+S2801,612,Tv,Tv Payante,95.81,215,1,2023-11-03,TV
+S8802,612,Mobile,Service Bancaire,52.15,551,0,2024-02-24,SMS
+S1400,613,Mobile,Service Bancaire,56.75,97,1,2024-12-24,Appels vocaux
+S1436,614,Mobile,Service Bancaire,24.39,382,1,2024-04-18,Appels vocaux
+S9233,614,Services Financiers,Service Bancaire,69.4,278,1,2024-09-08,Appels vocaux
+S8453,614,Mobile,Service Bancaire,58.27,777,1,2022-12-21,Data
+S8169,615,Services Financiers,Tv Payante,73.66,891,1,2020-12-23,Appels vocaux
+S4528,615,Internet Fixe,Service Bancaire,88.74,828,0,2023-11-18,Appels vocaux
+S9387,616,Services Financiers,Forfait 4G 20Go,18.09,734,1,2020-08-06,TV
+S7951,617,Mobile,Internet 100Mbps,42.56,903,0,2025-01-08,TV
+S5879,617,Mobile,Service Bancaire,44.79,14,0,2022-10-30,Data
+S3253,618,Tv,Service Bancaire,87.46,431,0,2024-06-19,SMS
+S3225,618,Internet Fixe,Internet 100Mbps,85.56,394,1,2024-06-22,SMS
+S1913,618,Services Financiers,Tv Payante,70.33,789,0,2021-07-14,TV
+S3629,619,Tv,Tv Payante,17.14,871,1,2023-05-01,TV
+S9329,620,Mobile,Service Bancaire,12.72,82,0,2020-12-31,Data
+S4988,620,Tv,Forfait 4G 20Go,71.47,933,0,2022-02-08,SMS
+S3838,621,Internet Fixe,Forfait 4G 20Go,73.39,119,0,2021-02-08,SMS
+S5386,622,Mobile,Forfait 4G 20Go,12.22,390,0,2023-07-24,Data
+S8630,622,Internet Fixe,Forfait 4G 20Go,86.0,682,1,2023-08-30,SMS
+S8978,622,Mobile,Tv Payante,51.61,909,1,2024-12-12,Appels vocaux
+S2969,623,Tv,Tv Payante,74.42,742,1,2024-02-18,TV
+S9531,623,Tv,Internet 100Mbps,48.3,587,1,2021-11-02,Data
+S7039,623,Tv,Service Bancaire,74.79,365,1,2023-10-29,TV
+S6138,624,Tv,Forfait 4G 20Go,85.38,752,0,2024-04-08,SMS
+S9666,624,Mobile,Internet 100Mbps,59.55,830,0,2023-12-04,Appels vocaux
+S1412,625,Services Financiers,Internet 100Mbps,50.48,807,1,2021-04-02,TV
+S3872,625,Tv,Tv Payante,16.69,413,1,2021-03-01,Data
+S2224,625,Mobile,Forfait 4G 20Go,50.59,575,0,2020-05-02,Appels vocaux
+S3643,626,Services Financiers,Service Bancaire,73.02,146,0,2020-08-31,Data
+S3079,627,Mobile,Tv Payante,76.2,202,1,2024-02-25,SMS
+S9467,627,Services Financiers,Service Bancaire,35.65,320,1,2022-09-12,Appels vocaux
+S1942,627,Tv,Internet 100Mbps,43.83,397,0,2022-08-15,Data
+S5612,628,Mobile,Tv Payante,25.12,786,0,2022-12-11,SMS
+S5501,629,Mobile,Internet 100Mbps,70.05,522,0,2022-01-14,TV
+S2270,629,Internet Fixe,Forfait 4G 20Go,73.2,609,0,2020-03-16,TV
+S9739,630,Mobile,Internet 100Mbps,82.17,454,1,2022-07-26,TV
+S9123,631,Mobile,Tv Payante,33.6,984,1,2020-08-19,Data
+S1979,631,Internet Fixe,Tv Payante,11.69,927,1,2023-03-17,Data
+S4817,631,Tv,Tv Payante,91.06,982,0,2020-01-03,SMS
+S8368,632,Services Financiers,Tv Payante,32.6,236,1,2022-07-28,Appels vocaux
+S5932,632,Services Financiers,Internet 100Mbps,13.22,423,0,2020-09-13,SMS
+S8128,632,Internet Fixe,Internet 100Mbps,50.45,651,0,2024-12-23,Data
+S1417,633,Mobile,Internet 100Mbps,58.39,816,1,2023-12-01,TV
+S3674,633,Services Financiers,Service Bancaire,57.15,104,1,2023-06-01,SMS
+S5757,633,Internet Fixe,Tv Payante,63.37,294,1,2021-06-16,Data
+S1276,634,Tv,Service Bancaire,98.87,580,0,2022-08-23,Data
+S8910,634,Services Financiers,Service Bancaire,95.64,45,0,2024-07-08,Data
+S4526,634,Mobile,Service Bancaire,49.31,444,0,2020-06-26,Appels vocaux
+S2055,635,Tv,Tv Payante,26.28,452,1,2024-06-08,TV
+S3312,635,Tv,Forfait 4G 20Go,23.88,255,1,2020-10-11,Data
+S1847,635,Mobile,Internet 100Mbps,79.86,454,1,2020-11-06,TV
+S8315,636,Internet Fixe,Tv Payante,14.73,549,1,2024-12-30,Appels vocaux
+S7543,636,Mobile,Forfait 4G 20Go,38.66,548,1,2024-09-22,TV
+S7332,636,Mobile,Internet 100Mbps,71.43,125,0,2020-02-26,Appels vocaux
+S4318,637,Mobile,Service Bancaire,93.83,572,0,2022-12-04,Appels vocaux
+S7562,638,Tv,Service Bancaire,26.9,732,1,2023-12-16,Appels vocaux
+S8413,638,Tv,Service Bancaire,41.69,819,0,2021-04-22,Appels vocaux
+S7426,638,Services Financiers,Forfait 4G 20Go,12.44,648,0,2024-10-06,TV
+S8770,639,Mobile,Tv Payante,56.63,934,0,2024-06-17,SMS
+S4629,639,Services Financiers,Tv Payante,25.11,755,0,2023-10-25,SMS
+S8384,640,Mobile,Tv Payante,74.13,2,1,2024-11-15,SMS
+S5066,641,Internet Fixe,Tv Payante,30.39,163,1,2022-06-15,Appels vocaux
+S9177,641,Tv,Internet 100Mbps,59.55,257,1,2021-08-04,SMS
+S4308,641,Internet Fixe,Forfait 4G 20Go,87.31,785,0,2020-08-14,SMS
+S9379,642,Mobile,Internet 100Mbps,86.63,94,0,2020-10-07,SMS
+S7743,642,Services Financiers,Tv Payante,38.53,803,1,2021-09-04,Appels vocaux
+S9046,643,Tv,Forfait 4G 20Go,73.46,167,1,2020-05-03,Appels vocaux
+S9895,644,Tv,Service Bancaire,76.67,132,0,2024-07-30,Data
+S2981,645,Internet Fixe,Internet 100Mbps,16.35,328,1,2023-10-13,Appels vocaux
+S9685,646,Tv,Forfait 4G 20Go,94.87,447,1,2023-04-25,Appels vocaux
+S4272,646,Services Financiers,Service Bancaire,77.09,279,1,2023-03-01,Data
+S5575,647,Internet Fixe,Internet 100Mbps,98.13,934,0,2024-08-31,Appels vocaux
+S8844,647,Services Financiers,Internet 100Mbps,12.05,439,0,2024-06-12,SMS
+S8481,647,Services Financiers,Tv Payante,95.78,801,1,2022-09-15,Appels vocaux
+S9865,648,Tv,Tv Payante,20.59,704,1,2020-11-22,TV
+S9133,648,Mobile,Internet 100Mbps,53.99,793,1,2022-05-29,SMS
+S5991,648,Mobile,Forfait 4G 20Go,93.62,975,1,2022-07-19,SMS
+S9389,649,Mobile,Service Bancaire,23.35,79,1,2021-08-02,TV
+S3415,649,Internet Fixe,Forfait 4G 20Go,70.75,942,0,2020-01-22,Data
+S8480,649,Mobile,Service Bancaire,27.5,931,0,2023-08-25,Data
+S6500,650,Mobile,Service Bancaire,62.08,834,1,2022-10-24,Appels vocaux
+S8148,650,Internet Fixe,Service Bancaire,43.85,177,0,2021-02-25,Data
+S5862,650,Tv,Internet 100Mbps,31.46,78,1,2022-03-14,TV
+S8745,651,Services Financiers,Tv Payante,51.28,263,1,2024-05-06,TV
+S2754,652,Services Financiers,Forfait 4G 20Go,35.26,455,0,2023-10-22,TV
+S4157,653,Mobile,Tv Payante,35.42,768,1,2020-11-03,SMS
+S3542,654,Mobile,Tv Payante,58.13,782,1,2024-11-12,Appels vocaux
+S4820,655,Services Financiers,Tv Payante,99.66,640,0,2020-05-20,TV
+S8730,656,Mobile,Service Bancaire,51.3,966,1,2020-10-15,Data
+S4483,656,Mobile,Tv Payante,11.92,141,1,2024-06-25,TV
+S4059,657,Internet Fixe,Tv Payante,26.63,490,1,2024-11-26,TV
+S2390,657,Mobile,Forfait 4G 20Go,97.54,495,1,2020-09-24,SMS
+S9705,657,Tv,Service Bancaire,87.15,704,1,2023-04-17,TV
+S2302,658,Services Financiers,Internet 100Mbps,77.44,135,1,2024-01-21,TV
+S1735,658,Mobile,Internet 100Mbps,99.99,765,1,2023-08-28,Data
+S2606,659,Services Financiers,Tv Payante,27.27,207,0,2024-07-19,SMS
+S9899,659,Mobile,Tv Payante,31.74,954,1,2022-01-19,SMS
+S8597,660,Mobile,Internet 100Mbps,91.42,84,1,2022-03-13,SMS
+S3458,661,Tv,Internet 100Mbps,63.64,108,1,2020-10-19,Data
+S5350,662,Services Financiers,Forfait 4G 20Go,78.95,466,1,2021-10-03,Data
+S5006,662,Services Financiers,Service Bancaire,76.49,167,1,2024-08-27,SMS
+S8850,662,Internet Fixe,Service Bancaire,92.1,485,1,2020-08-02,Data
+S5677,663,Mobile,Forfait 4G 20Go,68.48,496,0,2023-04-05,Appels vocaux
+S6167,663,Services Financiers,Tv Payante,37.23,724,1,2023-06-15,SMS
+S5700,663,Mobile,Internet 100Mbps,92.28,310,0,2021-02-17,Appels vocaux
+S8644,664,Mobile,Service Bancaire,66.0,682,1,2023-10-22,TV
+S2878,664,Internet Fixe,Tv Payante,44.53,683,0,2021-12-28,Data
+S9599,664,Tv,Internet 100Mbps,65.35,392,0,2023-06-15,SMS
+S5707,665,Services Financiers,Tv Payante,86.48,473,1,2022-10-12,SMS
+S9920,665,Internet Fixe,Forfait 4G 20Go,49.51,155,1,2023-02-22,SMS
+S9633,665,Tv,Internet 100Mbps,89.84,581,0,2023-06-04,Data
+S2797,666,Mobile,Service Bancaire,44.15,665,0,2021-01-04,TV
+S4500,666,Mobile,Internet 100Mbps,64.3,90,1,2021-11-03,SMS
+S8568,667,Mobile,Forfait 4G 20Go,14.38,505,1,2020-05-20,TV
+S1665,667,Tv,Internet 100Mbps,95.04,179,1,2021-02-06,Data
+S1201,668,Internet Fixe,Service Bancaire,50.59,520,0,2021-06-10,Appels vocaux
+S4407,668,Services Financiers,Service Bancaire,38.31,79,0,2022-06-04,TV
+S2136,668,Mobile,Internet 100Mbps,81.23,621,1,2024-06-30,TV
+S4829,669,Internet Fixe,Internet 100Mbps,38.33,109,1,2022-05-24,TV
+S6749,669,Services Financiers,Internet 100Mbps,31.89,399,0,2024-11-04,TV
+S6598,670,Services Financiers,Tv Payante,27.46,929,1,2024-03-22,SMS
+S3478,670,Tv,Service Bancaire,52.15,514,0,2021-01-16,Appels vocaux
+S3076,671,Internet Fixe,Service Bancaire,90.25,653,0,2020-01-10,SMS
+S5141,671,Services Financiers,Service Bancaire,70.81,992,0,2024-09-25,Appels vocaux
+S1637,671,Tv,Internet 100Mbps,67.68,456,0,2021-06-10,TV
+S7645,672,Mobile,Service Bancaire,69.37,812,1,2024-01-03,Data
+S1629,673,Internet Fixe,Tv Payante,86.71,991,0,2020-05-09,Data
+S7605,673,Mobile,Forfait 4G 20Go,73.26,885,1,2024-02-26,Data
+S8164,674,Services Financiers,Service Bancaire,50.86,277,1,2023-06-22,TV
+S3142,675,Mobile,Tv Payante,53.22,239,0,2022-09-29,Data
+S7452,675,Mobile,Internet 100Mbps,39.96,198,0,2023-06-10,Data
+S2339,675,Tv,Forfait 4G 20Go,43.5,225,0,2023-05-01,SMS
+S6956,676,Services Financiers,Service Bancaire,34.99,261,0,2021-12-06,TV
+S1138,676,Tv,Forfait 4G 20Go,46.0,418,0,2021-09-13,Appels vocaux
+S4289,676,Mobile,Tv Payante,43.16,302,1,2024-07-23,Data
+S5862,677,Services Financiers,Tv Payante,20.68,839,0,2024-05-09,TV
+S7930,678,Internet Fixe,Service Bancaire,51.17,213,1,2024-11-03,Appels vocaux
+S9868,678,Mobile,Internet 100Mbps,35.5,185,0,2022-02-22,Appels vocaux
+S3693,678,Mobile,Internet 100Mbps,15.34,187,1,2022-11-01,SMS
+S4031,679,Internet Fixe,Internet 100Mbps,69.66,388,1,2020-05-17,SMS
+S2359,679,Tv,Service Bancaire,98.77,461,0,2020-04-25,Appels vocaux
+S4700,680,Services Financiers,Internet 100Mbps,95.46,62,1,2024-10-03,Appels vocaux
+S8774,681,Services Financiers,Forfait 4G 20Go,23.95,29,1,2024-01-01,SMS
+S7648,681,Internet Fixe,Tv Payante,23.74,564,1,2024-05-07,Appels vocaux
+S8582,682,Services Financiers,Tv Payante,24.73,422,1,2024-09-30,Data
+S6050,682,Services Financiers,Service Bancaire,53.53,738,0,2024-03-25,Data
+S6515,683,Mobile,Service Bancaire,75.65,759,1,2023-09-17,SMS
+S8685,683,Mobile,Forfait 4G 20Go,86.08,943,1,2021-06-21,Data
+S9410,684,Services Financiers,Forfait 4G 20Go,73.54,171,1,2020-07-23,Appels vocaux
+S8106,685,Internet Fixe,Internet 100Mbps,85.71,618,0,2022-01-01,TV
+S7915,685,Internet Fixe,Service Bancaire,79.26,830,1,2021-01-10,Data
+S5288,686,Services Financiers,Forfait 4G 20Go,85.1,992,1,2022-09-14,Data
+S5306,686,Tv,Forfait 4G 20Go,77.45,541,0,2022-08-22,Data
+S8129,686,Tv,Service Bancaire,35.77,789,1,2024-02-07,SMS
+S2982,687,Mobile,Internet 100Mbps,90.73,499,0,2023-01-30,Data
+S2329,687,Tv,Internet 100Mbps,44.59,24,1,2024-09-11,Appels vocaux
+S7193,687,Services Financiers,Internet 100Mbps,39.72,730,1,2020-01-14,SMS
+S9814,688,Services Financiers,Internet 100Mbps,88.25,633,1,2023-07-14,Data
+S7346,688,Mobile,Forfait 4G 20Go,85.26,550,0,2023-02-25,SMS
+S1827,689,Services Financiers,Forfait 4G 20Go,37.63,221,1,2021-03-10,Appels vocaux
+S7557,689,Internet Fixe,Service Bancaire,51.32,272,1,2024-01-12,TV
+S4426,690,Internet Fixe,Internet 100Mbps,13.12,147,0,2020-03-10,TV
+S5943,690,Services Financiers,Service Bancaire,87.05,301,1,2024-09-18,TV
+S3392,690,Internet Fixe,Tv Payante,79.15,741,1,2021-09-26,Appels vocaux
+S9096,691,Services Financiers,Tv Payante,66.56,370,0,2021-01-17,SMS
+S6249,692,Services Financiers,Internet 100Mbps,60.12,250,1,2024-09-06,TV
+S5903,692,Mobile,Service Bancaire,77.8,580,1,2022-03-14,TV
+S1699,693,Mobile,Forfait 4G 20Go,64.49,486,0,2022-03-04,TV
+S4093,694,Mobile,Internet 100Mbps,97.69,983,0,2021-08-09,SMS
+S8318,694,Tv,Internet 100Mbps,59.06,109,1,2022-10-22,Data
+S8086,695,Tv,Internet 100Mbps,62.66,316,0,2022-08-31,Appels vocaux
+S8399,696,Services Financiers,Internet 100Mbps,64.56,304,0,2020-01-30,Data
+S9070,696,Tv,Internet 100Mbps,46.31,951,1,2023-01-09,TV
+S4835,697,Internet Fixe,Internet 100Mbps,36.37,996,1,2024-01-05,TV
+S8691,697,Services Financiers,Service Bancaire,17.21,369,0,2024-02-22,SMS
+S1849,697,Internet Fixe,Internet 100Mbps,74.12,861,1,2024-03-07,Appels vocaux
+S8459,698,Tv,Forfait 4G 20Go,45.43,324,1,2022-03-08,SMS
+S3668,698,Services Financiers,Tv Payante,51.46,611,1,2023-02-24,SMS
+S2536,698,Tv,Tv Payante,38.86,279,0,2022-03-10,SMS
+S1043,699,Internet Fixe,Service Bancaire,89.26,71,1,2023-05-03,Appels vocaux
+S8261,700,Tv,Service Bancaire,18.36,834,1,2023-11-14,Appels vocaux
+S7338,700,Tv,Internet 100Mbps,94.36,676,0,2021-07-23,TV
+S2405,701,Internet Fixe,Service Bancaire,38.85,163,0,2020-11-07,Appels vocaux
+S8866,701,Mobile,Tv Payante,48.5,522,1,2023-08-23,Data
+S4407,702,Tv,Tv Payante,60.24,188,0,2020-10-22,Data
+S1533,702,Tv,Tv Payante,35.53,959,0,2022-08-04,TV
+S1162,702,Services Financiers,Tv Payante,20.39,190,1,2024-09-28,TV
+S9907,703,Tv,Service Bancaire,83.02,877,0,2021-12-31,Data
+S9225,704,Services Financiers,Service Bancaire,24.74,125,0,2023-09-30,TV
+S2564,705,Mobile,Internet 100Mbps,89.06,9,0,2024-10-11,SMS
+S3334,705,Tv,Internet 100Mbps,98.49,183,1,2024-07-06,SMS
+S9562,705,Mobile,Forfait 4G 20Go,31.14,810,1,2023-08-05,Appels vocaux
+S3027,706,Tv,Tv Payante,56.44,776,0,2023-04-16,Data
+S8749,706,Internet Fixe,Tv Payante,85.18,987,0,2023-06-27,Data
+S7675,706,Tv,Forfait 4G 20Go,67.06,877,0,2020-03-07,TV
+S2556,707,Mobile,Internet 100Mbps,54.38,945,1,2024-02-26,TV
+S3806,707,Internet Fixe,Tv Payante,73.04,962,0,2021-07-13,Data
+S9287,707,Mobile,Forfait 4G 20Go,43.1,482,0,2024-08-31,SMS
+S9190,708,Services Financiers,Forfait 4G 20Go,28.7,531,1,2024-07-27,Data
+S6304,708,Services Financiers,Forfait 4G 20Go,19.1,621,0,2022-02-12,Data
+S7861,708,Internet Fixe,Tv Payante,40.1,464,0,2024-07-07,TV
+S8208,709,Internet Fixe,Forfait 4G 20Go,71.67,665,1,2023-01-21,SMS
+S7206,710,Tv,Tv Payante,89.17,316,0,2022-09-30,TV
+S7700,711,Mobile,Service Bancaire,80.75,78,0,2021-09-29,TV
+S4250,711,Services Financiers,Internet 100Mbps,36.54,925,0,2024-11-24,TV
+S4033,712,Mobile,Service Bancaire,79.14,434,0,2023-06-23,TV
+S5947,712,Services Financiers,Service Bancaire,12.24,874,1,2021-11-23,Data
+S3998,713,Tv,Forfait 4G 20Go,87.95,28,1,2020-09-23,Appels vocaux
+S1410,713,Mobile,Service Bancaire,46.85,785,0,2021-10-20,TV
+S3164,714,Mobile,Forfait 4G 20Go,95.84,841,1,2020-06-13,SMS
+S1022,714,Services Financiers,Forfait 4G 20Go,26.55,539,0,2022-12-20,Data
+S1719,715,Services Financiers,Internet 100Mbps,61.47,582,1,2023-04-01,Appels vocaux
+S6549,715,Mobile,Service Bancaire,31.71,225,0,2021-03-02,Appels vocaux
+S3800,716,Tv,Tv Payante,72.61,79,1,2020-02-26,TV
+S4190,716,Internet Fixe,Internet 100Mbps,26.62,660,0,2021-10-28,SMS
+S3763,716,Services Financiers,Service Bancaire,36.02,722,0,2023-09-29,Appels vocaux
+S3417,717,Mobile,Internet 100Mbps,16.56,235,0,2022-01-31,Appels vocaux
+S1341,717,Internet Fixe,Internet 100Mbps,66.14,561,0,2021-05-07,Appels vocaux
+S5254,717,Mobile,Forfait 4G 20Go,13.36,750,1,2025-01-04,SMS
+S1947,718,Tv,Service Bancaire,34.1,979,1,2023-07-15,SMS
+S7508,718,Tv,Tv Payante,47.04,505,1,2024-08-19,TV
+S7274,718,Internet Fixe,Service Bancaire,15.97,645,0,2021-12-09,Data
+S4799,719,Mobile,Internet 100Mbps,32.96,104,1,2021-01-13,TV
+S7204,719,Tv,Forfait 4G 20Go,38.8,507,0,2021-07-01,SMS
+S9211,719,Mobile,Forfait 4G 20Go,52.31,813,0,2021-12-01,TV
+S5565,720,Tv,Forfait 4G 20Go,14.01,378,1,2021-06-02,Appels vocaux
+S1364,720,Services Financiers,Service Bancaire,29.69,727,1,2020-06-02,Appels vocaux
+S9957,720,Services Financiers,Service Bancaire,77.9,522,0,2021-01-25,Data
+S5092,721,Tv,Internet 100Mbps,11.3,922,1,2024-01-12,Data
+S8685,721,Tv,Tv Payante,24.41,13,1,2021-05-22,SMS
+S8821,721,Mobile,Forfait 4G 20Go,72.56,986,0,2022-07-13,SMS
+S3149,722,Mobile,Tv Payante,65.73,717,0,2021-08-21,Data
+S6373,722,Mobile,Forfait 4G 20Go,40.42,2,0,2023-06-09,Appels vocaux
+S8229,723,Tv,Forfait 4G 20Go,32.48,372,1,2024-02-07,Data
+S3912,724,Internet Fixe,Internet 100Mbps,38.16,761,0,2023-01-18,Data
+S4144,724,Mobile,Service Bancaire,38.41,748,0,2021-02-14,SMS
+S5120,724,Mobile,Forfait 4G 20Go,16.7,326,0,2023-04-10,TV
+S3292,725,Mobile,Internet 100Mbps,40.28,573,0,2024-04-12,TV
+S9087,725,Services Financiers,Tv Payante,61.15,568,0,2025-01-05,Appels vocaux
+S6394,725,Services Financiers,Service Bancaire,89.61,899,0,2022-03-02,TV
+S3463,726,Internet Fixe,Service Bancaire,78.64,284,0,2020-04-01,Appels vocaux
+S5554,727,Mobile,Internet 100Mbps,74.41,761,0,2024-01-27,SMS
+S5971,727,Tv,Internet 100Mbps,87.27,483,0,2021-05-02,TV
+S9359,728,Tv,Service Bancaire,34.94,388,0,2022-07-31,Appels vocaux
+S3635,728,Mobile,Internet 100Mbps,33.24,89,0,2022-04-05,Data
+S2489,729,Internet Fixe,Forfait 4G 20Go,63.4,100,1,2022-10-29,Appels vocaux
+S8285,729,Mobile,Tv Payante,60.66,312,0,2024-12-21,SMS
+S3203,729,Tv,Service Bancaire,49.83,912,1,2021-09-17,Data
+S5638,730,Services Financiers,Forfait 4G 20Go,84.48,251,0,2025-01-04,Data
+S9079,730,Mobile,Internet 100Mbps,37.58,739,0,2020-06-09,SMS
+S1321,730,Mobile,Tv Payante,20.02,636,1,2022-10-29,Appels vocaux
+S8443,731,Mobile,Tv Payante,56.18,7,1,2024-01-08,Data
+S2931,732,Mobile,Forfait 4G 20Go,62.3,251,0,2024-02-12,TV
+S8051,733,Tv,Forfait 4G 20Go,66.52,19,1,2022-12-17,Data
+S1899,733,Services Financiers,Tv Payante,30.38,50,1,2024-03-07,Data
+S9298,734,Mobile,Tv Payante,73.08,616,0,2024-08-02,Data
+S3355,735,Tv,Forfait 4G 20Go,97.47,87,1,2021-11-28,TV
+S3201,735,Services Financiers,Internet 100Mbps,48.99,614,1,2022-07-24,SMS
+S9070,735,Tv,Tv Payante,42.99,160,1,2020-06-01,Data
+S8275,736,Tv,Internet 100Mbps,47.56,554,0,2023-09-01,Data
+S2041,736,Tv,Service Bancaire,17.42,505,0,2023-02-17,TV
+S5562,737,Mobile,Service Bancaire,61.87,250,1,2020-05-20,Appels vocaux
+S9320,737,Internet Fixe,Tv Payante,95.92,618,0,2020-08-24,Appels vocaux
+S5471,738,Tv,Internet 100Mbps,70.62,970,1,2023-09-02,Appels vocaux
+S4710,739,Internet Fixe,Internet 100Mbps,97.22,462,0,2020-06-04,TV
+S1994,739,Internet Fixe,Internet 100Mbps,42.9,278,1,2021-11-17,Data
+S3438,740,Internet Fixe,Tv Payante,81.6,811,1,2025-01-14,Appels vocaux
+S2966,740,Mobile,Tv Payante,36.68,470,1,2025-01-02,Appels vocaux
+S3614,740,Mobile,Forfait 4G 20Go,97.26,890,0,2024-09-08,SMS
+S5040,741,Tv,Tv Payante,41.32,683,0,2020-01-08,SMS
+S8985,741,Mobile,Service Bancaire,84.47,224,0,2022-07-29,Appels vocaux
+S5841,742,Internet Fixe,Forfait 4G 20Go,83.14,543,0,2021-10-05,TV
+S5214,743,Services Financiers,Forfait 4G 20Go,86.33,79,0,2020-05-08,SMS
+S2686,744,Internet Fixe,Forfait 4G 20Go,81.22,301,1,2023-03-02,TV
+S7229,745,Tv,Forfait 4G 20Go,68.2,20,0,2021-06-20,Data
+S2086,746,Tv,Internet 100Mbps,56.91,398,1,2023-03-06,SMS
+S2557,746,Internet Fixe,Service Bancaire,65.0,173,0,2020-12-31,SMS
+S7428,747,Tv,Tv Payante,80.5,205,0,2023-01-30,SMS
+S5188,748,Tv,Tv Payante,87.72,778,0,2021-08-09,Appels vocaux
+S9741,748,Mobile,Service Bancaire,50.84,361,1,2023-02-21,SMS
+S6239,749,Mobile,Service Bancaire,84.84,404,1,2024-11-21,Data
+S9468,749,Tv,Tv Payante,92.3,577,1,2024-10-20,Data
+S8852,750,Mobile,Service Bancaire,56.58,511,0,2024-01-16,Appels vocaux
+S5003,750,Mobile,Forfait 4G 20Go,62.7,361,0,2022-07-31,TV
+S5860,751,Mobile,Internet 100Mbps,11.2,717,1,2024-11-17,TV
+S1203,752,Mobile,Internet 100Mbps,28.16,876,0,2021-03-25,Data
+S7679,753,Tv,Forfait 4G 20Go,66.66,724,1,2021-06-26,Data
+S8339,753,Services Financiers,Forfait 4G 20Go,71.43,115,0,2024-08-07,TV
+S9435,753,Internet Fixe,Forfait 4G 20Go,89.07,699,1,2021-04-13,SMS
+S2176,754,Internet Fixe,Tv Payante,73.11,914,1,2023-09-05,Appels vocaux
+S2763,754,Tv,Internet 100Mbps,53.96,216,1,2020-12-10,SMS
+S7452,755,Tv,Tv Payante,24.86,154,0,2022-05-11,SMS
+S5060,755,Tv,Internet 100Mbps,65.1,33,0,2021-07-07,SMS
+S3496,755,Mobile,Tv Payante,92.77,929,0,2024-02-20,Appels vocaux
+S8216,756,Tv,Tv Payante,50.6,366,0,2021-05-27,SMS
+S9351,756,Services Financiers,Forfait 4G 20Go,50.62,254,1,2022-06-15,TV
+S7415,757,Tv,Service Bancaire,38.24,345,1,2020-04-17,SMS
+S5673,757,Internet Fixe,Internet 100Mbps,17.3,771,0,2024-11-08,Data
+S5514,758,Services Financiers,Service Bancaire,33.19,220,0,2023-01-28,TV
+S1933,758,Tv,Forfait 4G 20Go,44.19,43,1,2021-05-26,TV
+S3562,759,Mobile,Forfait 4G 20Go,27.48,367,0,2022-11-16,TV
+S9210,759,Mobile,Service Bancaire,68.09,268,0,2024-07-09,Data
+S7685,760,Tv,Internet 100Mbps,80.39,702,1,2022-03-05,Data
+S9918,761,Services Financiers,Internet 100Mbps,69.99,198,1,2024-06-08,Appels vocaux
+S5178,761,Services Financiers,Internet 100Mbps,76.09,684,1,2022-07-01,Appels vocaux
+S4243,762,Mobile,Service Bancaire,27.93,808,0,2020-10-13,Appels vocaux
+S3945,763,Internet Fixe,Service Bancaire,68.89,876,1,2023-10-03,TV
+S1728,764,Mobile,Tv Payante,93.32,163,1,2024-01-28,Appels vocaux
+S4797,764,Services Financiers,Forfait 4G 20Go,98.8,76,1,2024-09-30,SMS
+S2339,764,Tv,Service Bancaire,78.52,788,0,2022-03-18,Data
+S7829,765,Services Financiers,Forfait 4G 20Go,85.0,540,0,2023-06-06,Appels vocaux
+S8406,766,Tv,Internet 100Mbps,16.61,60,0,2021-12-28,TV
+S5778,766,Tv,Service Bancaire,33.35,82,1,2023-02-10,Data
+S6951,766,Internet Fixe,Forfait 4G 20Go,37.54,408,0,2023-05-26,Appels vocaux
+S7324,767,Services Financiers,Service Bancaire,30.85,918,1,2020-08-03,Appels vocaux
+S7107,767,Tv,Forfait 4G 20Go,76.33,556,0,2021-08-02,TV
+S4889,768,Mobile,Tv Payante,28.48,823,0,2023-03-02,Appels vocaux
+S2521,768,Internet Fixe,Tv Payante,95.21,733,0,2020-11-10,Data
+S2369,769,Mobile,Forfait 4G 20Go,88.57,29,0,2022-02-16,Appels vocaux
+S8317,769,Internet Fixe,Forfait 4G 20Go,30.45,101,1,2023-10-02,Data
+S7940,769,Internet Fixe,Forfait 4G 20Go,74.35,914,0,2022-08-18,Data
+S4643,770,Mobile,Service Bancaire,57.35,230,0,2024-07-19,SMS
+S5095,770,Tv,Service Bancaire,20.45,216,0,2021-08-23,SMS
+S2943,770,Services Financiers,Tv Payante,33.77,381,1,2023-09-18,Data
+S6292,771,Tv,Internet 100Mbps,98.92,372,0,2023-02-14,Appels vocaux
+S5409,771,Services Financiers,Forfait 4G 20Go,92.93,509,0,2021-07-08,Appels vocaux
+S5251,771,Internet Fixe,Tv Payante,54.55,809,0,2020-12-02,Data
+S9530,772,Services Financiers,Tv Payante,97.88,577,1,2022-12-15,TV
+S8708,773,Services Financiers,Service Bancaire,21.5,983,1,2021-10-08,Appels vocaux
+S1169,773,Mobile,Service Bancaire,24.36,382,0,2022-01-28,Data
+S4727,773,Mobile,Forfait 4G 20Go,43.24,313,0,2021-10-05,Data
+S3988,774,Tv,Service Bancaire,15.26,721,1,2023-12-07,TV
+S4235,774,Mobile,Forfait 4G 20Go,29.76,758,0,2024-02-12,TV
+S9262,774,Tv,Forfait 4G 20Go,85.18,859,0,2020-08-15,Appels vocaux
+S1336,775,Internet Fixe,Forfait 4G 20Go,73.25,250,0,2023-02-15,Appels vocaux
+S3609,775,Services Financiers,Forfait 4G 20Go,49.68,413,1,2024-01-04,Data
+S2965,776,Internet Fixe,Forfait 4G 20Go,30.25,420,1,2023-05-11,Appels vocaux
+S9662,776,Services Financiers,Internet 100Mbps,19.45,797,1,2022-07-29,Data
+S8962,777,Tv,Tv Payante,77.37,51,0,2020-04-12,SMS
+S3457,778,Tv,Tv Payante,28.34,76,1,2022-08-25,Data
+S7233,779,Mobile,Tv Payante,32.68,904,0,2024-11-27,SMS
+S8448,779,Services Financiers,Forfait 4G 20Go,18.45,975,0,2021-10-05,Appels vocaux
+S7674,780,Internet Fixe,Internet 100Mbps,48.3,475,0,2022-06-07,TV
+S7101,781,Tv,Forfait 4G 20Go,63.65,872,1,2020-03-05,Data
+S2762,781,Internet Fixe,Internet 100Mbps,57.86,188,0,2023-07-17,TV
+S7855,782,Services Financiers,Forfait 4G 20Go,33.43,197,1,2021-10-12,TV
+S1632,783,Internet Fixe,Forfait 4G 20Go,32.29,766,1,2023-05-30,Data
+S7875,784,Internet Fixe,Forfait 4G 20Go,83.94,413,1,2021-04-22,Appels vocaux
+S2097,784,Tv,Tv Payante,84.48,218,0,2022-09-19,TV
+S1309,785,Internet Fixe,Tv Payante,19.98,15,1,2021-04-14,Data
+S3697,786,Internet Fixe,Internet 100Mbps,62.15,86,1,2024-12-17,Appels vocaux
+S2045,786,Internet Fixe,Tv Payante,19.95,90,0,2023-08-16,Data
+S2452,787,Internet Fixe,Internet 100Mbps,89.04,269,1,2021-10-19,SMS
+S3481,788,Services Financiers,Service Bancaire,45.97,491,0,2022-10-15,Data
+S8774,788,Mobile,Service Bancaire,72.59,931,1,2022-01-27,Data
+S4725,789,Services Financiers,Service Bancaire,29.44,431,1,2025-01-03,Appels vocaux
+S6779,790,Mobile,Tv Payante,19.35,276,0,2024-08-26,TV
+S6870,790,Services Financiers,Tv Payante,78.03,502,1,2021-01-11,TV
+S6100,790,Mobile,Service Bancaire,80.19,803,1,2022-08-16,Data
+S2432,791,Services Financiers,Internet 100Mbps,48.41,971,1,2020-01-03,TV
+S8419,792,Services Financiers,Forfait 4G 20Go,96.29,108,1,2021-07-19,SMS
+S7233,792,Tv,Tv Payante,14.56,31,0,2020-06-18,TV
+S9883,792,Internet Fixe,Forfait 4G 20Go,89.43,366,1,2021-02-16,TV
+S5460,793,Services Financiers,Service Bancaire,62.88,167,0,2024-06-27,SMS
+S5331,793,Tv,Tv Payante,93.08,961,1,2023-09-20,SMS
+S6450,794,Internet Fixe,Tv Payante,53.33,971,1,2024-08-20,TV
+S8250,794,Services Financiers,Service Bancaire,79.39,999,0,2024-06-05,Data
+S7197,794,Mobile,Forfait 4G 20Go,56.1,259,0,2023-10-24,SMS
+S7377,795,Internet Fixe,Service Bancaire,28.59,666,1,2024-01-20,TV
+S5804,795,Tv,Forfait 4G 20Go,50.58,790,0,2021-09-18,Data
+S7520,796,Tv,Forfait 4G 20Go,38.48,21,1,2020-11-02,Appels vocaux
+S9493,796,Tv,Service Bancaire,61.46,460,1,2021-02-25,TV
+S7739,797,Tv,Forfait 4G 20Go,12.14,841,1,2023-04-06,Data
+S7252,797,Internet Fixe,Service Bancaire,61.25,128,1,2025-01-09,Data
+S9759,798,Mobile,Forfait 4G 20Go,50.47,189,1,2023-02-06,Appels vocaux
+S9806,798,Internet Fixe,Service Bancaire,81.18,298,0,2021-10-09,TV
+S9059,799,Internet Fixe,Service Bancaire,36.87,824,1,2022-09-13,Data
+S3200,799,Tv,Forfait 4G 20Go,63.0,230,0,2023-12-05,Data
+S3016,799,Tv,Forfait 4G 20Go,75.0,15,0,2023-10-06,Appels vocaux
+S4546,800,Mobile,Forfait 4G 20Go,74.79,690,0,2023-09-15,TV
+S1816,801,Mobile,Service Bancaire,39.03,851,0,2024-06-23,SMS
+S4053,802,Services Financiers,Forfait 4G 20Go,85.44,19,1,2024-05-06,TV
+S8724,802,Mobile,Internet 100Mbps,99.92,344,1,2023-06-01,SMS
+S4603,802,Mobile,Service Bancaire,91.04,370,1,2020-12-02,Appels vocaux
+S7865,803,Tv,Tv Payante,98.96,760,1,2021-12-04,TV
+S9868,803,Tv,Tv Payante,62.06,751,1,2024-03-01,Appels vocaux
+S3069,803,Internet Fixe,Service Bancaire,53.93,318,1,2020-07-19,Appels vocaux
+S6938,804,Tv,Internet 100Mbps,20.78,95,1,2023-04-05,TV
+S7364,804,Internet Fixe,Forfait 4G 20Go,99.4,576,0,2020-06-15,SMS
+S6756,805,Mobile,Service Bancaire,83.55,325,1,2022-06-13,Appels vocaux
+S3360,805,Internet Fixe,Tv Payante,12.26,750,1,2023-01-22,Data
+S7532,805,Internet Fixe,Tv Payante,13.39,330,0,2022-04-08,Data
+S5890,806,Internet Fixe,Tv Payante,34.78,290,1,2020-09-22,Data
+S2101,806,Tv,Service Bancaire,62.0,95,1,2024-06-05,Data
+S8549,806,Internet Fixe,Service Bancaire,99.84,38,1,2022-03-07,TV
+S7899,807,Mobile,Tv Payante,63.93,517,1,2020-06-21,Data
+S3932,807,Internet Fixe,Internet 100Mbps,49.21,744,0,2020-01-02,TV
+S8544,808,Internet Fixe,Service Bancaire,28.8,822,0,2020-06-04,Appels vocaux
+S2365,809,Services Financiers,Service Bancaire,71.37,621,1,2020-05-23,Appels vocaux
+S9335,810,Mobile,Internet 100Mbps,38.89,777,0,2020-10-20,Data
+S5573,810,Internet Fixe,Forfait 4G 20Go,11.37,53,1,2024-12-15,SMS
+S3702,811,Internet Fixe,Internet 100Mbps,57.33,798,0,2024-02-19,Data
+S7930,812,Services Financiers,Internet 100Mbps,67.94,603,0,2020-07-08,Data
+S1289,813,Internet Fixe,Tv Payante,46.25,123,1,2024-08-10,Appels vocaux
+S5773,814,Tv,Tv Payante,37.79,320,1,2022-03-02,Data
+S2495,814,Tv,Forfait 4G 20Go,37.67,186,0,2024-03-28,SMS
+S5538,814,Services Financiers,Tv Payante,85.25,792,0,2024-09-17,Appels vocaux
+S9754,815,Mobile,Internet 100Mbps,63.42,584,1,2020-08-27,SMS
+S8366,815,Services Financiers,Forfait 4G 20Go,33.11,517,0,2021-04-23,Appels vocaux
+S5135,815,Services Financiers,Forfait 4G 20Go,65.46,36,0,2023-08-01,TV
+S7863,816,Tv,Forfait 4G 20Go,31.65,182,0,2024-06-18,Data
+S1014,816,Tv,Tv Payante,82.58,424,1,2020-04-18,Data
+S2830,817,Services Financiers,Forfait 4G 20Go,38.78,714,0,2024-11-12,Appels vocaux
+S5093,817,Internet Fixe,Service Bancaire,58.86,872,0,2024-01-31,Appels vocaux
+S6163,817,Mobile,Forfait 4G 20Go,60.63,157,0,2023-07-10,SMS
+S7165,818,Internet Fixe,Service Bancaire,38.69,416,0,2021-06-02,SMS
+S7707,818,Services Financiers,Service Bancaire,40.68,893,0,2022-09-22,TV
+S5451,818,Services Financiers,Forfait 4G 20Go,25.53,13,1,2020-08-29,TV
+S5844,819,Services Financiers,Tv Payante,83.7,405,0,2023-05-06,SMS
+S6751,819,Tv,Internet 100Mbps,92.3,29,1,2024-04-23,Appels vocaux
+S2087,820,Tv,Internet 100Mbps,85.22,914,1,2020-11-02,SMS
+S9382,820,Tv,Tv Payante,55.36,991,0,2020-06-23,SMS
+S1667,820,Tv,Tv Payante,67.34,330,0,2020-11-07,TV
+S1604,821,Mobile,Internet 100Mbps,68.84,538,1,2023-03-20,TV
+S2095,821,Tv,Tv Payante,16.67,900,0,2022-03-05,Appels vocaux
+S2371,821,Tv,Tv Payante,26.44,602,1,2022-11-08,SMS
+S3351,822,Mobile,Forfait 4G 20Go,94.54,185,1,2021-01-28,SMS
+S2076,822,Tv,Tv Payante,93.75,358,1,2021-11-21,Appels vocaux
+S1578,822,Services Financiers,Tv Payante,55.34,166,0,2020-08-19,SMS
+S1425,823,Tv,Forfait 4G 20Go,80.0,682,1,2023-05-05,Appels vocaux
+S7383,823,Internet Fixe,Internet 100Mbps,70.79,698,0,2024-09-19,TV
+S3934,824,Tv,Internet 100Mbps,40.22,919,0,2021-02-21,Data
+S9136,824,Mobile,Internet 100Mbps,85.86,534,0,2022-10-18,Appels vocaux
+S3235,824,Services Financiers,Forfait 4G 20Go,44.14,683,1,2021-11-30,Data
+S9042,825,Services Financiers,Tv Payante,93.32,420,1,2024-06-28,Appels vocaux
+S5366,825,Internet Fixe,Forfait 4G 20Go,88.27,945,1,2021-02-24,Data
+S3505,826,Mobile,Tv Payante,75.24,680,1,2024-07-24,Data
+S6496,826,Internet Fixe,Tv Payante,87.35,857,1,2021-12-16,Appels vocaux
+S6089,827,Tv,Tv Payante,44.08,671,1,2020-03-08,Appels vocaux
+S9365,827,Internet Fixe,Internet 100Mbps,80.28,105,0,2020-10-16,Appels vocaux
+S8973,827,Services Financiers,Forfait 4G 20Go,46.75,770,0,2020-06-21,Appels vocaux
+S1246,828,Tv,Tv Payante,97.88,253,1,2021-06-05,Appels vocaux
+S6710,828,Internet Fixe,Internet 100Mbps,63.53,376,1,2023-03-30,SMS
+S5481,829,Tv,Tv Payante,75.98,125,0,2021-09-21,Data
+S1606,829,Services Financiers,Internet 100Mbps,51.09,756,1,2024-01-04,TV
+S9088,829,Services Financiers,Tv Payante,38.47,987,1,2022-12-13,SMS
+S4220,830,Tv,Tv Payante,46.88,109,1,2023-03-31,Appels vocaux
+S3264,830,Services Financiers,Forfait 4G 20Go,45.74,204,1,2022-04-07,SMS
+S3872,831,Mobile,Internet 100Mbps,10.97,722,1,2022-06-02,Appels vocaux
+S7120,831,Mobile,Forfait 4G 20Go,20.68,660,1,2021-01-13,TV
+S2737,831,Tv,Internet 100Mbps,81.35,993,0,2020-01-01,Appels vocaux
+S9573,832,Tv,Internet 100Mbps,36.74,929,1,2023-09-05,Appels vocaux
+S5299,832,Internet Fixe,Forfait 4G 20Go,94.8,694,1,2020-02-21,Data
+S7983,832,Services Financiers,Service Bancaire,49.85,753,0,2022-01-24,SMS
+S5588,833,Services Financiers,Service Bancaire,99.28,629,0,2020-07-08,Data
+S7058,833,Tv,Tv Payante,50.68,726,0,2020-06-19,TV
+S7394,833,Internet Fixe,Internet 100Mbps,86.53,75,0,2021-12-19,Data
+S7631,834,Mobile,Forfait 4G 20Go,81.39,525,0,2022-08-19,Data
+S6959,835,Internet Fixe,Forfait 4G 20Go,79.92,370,1,2024-12-25,Appels vocaux
+S9373,835,Tv,Internet 100Mbps,29.66,297,0,2020-06-01,TV
+S2628,836,Internet Fixe,Service Bancaire,30.12,111,0,2023-10-15,TV
+S9048,836,Internet Fixe,Tv Payante,23.4,784,0,2024-12-11,TV
+S7210,837,Internet Fixe,Internet 100Mbps,17.68,538,0,2023-05-28,TV
+S8352,837,Mobile,Internet 100Mbps,53.03,303,0,2021-10-12,Appels vocaux
+S5744,837,Services Financiers,Internet 100Mbps,10.05,620,1,2020-07-28,Data
+S1901,838,Mobile,Forfait 4G 20Go,35.11,262,1,2021-08-23,Data
+S7769,839,Internet Fixe,Tv Payante,19.34,163,0,2024-05-19,Appels vocaux
+S2573,840,Internet Fixe,Forfait 4G 20Go,48.28,743,0,2022-04-14,Data
+S1155,840,Services Financiers,Service Bancaire,38.36,202,0,2022-10-25,Appels vocaux
+S7045,840,Services Financiers,Service Bancaire,75.44,571,1,2023-04-29,Appels vocaux
+S8992,841,Mobile,Service Bancaire,57.8,711,1,2024-01-02,TV
+S5951,841,Internet Fixe,Service Bancaire,95.9,295,1,2020-07-21,Data
+S6554,841,Mobile,Service Bancaire,35.47,464,1,2022-06-14,SMS
+S8509,842,Internet Fixe,Forfait 4G 20Go,35.27,384,0,2023-07-31,Data
+S8500,842,Tv,Tv Payante,16.93,358,0,2023-06-14,Data
+S4467,843,Internet Fixe,Internet 100Mbps,95.55,788,1,2020-10-13,SMS
+S4212,843,Internet Fixe,Forfait 4G 20Go,69.25,452,1,2021-02-24,Appels vocaux
+S2153,843,Tv,Forfait 4G 20Go,47.23,523,0,2022-02-27,TV
+S4812,844,Tv,Internet 100Mbps,89.03,750,1,2020-12-17,Appels vocaux
+S3423,844,Mobile,Forfait 4G 20Go,47.62,15,0,2023-05-05,TV
+S5124,844,Tv,Service Bancaire,57.17,904,0,2020-08-25,TV
+S2207,845,Internet Fixe,Tv Payante,12.29,807,1,2022-05-15,TV
+S5867,845,Services Financiers,Tv Payante,80.87,654,1,2021-03-15,TV
+S2796,845,Services Financiers,Service Bancaire,72.83,995,0,2024-04-07,Appels vocaux
+S6186,846,Mobile,Forfait 4G 20Go,70.88,537,1,2022-03-01,Data
+S3341,846,Services Financiers,Tv Payante,23.74,478,1,2022-06-15,Appels vocaux
+S3961,847,Internet Fixe,Tv Payante,98.45,128,0,2022-08-01,Data
+S1619,847,Tv,Service Bancaire,64.37,744,0,2024-08-20,Data
+S6747,848,Tv,Forfait 4G 20Go,58.06,892,0,2023-09-13,Data
+S9316,848,Internet Fixe,Internet 100Mbps,62.64,441,1,2023-03-21,Data
+S8433,849,Internet Fixe,Tv Payante,65.32,915,0,2020-04-26,Appels vocaux
+S7711,849,Tv,Tv Payante,58.22,516,0,2024-07-13,Appels vocaux
+S6942,850,Tv,Service Bancaire,61.15,164,1,2021-07-23,Appels vocaux
+S6246,850,Internet Fixe,Internet 100Mbps,90.11,63,1,2023-06-28,SMS
+S6501,851,Mobile,Forfait 4G 20Go,98.75,591,0,2022-06-21,Appels vocaux
+S8279,852,Tv,Tv Payante,10.97,491,0,2020-07-12,Data
+S7575,852,Services Financiers,Forfait 4G 20Go,93.79,940,1,2023-06-16,Data
+S4130,853,Services Financiers,Tv Payante,70.96,811,0,2020-05-13,Appels vocaux
+S4060,853,Tv,Service Bancaire,33.46,284,1,2024-12-13,SMS
+S2745,854,Internet Fixe,Tv Payante,83.25,877,1,2021-06-21,Data
+S2764,854,Mobile,Service Bancaire,27.4,514,1,2023-09-14,Appels vocaux
+S1376,854,Services Financiers,Internet 100Mbps,14.91,993,0,2020-01-04,Appels vocaux
+S8860,855,Internet Fixe,Tv Payante,60.08,316,1,2021-09-01,SMS
+S1051,855,Internet Fixe,Forfait 4G 20Go,97.29,687,1,2021-02-08,TV
+S1334,855,Tv,Tv Payante,73.11,49,0,2024-07-02,SMS
+S2126,856,Internet Fixe,Forfait 4G 20Go,25.37,923,0,2020-02-20,TV
+S1047,856,Tv,Internet 100Mbps,53.87,190,0,2021-05-27,SMS
+S9586,857,Mobile,Tv Payante,60.05,132,1,2024-10-09,Data
+S3983,857,Services Financiers,Internet 100Mbps,23.93,239,0,2022-05-09,TV
+S2934,857,Services Financiers,Internet 100Mbps,91.27,228,1,2024-09-05,Data
+S7151,858,Services Financiers,Forfait 4G 20Go,67.09,509,0,2021-05-22,Appels vocaux
+S7313,859,Mobile,Service Bancaire,37.61,260,1,2020-08-29,SMS
+S7639,860,Mobile,Tv Payante,66.23,682,0,2021-09-09,Appels vocaux
+S3508,860,Internet Fixe,Tv Payante,35.3,231,0,2020-05-12,TV
+S9029,861,Mobile,Tv Payante,54.92,137,0,2021-06-09,Data
+S9318,861,Tv,Internet 100Mbps,24.23,585,0,2023-08-20,SMS
+S2866,862,Internet Fixe,Service Bancaire,47.74,556,1,2020-06-01,SMS
+S9780,862,Tv,Tv Payante,56.95,97,0,2024-07-27,Data
+S5840,863,Internet Fixe,Tv Payante,14.12,631,0,2022-03-20,Data
+S6773,864,Mobile,Service Bancaire,44.11,753,0,2024-04-15,Data
+S5394,864,Services Financiers,Service Bancaire,23.73,230,1,2020-10-31,SMS
+S3783,865,Mobile,Forfait 4G 20Go,41.52,270,1,2020-07-29,SMS
+S9596,865,Tv,Forfait 4G 20Go,51.04,841,0,2021-07-23,SMS
+S4086,865,Services Financiers,Tv Payante,14.48,287,1,2024-12-19,Appels vocaux
+S9726,866,Services Financiers,Internet 100Mbps,98.64,812,0,2021-06-10,Appels vocaux
+S7056,866,Tv,Forfait 4G 20Go,88.65,202,1,2024-02-01,TV
+S1360,866,Internet Fixe,Service Bancaire,23.87,867,0,2024-08-14,TV
+S8185,867,Internet Fixe,Tv Payante,65.23,529,1,2020-02-16,Appels vocaux
+S4259,867,Mobile,Service Bancaire,53.29,820,1,2024-04-08,SMS
+S4411,867,Tv,Service Bancaire,79.99,649,0,2022-03-05,Data
+S5821,868,Services Financiers,Tv Payante,47.69,148,0,2020-01-25,Data
+S4346,868,Internet Fixe,Internet 100Mbps,47.24,100,1,2024-11-10,Data
+S4147,869,Internet Fixe,Internet 100Mbps,37.86,989,1,2023-03-13,Data
+S8161,869,Services Financiers,Tv Payante,22.43,3,0,2024-09-06,SMS
+S8243,870,Tv,Internet 100Mbps,89.03,396,0,2023-07-21,SMS
+S3328,870,Mobile,Forfait 4G 20Go,72.91,645,0,2022-02-25,Appels vocaux
+S5944,871,Tv,Internet 100Mbps,68.4,143,0,2023-10-12,SMS
+S2182,872,Tv,Service Bancaire,11.81,403,1,2023-10-16,Data
+S6468,872,Tv,Internet 100Mbps,53.27,212,0,2020-08-30,SMS
+S8488,872,Services Financiers,Internet 100Mbps,77.92,264,0,2020-10-01,TV
+S2755,873,Mobile,Forfait 4G 20Go,12.39,663,1,2022-10-02,SMS
+S4859,874,Services Financiers,Internet 100Mbps,93.3,787,0,2022-06-23,Appels vocaux
+S8703,875,Services Financiers,Forfait 4G 20Go,61.9,864,0,2021-09-18,Appels vocaux
+S2536,875,Internet Fixe,Tv Payante,56.88,548,0,2021-06-12,SMS
+S3369,876,Tv,Service Bancaire,30.14,981,0,2021-07-27,TV
+S7934,877,Tv,Service Bancaire,44.47,722,0,2020-01-02,Appels vocaux
+S4599,877,Tv,Tv Payante,40.08,684,0,2023-09-11,Data
+S8921,878,Internet Fixe,Tv Payante,24.02,985,0,2021-11-16,SMS
+S3566,878,Internet Fixe,Tv Payante,47.85,824,1,2024-08-04,TV
+S6010,879,Internet Fixe,Tv Payante,79.8,914,1,2020-01-31,Appels vocaux
+S2081,880,Internet Fixe,Internet 100Mbps,72.52,811,0,2024-04-02,Appels vocaux
+S2595,881,Mobile,Forfait 4G 20Go,73.19,480,1,2023-08-28,Data
+S8687,881,Tv,Tv Payante,46.47,809,0,2021-06-29,TV
+S2000,882,Mobile,Forfait 4G 20Go,44.5,716,1,2022-05-20,Appels vocaux
+S9147,883,Tv,Forfait 4G 20Go,72.16,575,1,2023-11-18,Data
+S6421,883,Mobile,Service Bancaire,74.99,199,0,2022-08-29,TV
+S7241,883,Services Financiers,Tv Payante,51.07,161,1,2024-10-21,SMS
+S4920,884,Services Financiers,Internet 100Mbps,44.87,849,1,2023-05-17,Data
+S4978,884,Internet Fixe,Tv Payante,38.02,687,0,2023-01-13,Data
+S6257,884,Internet Fixe,Internet 100Mbps,10.69,583,0,2024-06-06,SMS
+S1551,885,Services Financiers,Forfait 4G 20Go,93.32,317,0,2024-05-18,SMS
+S4372,885,Internet Fixe,Internet 100Mbps,26.91,63,1,2020-03-08,TV
+S5186,885,Services Financiers,Tv Payante,54.89,706,1,2021-07-12,SMS
+S3825,886,Mobile,Internet 100Mbps,85.52,370,1,2022-09-20,SMS
+S3465,886,Tv,Forfait 4G 20Go,45.19,523,1,2020-09-27,Data
+S5370,886,Services Financiers,Tv Payante,12.99,193,1,2024-07-01,Data
+S4617,887,Internet Fixe,Forfait 4G 20Go,72.94,173,1,2024-02-22,Appels vocaux
+S2196,887,Internet Fixe,Service Bancaire,30.18,17,1,2022-12-21,TV
+S1712,888,Services Financiers,Forfait 4G 20Go,89.93,276,1,2022-02-22,SMS
+S2655,888,Tv,Forfait 4G 20Go,31.64,201,0,2022-04-07,SMS
+S8648,889,Mobile,Internet 100Mbps,48.28,175,1,2024-01-22,Appels vocaux
+S7435,890,Services Financiers,Internet 100Mbps,66.97,415,0,2022-10-18,Data
+S5237,891,Services Financiers,Service Bancaire,33.22,49,0,2020-02-10,TV
+S6040,891,Internet Fixe,Service Bancaire,45.07,487,1,2023-04-04,Data
+S7483,892,Internet Fixe,Service Bancaire,15.96,852,1,2022-12-17,Appels vocaux
+S4525,893,Services Financiers,Forfait 4G 20Go,91.77,879,1,2022-05-14,Appels vocaux
+S3185,894,Internet Fixe,Tv Payante,44.77,914,1,2022-07-02,Appels vocaux
+S9747,894,Services Financiers,Internet 100Mbps,43.99,339,1,2024-08-24,Data
+S9060,895,Tv,Internet 100Mbps,45.32,194,1,2022-10-13,SMS
+S5013,895,Internet Fixe,Internet 100Mbps,52.09,995,1,2023-11-07,TV
+S1808,895,Internet Fixe,Tv Payante,77.81,269,1,2020-10-04,Data
+S7179,896,Mobile,Internet 100Mbps,27.18,978,0,2024-06-12,TV
+S4926,896,Internet Fixe,Tv Payante,81.16,173,1,2023-03-07,TV
+S9792,897,Internet Fixe,Service Bancaire,23.69,382,0,2022-08-09,SMS
+S2581,897,Mobile,Internet 100Mbps,52.15,792,1,2021-03-16,SMS
+S3538,898,Internet Fixe,Forfait 4G 20Go,53.16,261,0,2022-05-14,Appels vocaux
+S2693,898,Tv,Internet 100Mbps,95.23,288,0,2021-04-25,SMS
+S9432,898,Internet Fixe,Tv Payante,32.67,999,0,2023-12-24,Appels vocaux
+S1920,899,Services Financiers,Forfait 4G 20Go,83.22,419,0,2021-02-13,Data
+S4436,899,Internet Fixe,Tv Payante,66.98,986,0,2021-06-09,TV
+S8055,899,Tv,Forfait 4G 20Go,71.11,251,1,2022-01-03,TV
+S5856,900,Internet Fixe,Tv Payante,49.78,281,1,2024-05-16,Appels vocaux
+S3572,901,Mobile,Forfait 4G 20Go,50.1,396,0,2023-09-16,TV
+S4222,901,Internet Fixe,Internet 100Mbps,71.83,369,1,2024-11-17,SMS
+S8862,902,Internet Fixe,Internet 100Mbps,43.94,57,0,2023-04-08,SMS
+S7838,903,Services Financiers,Tv Payante,32.35,54,0,2024-03-18,TV
+S9368,904,Internet Fixe,Service Bancaire,14.0,580,0,2020-06-10,SMS
+S7665,904,Tv,Forfait 4G 20Go,73.99,153,1,2023-07-05,SMS
+S3920,905,Tv,Internet 100Mbps,78.88,242,1,2021-09-11,TV
+S3765,906,Internet Fixe,Internet 100Mbps,84.27,948,0,2024-12-15,Data
+S9585,906,Internet Fixe,Tv Payante,19.98,990,1,2023-07-11,Data
+S6757,906,Services Financiers,Internet 100Mbps,25.41,333,0,2024-12-19,SMS
+S1292,907,Mobile,Tv Payante,40.18,27,0,2024-11-05,TV
+S9648,907,Mobile,Tv Payante,42.87,672,1,2020-06-14,Appels vocaux
+S6736,907,Mobile,Forfait 4G 20Go,82.73,446,0,2023-03-25,Data
+S3243,908,Mobile,Internet 100Mbps,12.24,770,0,2024-07-07,Appels vocaux
+S5594,909,Internet Fixe,Internet 100Mbps,49.86,824,1,2024-02-18,Data
+S1333,909,Services Financiers,Forfait 4G 20Go,25.39,568,1,2024-09-20,SMS
+S7420,910,Tv,Service Bancaire,26.02,174,0,2021-03-09,Data
+S1279,910,Internet Fixe,Internet 100Mbps,90.13,382,0,2021-02-26,Appels vocaux
+S3199,911,Mobile,Internet 100Mbps,48.08,881,1,2021-01-13,SMS
+S4976,912,Tv,Service Bancaire,52.87,993,1,2024-07-10,SMS
+S7002,912,Mobile,Internet 100Mbps,88.83,263,1,2024-11-10,TV
+S6023,912,Mobile,Tv Payante,12.05,491,1,2022-10-17,Appels vocaux
+S1323,913,Services Financiers,Tv Payante,15.66,602,0,2023-02-13,Appels vocaux
+S1715,913,Mobile,Service Bancaire,89.03,358,1,2024-06-20,Appels vocaux
+S1837,913,Internet Fixe,Service Bancaire,27.78,62,1,2025-01-16,SMS
+S6008,914,Mobile,Tv Payante,15.72,702,1,2024-08-02,Data
+S2468,914,Services Financiers,Internet 100Mbps,24.76,152,1,2023-12-25,TV
+S9558,914,Tv,Internet 100Mbps,22.09,605,1,2024-07-11,SMS
+S2213,915,Services Financiers,Service Bancaire,88.55,861,0,2022-03-17,Data
+S7882,916,Mobile,Internet 100Mbps,29.31,624,0,2021-02-07,Data
+S3819,917,Tv,Tv Payante,99.71,457,0,2024-07-28,TV
+S6407,917,Services Financiers,Tv Payante,56.12,635,1,2020-01-10,Data
+S2067,917,Mobile,Service Bancaire,31.8,330,0,2023-10-03,SMS
+S9340,918,Services Financiers,Service Bancaire,10.49,303,0,2022-03-30,Appels vocaux
+S5328,918,Services Financiers,Internet 100Mbps,11.18,945,1,2024-08-04,SMS
+S3789,919,Mobile,Service Bancaire,73.53,778,1,2024-09-16,Appels vocaux
+S7651,920,Mobile,Forfait 4G 20Go,24.76,63,1,2023-09-02,Data
+S1931,920,Tv,Tv Payante,65.05,690,0,2020-08-04,Appels vocaux
+S4367,920,Internet Fixe,Tv Payante,45.42,491,1,2020-05-17,SMS
+S4880,921,Services Financiers,Tv Payante,52.85,814,1,2023-12-12,SMS
+S7048,921,Internet Fixe,Forfait 4G 20Go,91.41,847,0,2022-05-26,Data
+S8337,921,Internet Fixe,Service Bancaire,82.39,368,0,2020-08-07,TV
+S7789,922,Services Financiers,Forfait 4G 20Go,23.79,794,0,2025-01-09,Appels vocaux
+S4257,922,Services Financiers,Service Bancaire,41.98,102,0,2023-01-27,SMS
+S2658,923,Services Financiers,Internet 100Mbps,56.04,182,0,2022-01-27,Appels vocaux
+S5116,923,Internet Fixe,Tv Payante,27.93,180,0,2024-12-08,Appels vocaux
+S5468,923,Services Financiers,Tv Payante,20.34,728,0,2024-12-07,Data
+S6134,924,Internet Fixe,Service Bancaire,36.05,61,0,2022-06-29,Data
+S8313,924,Internet Fixe,Internet 100Mbps,73.94,56,0,2023-07-16,Appels vocaux
+S3259,924,Mobile,Forfait 4G 20Go,23.55,278,0,2023-09-15,SMS
+S4200,925,Services Financiers,Internet 100Mbps,13.82,918,0,2020-02-01,Data
+S5778,925,Internet Fixe,Forfait 4G 20Go,75.76,849,1,2021-01-23,SMS
+S5155,925,Mobile,Forfait 4G 20Go,40.64,154,1,2023-05-14,Data
+S9999,926,Mobile,Internet 100Mbps,36.42,970,1,2023-05-03,Data
+S9458,926,Internet Fixe,Tv Payante,93.27,69,1,2022-06-29,Appels vocaux
+S4049,927,Tv,Tv Payante,61.21,773,0,2020-03-26,SMS
+S8674,927,Tv,Forfait 4G 20Go,34.21,840,0,2022-02-22,TV
+S3807,928,Internet Fixe,Service Bancaire,57.45,62,1,2020-06-17,Appels vocaux
+S9293,929,Internet Fixe,Tv Payante,28.62,313,1,2023-04-10,TV
+S5929,929,Tv,Forfait 4G 20Go,51.65,41,1,2023-06-08,Data
+S6788,929,Tv,Tv Payante,95.64,937,1,2021-08-05,TV
+S6608,930,Tv,Tv Payante,54.27,557,0,2023-06-26,TV
+S5597,931,Internet Fixe,Internet 100Mbps,27.86,264,1,2022-07-01,TV
+S7183,931,Mobile,Internet 100Mbps,86.65,790,0,2022-03-05,Appels vocaux
+S1729,931,Mobile,Internet 100Mbps,28.01,933,1,2020-10-02,TV
+S4508,932,Internet Fixe,Service Bancaire,45.8,663,1,2021-01-06,TV
+S4513,932,Mobile,Forfait 4G 20Go,14.32,695,1,2021-02-26,Data
+S7213,932,Services Financiers,Forfait 4G 20Go,18.14,695,1,2023-04-02,Appels vocaux
+S1022,933,Internet Fixe,Service Bancaire,82.68,561,0,2025-01-05,SMS
+S8110,933,Services Financiers,Forfait 4G 20Go,70.25,8,0,2022-07-24,TV
+S9355,934,Tv,Tv Payante,56.16,551,1,2024-06-10,Appels vocaux
+S1051,934,Internet Fixe,Tv Payante,14.26,381,1,2020-09-10,TV
+S7343,935,Mobile,Internet 100Mbps,42.92,493,0,2023-10-17,TV
+S6528,935,Mobile,Service Bancaire,58.36,381,0,2021-12-01,Data
+S6009,935,Internet Fixe,Forfait 4G 20Go,92.86,998,1,2022-07-11,SMS
+S3875,936,Internet Fixe,Forfait 4G 20Go,29.29,22,1,2022-02-22,Appels vocaux
+S7565,936,Internet Fixe,Forfait 4G 20Go,71.67,607,0,2023-07-12,Appels vocaux
+S4120,936,Mobile,Service Bancaire,73.44,618,1,2024-06-01,SMS
+S9651,937,Services Financiers,Service Bancaire,48.23,954,1,2022-04-01,SMS
+S2050,938,Internet Fixe,Tv Payante,33.35,363,0,2022-03-24,Appels vocaux
+S9577,938,Tv,Internet 100Mbps,53.66,466,1,2024-05-23,SMS
+S4909,938,Services Financiers,Forfait 4G 20Go,51.88,737,1,2023-02-25,Data
+S7808,939,Tv,Forfait 4G 20Go,46.74,350,1,2023-02-13,SMS
+S7284,939,Mobile,Internet 100Mbps,98.95,624,0,2020-04-13,TV
+S9022,940,Internet Fixe,Tv Payante,26.86,426,0,2022-10-09,TV
+S1174,940,Tv,Internet 100Mbps,60.52,222,0,2020-01-03,Data
+S6754,941,Tv,Service Bancaire,53.91,243,1,2025-01-06,Appels vocaux
+S4399,942,Mobile,Internet 100Mbps,54.72,681,1,2021-09-12,TV
+S3549,942,Tv,Internet 100Mbps,23.5,304,1,2021-02-24,Data
+S7036,942,Tv,Tv Payante,72.68,9,0,2020-12-19,Data
+S8504,943,Tv,Tv Payante,69.36,707,0,2022-02-27,SMS
+S8741,943,Internet Fixe,Internet 100Mbps,83.34,104,1,2022-11-20,TV
+S9050,944,Services Financiers,Forfait 4G 20Go,23.1,515,1,2023-02-13,Data
+S4904,944,Services Financiers,Forfait 4G 20Go,21.84,809,0,2021-01-16,Appels vocaux
+S2079,945,Internet Fixe,Internet 100Mbps,32.56,889,0,2021-05-08,SMS
+S8086,945,Mobile,Internet 100Mbps,96.43,570,0,2021-10-26,TV
+S7282,945,Services Financiers,Tv Payante,73.72,977,0,2022-03-24,Appels vocaux
+S6493,946,Internet Fixe,Tv Payante,59.89,528,0,2021-09-30,Appels vocaux
+S8068,946,Tv,Forfait 4G 20Go,20.23,781,0,2020-04-30,Appels vocaux
+S7642,946,Internet Fixe,Forfait 4G 20Go,45.22,527,0,2024-07-01,Appels vocaux
+S6310,947,Internet Fixe,Internet 100Mbps,96.5,163,0,2021-02-13,SMS
+S7432,947,Mobile,Internet 100Mbps,31.86,60,1,2020-07-31,TV
+S8484,947,Internet Fixe,Forfait 4G 20Go,80.11,184,1,2023-03-31,TV
+S1350,948,Tv,Tv Payante,93.89,965,0,2023-06-28,TV
+S8609,948,Internet Fixe,Tv Payante,65.54,767,0,2022-10-03,Data
+S9870,948,Services Financiers,Tv Payante,10.31,957,0,2024-08-27,TV
+S3887,949,Tv,Service Bancaire,24.94,713,1,2020-12-11,Data
+S9509,950,Mobile,Forfait 4G 20Go,41.69,888,1,2020-06-14,TV
+S8696,950,Internet Fixe,Forfait 4G 20Go,40.42,568,0,2022-08-28,Appels vocaux
+S3768,950,Services Financiers,Internet 100Mbps,22.59,711,0,2022-11-14,SMS
+S2998,951,Internet Fixe,Tv Payante,58.18,255,1,2022-08-21,TV
+S7553,951,Services Financiers,Forfait 4G 20Go,94.21,584,1,2021-07-22,SMS
+S4997,951,Internet Fixe,Service Bancaire,23.32,969,0,2020-05-12,Data
+S3055,952,Mobile,Tv Payante,27.55,487,1,2024-09-24,TV
+S6312,953,Services Financiers,Service Bancaire,56.64,762,1,2025-01-11,SMS
+S3238,954,Internet Fixe,Internet 100Mbps,60.49,81,0,2025-01-14,TV
+S2958,954,Internet Fixe,Service Bancaire,11.15,484,0,2021-05-02,Data
+S2827,955,Mobile,Internet 100Mbps,86.32,893,0,2022-06-05,Data
+S7857,955,Tv,Forfait 4G 20Go,99.22,819,1,2022-09-24,SMS
+S6947,955,Internet Fixe,Tv Payante,24.47,970,0,2023-02-27,Appels vocaux
+S2991,956,Services Financiers,Service Bancaire,73.31,997,0,2023-10-24,TV
+S6404,956,Mobile,Internet 100Mbps,35.74,317,0,2024-08-12,SMS
+S2427,957,Tv,Service Bancaire,69.67,27,1,2024-05-06,Appels vocaux
+S2397,958,Services Financiers,Internet 100Mbps,13.71,944,1,2020-11-16,SMS
+S2076,958,Internet Fixe,Tv Payante,95.17,418,0,2023-01-03,Data
+S1796,959,Internet Fixe,Tv Payante,39.46,968,0,2021-06-14,Data
+S1164,959,Internet Fixe,Forfait 4G 20Go,42.63,190,1,2023-09-09,TV
+S8622,960,Services Financiers,Internet 100Mbps,93.96,775,0,2022-05-08,SMS
+S7163,960,Mobile,Forfait 4G 20Go,32.4,60,0,2021-08-16,Appels vocaux
+S9277,961,Mobile,Forfait 4G 20Go,72.86,327,1,2020-06-17,Appels vocaux
+S1485,962,Mobile,Service Bancaire,81.04,807,0,2021-12-06,SMS
+S4783,963,Mobile,Service Bancaire,17.46,154,0,2023-04-10,Data
+S6761,963,Mobile,Tv Payante,67.86,6,0,2023-09-15,TV
+S5728,963,Mobile,Service Bancaire,83.91,439,1,2022-01-09,Appels vocaux
+S9326,964,Internet Fixe,Forfait 4G 20Go,85.49,491,1,2023-11-01,Data
+S6499,964,Mobile,Service Bancaire,57.91,23,1,2023-12-01,SMS
+S3958,965,Services Financiers,Service Bancaire,85.61,689,1,2020-10-20,SMS
+S3374,966,Mobile,Forfait 4G 20Go,12.13,898,1,2024-05-29,TV
+S4435,966,Services Financiers,Forfait 4G 20Go,39.56,134,1,2023-01-28,Data
+S9513,967,Tv,Forfait 4G 20Go,22.43,526,1,2020-07-18,TV
+S6708,967,Services Financiers,Tv Payante,11.3,376,0,2023-10-28,SMS
+S8205,968,Services Financiers,Internet 100Mbps,24.73,515,1,2022-12-04,Data
+S1231,968,Tv,Forfait 4G 20Go,41.15,429,0,2021-12-06,TV
+S6751,969,Tv,Forfait 4G 20Go,69.02,387,0,2021-08-04,TV
+S8547,970,Internet Fixe,Forfait 4G 20Go,25.18,893,0,2024-09-29,TV
+S2350,970,Tv,Service Bancaire,94.11,936,1,2023-04-02,TV
+S7903,971,Internet Fixe,Tv Payante,91.9,242,0,2023-02-06,Data
+S3086,971,Services Financiers,Forfait 4G 20Go,85.79,213,1,2020-06-02,Data
+S8228,972,Mobile,Tv Payante,24.02,893,0,2021-05-06,SMS
+S6805,972,Mobile,Internet 100Mbps,47.78,146,1,2022-04-24,Data
+S5994,972,Mobile,Service Bancaire,76.29,943,0,2024-11-06,Appels vocaux
+S9673,973,Mobile,Internet 100Mbps,45.02,435,0,2024-10-04,SMS
+S8825,973,Services Financiers,Service Bancaire,72.87,685,0,2021-12-24,Data
+S8675,974,Internet Fixe,Service Bancaire,71.44,342,1,2025-01-13,TV
+S7181,975,Services Financiers,Tv Payante,88.34,284,1,2025-01-04,TV
+S7959,975,Services Financiers,Internet 100Mbps,71.23,755,1,2025-01-08,TV
+S9096,975,Internet Fixe,Forfait 4G 20Go,46.61,991,0,2023-09-19,TV
+S1279,976,Tv,Service Bancaire,44.68,478,0,2024-01-02,Data
+S7056,976,Internet Fixe,Service Bancaire,37.89,314,0,2024-03-19,Appels vocaux
+S2709,977,Tv,Service Bancaire,63.4,604,1,2020-03-29,Appels vocaux
+S8548,977,Services Financiers,Internet 100Mbps,73.07,236,0,2024-01-03,TV
+S4816,978,Tv,Service Bancaire,73.18,977,1,2021-05-04,SMS
+S9125,978,Tv,Service Bancaire,39.89,866,0,2023-09-03,TV
+S7417,978,Tv,Tv Payante,96.49,904,1,2022-04-24,TV
+S9869,979,Mobile,Service Bancaire,22.13,825,0,2020-09-06,Appels vocaux
+S7891,980,Mobile,Internet 100Mbps,85.11,579,1,2025-01-18,SMS
+S3076,980,Services Financiers,Service Bancaire,10.13,446,1,2025-01-08,Appels vocaux
+S2937,981,Mobile,Forfait 4G 20Go,23.29,179,0,2024-05-09,Data
+S4513,982,Tv,Tv Payante,30.53,25,1,2021-11-05,TV
+S2426,982,Internet Fixe,Tv Payante,12.31,812,0,2023-04-27,Data
+S7253,982,Services Financiers,Internet 100Mbps,70.1,354,0,2021-03-28,Data
+S2999,983,Services Financiers,Internet 100Mbps,28.19,755,1,2022-07-31,TV
+S5755,984,Services Financiers,Forfait 4G 20Go,53.24,366,0,2024-07-02,SMS
+S6170,984,Tv,Forfait 4G 20Go,59.99,745,0,2023-02-14,SMS
+S7946,984,Services Financiers,Service Bancaire,96.06,800,1,2020-05-02,Data
+S2905,985,Internet Fixe,Internet 100Mbps,89.13,770,1,2023-03-14,SMS
+S2801,985,Tv,Service Bancaire,11.72,158,0,2021-09-26,TV
+S9282,985,Mobile,Internet 100Mbps,94.72,217,0,2024-07-20,SMS
+S1773,986,Internet Fixe,Tv Payante,87.7,316,1,2023-11-11,TV
+S9548,987,Tv,Tv Payante,64.59,131,1,2023-03-05,SMS
+S8480,987,Mobile,Tv Payante,64.16,331,0,2020-09-20,Data
+S2456,988,Services Financiers,Tv Payante,59.86,83,1,2021-10-27,TV
+S1740,989,Mobile,Tv Payante,39.79,64,0,2021-07-30,Appels vocaux
+S4004,989,Internet Fixe,Service Bancaire,51.76,92,1,2020-05-01,Data
+S4498,989,Mobile,Forfait 4G 20Go,73.12,33,0,2021-07-08,TV
+S3677,990,Tv,Tv Payante,40.29,418,1,2024-02-24,Data
+S5389,990,Tv,Internet 100Mbps,34.97,459,0,2021-03-28,Data
+S1980,990,Tv,Tv Payante,38.83,485,1,2022-06-21,SMS
+S4838,991,Tv,Tv Payante,23.59,709,1,2022-11-22,Data
+S3446,992,Tv,Service Bancaire,60.65,532,1,2020-02-09,SMS
+S5509,992,Internet Fixe,Internet 100Mbps,61.76,259,1,2021-01-17,TV
+S7329,992,Tv,Internet 100Mbps,61.4,452,1,2022-07-27,SMS
+S3133,993,Internet Fixe,Internet 100Mbps,86.76,678,0,2020-06-28,SMS
+S7763,993,Internet Fixe,Forfait 4G 20Go,42.62,859,0,2021-03-03,Appels vocaux
+S3318,993,Tv,Tv Payante,90.94,795,0,2022-05-18,Data
+S6836,994,Tv,Service Bancaire,81.01,113,0,2020-07-24,TV
+S1139,994,Tv,Service Bancaire,30.86,425,1,2020-06-23,Appels vocaux
+S2783,995,Services Financiers,Internet 100Mbps,92.88,763,1,2021-04-03,SMS
+S2055,995,Services Financiers,Internet 100Mbps,19.2,527,1,2020-05-23,Appels vocaux
+S3301,995,Internet Fixe,Service Bancaire,35.08,114,0,2025-01-18,Appels vocaux
+S3412,996,Mobile,Forfait 4G 20Go,44.81,933,0,2020-12-10,SMS
+S9055,997,Internet Fixe,Service Bancaire,61.88,516,1,2022-01-20,TV
+S6002,997,Internet Fixe,Tv Payante,88.25,566,1,2021-04-05,TV
+S2848,998,Mobile,Tv Payante,52.7,936,0,2021-12-15,Appels vocaux
+S6352,998,Services Financiers,Internet 100Mbps,39.99,436,1,2022-01-16,Data
+S3129,999,Mobile,Service Bancaire,31.32,342,1,2023-07-04,TV
+S6197,999,Services Financiers,Tv Payante,86.62,606,1,2021-04-16,SMS
+S3301,1000,Internet Fixe,Tv Payante,40.96,870,1,2021-05-24,Data
+S4260,1000,Internet Fixe,Service Bancaire,96.63,60,1,2023-06-07,TV

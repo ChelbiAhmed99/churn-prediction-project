@@ -1,0 +1,11 @@
+﻿Ville_Client,region,total_clients,nb_churnes,revenu_moyen,satisfaction_moy,taux_churn_pct
+Kairouan,Centre,165,90,455.8,3.16,54.55
+Sfax,Sud,165,78,484.21,3.14,47.27
+Sousse,Centre,122,57,464.05,3.06,46.72
+Gabès,Autre,150,69,473.3,3.04,46.0
+Medenine,Sud,141,63,470.06,3.05,44.68
+Bizerte,Nord,142,63,479.74,3.04,44.37
+Monastir,Centre,146,60,489.81,3.11,41.1
+Nabeul,Nord,140,57,470.82,2.92,40.71
+Tunis,Nord,117,45,509.42,3.18,38.46
+Ariana,Nord,134,51,462.85,2.9,38.06

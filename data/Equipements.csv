@@ -1,0 +1,1495 @@
+Equipement_ID,Client_ID,Type_Equipement,Date_Livraison,Etat_Equipement
+D2796,1,Smartphone,2022-06-07,Réparé
+D4431,1,Smartphone,2024-09-05,Neuf
+D5309,2,Routeur,2020-06-28,Neuf
+D7305,3,Décodeur TV,2021-05-17,Retourné
+D5331,3,Décodeur TV,2024-12-16,Retourné
+D6594,4,Smartphone,2022-10-19,Réparé
+D4223,5,Routeur,2021-02-01,Retourné
+D8403,5,Routeur,2024-07-07,Neuf
+D1840,6,Smartphone,2023-02-14,Retourné
+D6561,7,Smartphone,2024-05-30,Retourné
+D9448,8,Décodeur TV,2024-05-09,Neuf
+D2929,9,Routeur,2024-04-09,Réparé
+D7179,10,Décodeur TV,2023-08-31,Réparé
+D5853,10,Décodeur TV,2022-05-28,Retourné
+D1230,11,Smartphone,2021-07-23,Réparé
+D8419,12,Décodeur TV,2022-10-16,Neuf
+D6867,13,Routeur,2022-02-02,Retourné
+D5935,13,Routeur,2021-05-09,Neuf
+D8847,14,Smartphone,2024-06-27,Neuf
+D1046,15,Smartphone,2021-05-19,Retourné
+D9724,16,Décodeur TV,2024-07-31,Retourné
+D5033,17,Décodeur TV,2022-10-19,Réparé
+D5400,18,Routeur,2022-11-08,Réparé
+D3854,18,Routeur,2021-09-24,Réparé
+D1718,19,Routeur,2023-05-23,Retourné
+D2438,19,Smartphone,2023-10-15,Neuf
+D7023,20,Décodeur TV,2023-06-17,Neuf
+D8514,20,Smartphone,2021-08-21,Retourné
+D3206,21,Décodeur TV,2023-01-05,Retourné
+D6694,22,Routeur,2021-06-13,Neuf
+D6964,22,Décodeur TV,2022-06-25,Réparé
+D4160,23,Smartphone,2024-06-23,Neuf
+D5456,24,Smartphone,2022-07-04,Retourné
+D9847,24,Décodeur TV,2021-10-27,Réparé
+D9049,25,Smartphone,2025-01-06,Retourné
+D9547,26,Smartphone,2021-11-26,Réparé
+D9341,26,Routeur,2024-11-14,Réparé
+D4674,27,Routeur,2020-10-06,Neuf
+D7283,28,Smartphone,2022-11-05,Neuf
+D1523,29,Routeur,2023-04-11,Retourné
+D6887,29,Décodeur TV,2022-10-21,Retourné
+D6649,30,Routeur,2020-11-26,Neuf
+D8041,31,Routeur,2022-03-02,Réparé
+D8075,31,Décodeur TV,2023-03-13,Réparé
+D9332,32,Décodeur TV,2023-06-12,Neuf
+D9699,33,Smartphone,2023-12-19,Retourné
+D3902,33,Routeur,2022-12-23,Retourné
+D2078,34,Décodeur TV,2022-02-24,Neuf
+D1665,34,Décodeur TV,2023-03-23,Retourné
+D1930,35,Smartphone,2023-03-13,Neuf
+D7908,35,Routeur,2022-02-08,Neuf
+D6087,36,Routeur,2024-08-31,Neuf
+D7375,36,Décodeur TV,2022-07-20,Neuf
+D2074,37,Décodeur TV,2023-10-06,Neuf
+D2829,38,Routeur,2021-01-19,Neuf
+D9745,38,Routeur,2021-09-14,Réparé
+D3825,39,Décodeur TV,2020-12-31,Retourné
+D1833,39,Smartphone,2021-04-12,Réparé
+D9002,40,Smartphone,2021-02-21,Réparé
+D4181,40,Routeur,2022-07-28,Retourné
+D6782,41,Décodeur TV,2021-09-24,Réparé
+D9291,41,Décodeur TV,2021-06-21,Réparé
+D9568,42,Smartphone,2021-04-21,Retourné
+D1974,43,Smartphone,2022-06-18,Retourné
+D2357,44,Décodeur TV,2024-11-01,Retourné
+D6194,45,Smartphone,2021-07-22,Neuf
+D6980,46,Décodeur TV,2021-05-27,Neuf
+D5171,46,Routeur,2023-10-20,Retourné
+D4804,47,Smartphone,2024-08-19,Réparé
+D3412,48,Décodeur TV,2020-07-27,Réparé
+D2755,48,Décodeur TV,2023-10-24,Retourné
+D4798,49,Smartphone,2024-01-20,Retourné
+D2801,50,Décodeur TV,2023-04-22,Neuf
+D9937,51,Smartphone,2021-09-12,Retourné
+D6070,52,Routeur,2022-02-01,Neuf
+D1152,53,Routeur,2023-02-09,Réparé
+D9755,53,Smartphone,2024-06-23,Réparé
+D4580,54,Décodeur TV,2024-10-06,Réparé
+D1162,55,Routeur,2021-01-20,Retourné
+D1959,55,Décodeur TV,2020-07-08,Réparé
+D7201,56,Routeur,2024-11-07,Neuf
+D7740,56,Routeur,2020-06-01,Neuf
+D5781,57,Smartphone,2020-12-12,Réparé
+D9393,58,Routeur,2022-10-24,Réparé
+D2453,58,Décodeur TV,2023-12-09,Réparé
+D1173,59,Routeur,2022-01-21,Retourné
+D5450,59,Smartphone,2024-10-24,Neuf
+D8076,60,Routeur,2024-04-21,Retourné
+D9528,60,Smartphone,2022-04-08,Neuf
+D5060,61,Smartphone,2023-05-15,Retourné
+D3802,62,Décodeur TV,2024-11-12,Neuf
+D9394,63,Routeur,2024-10-12,Neuf
+D6627,64,Smartphone,2024-02-16,Réparé
+D4765,64,Smartphone,2021-03-30,Neuf
+D1292,65,Décodeur TV,2024-11-03,Neuf
+D7452,66,Smartphone,2021-08-10,Retourné
+D5596,67,Smartphone,2021-03-10,Réparé
+D1240,68,Décodeur TV,2023-01-06,Neuf
+D9628,68,Routeur,2024-05-30,Neuf
+D1030,69,Smartphone,2021-03-19,Retourné
+D7429,69,Smartphone,2023-11-25,Réparé
+D7282,70,Smartphone,2020-04-01,Retourné
+D4540,70,Routeur,2020-05-25,Neuf
+D4547,71,Routeur,2024-09-18,Retourné
+D1300,72,Routeur,2024-12-09,Réparé
+D1919,73,Décodeur TV,2022-01-12,Réparé
+D1388,73,Routeur,2021-05-14,Neuf
+D5523,74,Smartphone,2022-04-13,Retourné
+D5542,75,Routeur,2020-05-21,Neuf
+D2653,76,Décodeur TV,2024-04-06,Retourné
+D9818,76,Smartphone,2023-02-15,Réparé
+D2467,77,Décodeur TV,2020-07-15,Réparé
+D1702,78,Smartphone,2021-05-26,Retourné
+D2967,78,Routeur,2023-11-07,Neuf
+D9267,79,Routeur,2023-06-22,Retourné
+D5736,79,Décodeur TV,2020-10-28,Retourné
+D7219,80,Décodeur TV,2022-05-14,Retourné
+D8117,80,Routeur,2022-04-06,Neuf
+D4642,81,Smartphone,2025-01-02,Réparé
+D5463,81,Smartphone,2020-12-29,Neuf
+D7119,82,Smartphone,2021-06-05,Neuf
+D1344,82,Smartphone,2021-12-20,Retourné
+D6881,83,Décodeur TV,2023-12-18,Réparé
+D3243,83,Smartphone,2022-05-15,Réparé
+D1916,84,Routeur,2024-10-21,Retourné
+D7479,84,Smartphone,2022-04-07,Réparé
+D8486,85,Routeur,2024-06-15,Retourné
+D8734,85,Décodeur TV,2020-04-30,Réparé
+D4475,86,Routeur,2022-10-13,Neuf
+D5541,86,Routeur,2024-01-26,Neuf
+D5048,87,Décodeur TV,2021-05-06,Neuf
+D1263,88,Routeur,2020-06-02,Retourné
+D3514,88,Smartphone,2024-03-19,Neuf
+D6017,89,Décodeur TV,2023-10-14,Neuf
+D9078,90,Routeur,2021-06-21,Réparé
+D2747,90,Smartphone,2023-10-03,Retourné
+D5775,91,Routeur,2020-01-25,Neuf
+D3186,91,Décodeur TV,2024-12-05,Retourné
+D7463,92,Décodeur TV,2024-11-24,Neuf
+D4588,92,Routeur,2024-07-29,Retourné
+D7049,93,Décodeur TV,2020-01-23,Neuf
+D7028,94,Décodeur TV,2020-05-23,Réparé
+D5228,95,Routeur,2022-05-21,Neuf
+D8907,96,Décodeur TV,2022-12-28,Retourné
+D3441,96,Routeur,2020-09-29,Neuf
+D3232,97,Smartphone,2023-11-23,Neuf
+D6929,98,Décodeur TV,2021-02-12,Réparé
+D5870,99,Décodeur TV,2021-03-28,Réparé
+D5700,99,Smartphone,2020-09-18,Retourné
+D9442,100,Smartphone,2022-12-30,Réparé
+D1500,101,Décodeur TV,2023-07-16,Retourné
+D3696,101,Smartphone,2020-01-28,Réparé
+D9952,102,Smartphone,2020-03-16,Retourné
+D9011,103,Smartphone,2022-06-08,Retourné
+D5040,104,Décodeur TV,2022-08-19,Neuf
+D6326,105,Routeur,2022-03-31,Retourné
+D1616,105,Décodeur TV,2022-01-24,Retourné
+D6032,106,Décodeur TV,2023-01-15,Retourné
+D5287,106,Smartphone,2021-09-19,Neuf
+D6853,107,Smartphone,2021-10-01,Neuf
+D8184,107,Décodeur TV,2020-04-12,Neuf
+D8825,108,Routeur,2023-11-12,Neuf
+D4780,108,Smartphone,2021-03-22,Réparé
+D1072,109,Routeur,2021-10-21,Neuf
+D2066,110,Smartphone,2023-07-21,Neuf
+D1346,111,Routeur,2020-03-12,Neuf
+D3813,112,Smartphone,2023-10-07,Réparé
+D6183,113,Smartphone,2023-01-22,Neuf
+D8231,113,Smartphone,2023-01-05,Neuf
+D6770,114,Décodeur TV,2020-09-28,Neuf
+D8013,114,Smartphone,2022-10-05,Neuf
+D4215,115,Smartphone,2024-04-07,Retourné
+D9127,115,Smartphone,2024-05-12,Neuf
+D3175,116,Décodeur TV,2023-06-26,Neuf
+D7810,117,Routeur,2023-07-07,Neuf
+D1569,118,Smartphone,2021-07-01,Réparé
+D4736,119,Routeur,2022-11-16,Neuf
+D2756,120,Routeur,2022-01-11,Retourné
+D8748,120,Routeur,2022-06-19,Retourné
+D1230,121,Routeur,2022-06-05,Retourné
+D3633,121,Décodeur TV,2024-09-01,Retourné
+D5266,122,Décodeur TV,2020-08-18,Neuf
+D8501,122,Smartphone,2020-08-03,Retourné
+D3155,123,Routeur,2024-06-16,Réparé
+D2083,123,Smartphone,2022-06-08,Réparé
+D3577,124,Décodeur TV,2024-09-28,Retourné
+D6451,124,Smartphone,2025-01-05,Neuf
+D6446,125,Smartphone,2024-05-09,Réparé
+D4266,125,Routeur,2021-08-16,Neuf
+D6587,126,Routeur,2022-09-23,Retourné
+D3547,126,Routeur,2021-12-06,Réparé
+D6228,127,Routeur,2022-04-22,Neuf
+D5549,128,Smartphone,2024-11-08,Réparé
+D8840,129,Smartphone,2021-12-18,Réparé
+D2660,129,Décodeur TV,2020-01-06,Neuf
+D8600,130,Routeur,2020-12-04,Réparé
+D5922,131,Décodeur TV,2024-09-17,Neuf
+D5637,132,Smartphone,2020-01-03,Retourné
+D6100,132,Décodeur TV,2024-12-02,Neuf
+D7120,133,Smartphone,2023-08-20,Réparé
+D4020,133,Décodeur TV,2021-07-21,Neuf
+D2645,134,Décodeur TV,2021-12-27,Retourné
+D8591,135,Décodeur TV,2020-06-20,Neuf
+D2325,136,Smartphone,2020-04-09,Retourné
+D9598,136,Smartphone,2020-06-21,Retourné
+D1399,137,Routeur,2022-09-27,Neuf
+D4919,137,Routeur,2022-03-19,Retourné
+D2464,138,Smartphone,2020-11-02,Réparé
+D6375,139,Smartphone,2022-02-22,Neuf
+D2051,140,Smartphone,2023-08-23,Réparé
+D3964,140,Routeur,2023-04-05,Réparé
+D9936,141,Routeur,2020-05-19,Réparé
+D6408,142,Smartphone,2021-02-07,Retourné
+D9482,143,Décodeur TV,2020-01-28,Neuf
+D4714,144,Smartphone,2021-09-20,Retourné
+D5195,144,Décodeur TV,2024-03-24,Neuf
+D8575,145,Smartphone,2021-08-14,Neuf
+D8319,146,Décodeur TV,2024-08-07,Retourné
+D3790,146,Smartphone,2021-10-12,Neuf
+D6023,147,Décodeur TV,2023-06-30,Retourné
+D1547,147,Smartphone,2022-01-24,Réparé
+D6624,148,Smartphone,2021-05-29,Réparé
+D6686,148,Smartphone,2021-05-02,Retourné
+D2847,149,Smartphone,2022-02-17,Neuf
+D3091,150,Smartphone,2023-07-13,Réparé
+D6792,150,Routeur,2022-10-15,Réparé
+D7158,151,Routeur,2023-03-06,Retourné
+D2770,151,Routeur,2024-09-03,Réparé
+D5225,152,Smartphone,2022-10-29,Réparé
+D7944,153,Smartphone,2021-02-23,Retourné
+D3522,153,Routeur,2023-11-02,Neuf
+D5490,154,Smartphone,2024-09-26,Retourné
+D6678,155,Smartphone,2021-03-14,Neuf
+D1941,155,Routeur,2020-03-08,Réparé
+D4576,156,Smartphone,2021-08-24,Retourné
+D5201,156,Décodeur TV,2023-11-29,Réparé
+D3037,157,Décodeur TV,2020-11-11,Retourné
+D9206,157,Décodeur TV,2021-09-28,Neuf
+D4906,158,Routeur,2020-01-03,Neuf
+D5362,159,Routeur,2020-03-22,Neuf
+D7654,160,Smartphone,2021-10-29,Réparé
+D4816,160,Routeur,2023-10-08,Réparé
+D9284,161,Smartphone,2020-05-20,Réparé
+D2561,162,Smartphone,2021-04-20,Retourné
+D1205,162,Routeur,2020-01-31,Réparé
+D1029,163,Routeur,2023-08-17,Neuf
+D3579,163,Décodeur TV,2020-10-29,Retourné
+D6271,164,Décodeur TV,2021-03-22,Réparé
+D1228,165,Routeur,2020-07-14,Réparé
+D5527,165,Décodeur TV,2022-04-18,Neuf
+D6601,166,Routeur,2022-08-04,Réparé
+D5201,167,Décodeur TV,2024-01-21,Retourné
+D1263,168,Décodeur TV,2023-03-30,Neuf
+D3908,168,Décodeur TV,2022-02-06,Réparé
+D3759,169,Smartphone,2021-02-12,Neuf
+D8903,170,Décodeur TV,2020-01-03,Neuf
+D6331,170,Décodeur TV,2022-01-12,Réparé
+D1039,171,Smartphone,2022-08-31,Neuf
+D1439,172,Smartphone,2023-07-16,Réparé
+D4901,172,Routeur,2022-09-10,Retourné
+D8385,173,Routeur,2022-02-28,Réparé
+D7576,173,Smartphone,2024-09-06,Neuf
+D4215,174,Routeur,2020-09-09,Réparé
+D2330,175,Routeur,2021-11-13,Neuf
+D2536,175,Smartphone,2024-12-15,Neuf
+D2928,176,Smartphone,2021-01-14,Retourné
+D6518,177,Routeur,2022-03-30,Neuf
+D7610,178,Décodeur TV,2024-01-11,Retourné
+D5638,178,Décodeur TV,2021-01-04,Retourné
+D7633,179,Routeur,2020-12-24,Neuf
+D7231,179,Routeur,2021-08-15,Retourné
+D3232,180,Smartphone,2023-01-20,Retourné
+D1514,180,Décodeur TV,2024-07-27,Retourné
+D9327,181,Routeur,2024-07-06,Neuf
+D2443,181,Routeur,2021-01-23,Retourné
+D4757,182,Routeur,2020-08-10,Neuf
+D7876,183,Routeur,2023-02-26,Réparé
+D5799,184,Décodeur TV,2024-12-30,Réparé
+D7632,185,Décodeur TV,2020-09-04,Retourné
+D9217,186,Décodeur TV,2022-08-08,Neuf
+D5086,186,Décodeur TV,2024-11-01,Neuf
+D4770,187,Smartphone,2024-09-30,Réparé
+D9860,187,Smartphone,2024-08-13,Retourné
+D1406,188,Décodeur TV,2024-09-10,Neuf
+D3518,188,Routeur,2021-01-28,Retourné
+D6711,189,Smartphone,2024-05-19,Réparé
+D9975,190,Décodeur TV,2021-09-28,Neuf
+D2400,191,Smartphone,2024-08-10,Retourné
+D3774,192,Routeur,2020-02-21,Réparé
+D7002,193,Routeur,2024-01-27,Retourné
+D3529,193,Smartphone,2021-07-24,Réparé
+D8451,194,Décodeur TV,2021-03-15,Neuf
+D7189,195,Décodeur TV,2024-11-20,Retourné
+D2431,196,Routeur,2025-01-09,Retourné
+D8350,196,Routeur,2022-04-01,Réparé
+D8566,197,Smartphone,2024-08-01,Retourné
+D7572,198,Smartphone,2024-05-21,Neuf
+D8685,199,Routeur,2023-08-18,Neuf
+D6944,200,Smartphone,2020-08-04,Réparé
+D1563,200,Décodeur TV,2024-09-01,Retourné
+D3256,201,Décodeur TV,2023-05-26,Retourné
+D4925,201,Décodeur TV,2020-02-24,Réparé
+D4047,202,Routeur,2021-01-10,Neuf
+D7403,202,Routeur,2021-09-14,Réparé
+D4314,203,Smartphone,2021-01-22,Réparé
+D1479,204,Routeur,2022-05-13,Réparé
+D4244,204,Décodeur TV,2022-07-27,Réparé
+D8755,205,Smartphone,2022-04-05,Retourné
+D4167,205,Smartphone,2021-08-04,Retourné
+D2207,206,Décodeur TV,2024-06-05,Neuf
+D7634,206,Routeur,2022-05-05,Retourné
+D2000,207,Smartphone,2020-05-22,Retourné
+D4421,208,Smartphone,2024-06-14,Neuf
+D1498,208,Routeur,2021-11-13,Neuf
+D3150,209,Routeur,2020-11-16,Neuf
+D9836,209,Routeur,2024-06-10,Retourné
+D3855,210,Routeur,2021-09-04,Neuf
+D4203,210,Smartphone,2022-11-13,Réparé
+D7297,211,Smartphone,2020-11-15,Réparé
+D8956,212,Smartphone,2024-10-14,Neuf
+D4654,213,Smartphone,2025-01-18,Retourné
+D4437,213,Routeur,2023-05-28,Neuf
+D9219,214,Décodeur TV,2020-11-16,Neuf
+D8580,215,Smartphone,2024-03-27,Neuf
+D6894,216,Décodeur TV,2022-10-05,Retourné
+D2123,217,Smartphone,2022-02-25,Réparé
+D4599,218,Routeur,2021-01-09,Neuf
+D2059,219,Décodeur TV,2021-01-20,Réparé
+D7127,219,Smartphone,2020-02-12,Réparé
+D4609,220,Routeur,2022-09-02,Retourné
+D8953,221,Smartphone,2022-05-26,Réparé
+D4871,221,Décodeur TV,2020-08-06,Réparé
+D3265,222,Smartphone,2024-05-16,Réparé
+D5663,223,Smartphone,2023-02-15,Neuf
+D1424,223,Routeur,2021-10-03,Neuf
+D5604,224,Routeur,2020-02-15,Réparé
+D4110,225,Décodeur TV,2022-05-15,Réparé
+D9579,226,Smartphone,2021-01-15,Neuf
+D3953,227,Smartphone,2021-02-05,Retourné
+D4479,228,Smartphone,2024-04-05,Réparé
+D3662,229,Smartphone,2021-01-15,Retourné
+D5573,230,Smartphone,2023-08-28,Neuf
+D7821,230,Décodeur TV,2023-05-02,Neuf
+D6643,231,Smartphone,2023-04-06,Neuf
+D4585,232,Routeur,2022-08-08,Retourné
+D3389,233,Routeur,2021-10-17,Réparé
+D1830,234,Smartphone,2021-07-08,Retourné
+D3816,235,Décodeur TV,2024-03-12,Réparé
+D2583,235,Smartphone,2024-09-25,Réparé
+D6919,236,Smartphone,2023-05-29,Réparé
+D7416,237,Smartphone,2020-01-25,Retourné
+D3852,237,Routeur,2022-02-05,Retourné
+D4920,238,Smartphone,2024-10-10,Retourné
+D9065,238,Décodeur TV,2023-01-15,Réparé
+D6336,239,Décodeur TV,2023-08-27,Réparé
+D4538,240,Smartphone,2021-03-12,Neuf
+D7264,241,Smartphone,2022-07-16,Neuf
+D8508,242,Routeur,2023-11-02,Neuf
+D9663,242,Smartphone,2023-07-28,Neuf
+D6939,243,Routeur,2021-10-22,Neuf
+D8438,244,Routeur,2022-12-23,Retourné
+D1350,245,Smartphone,2021-07-19,Retourné
+D2275,245,Routeur,2021-07-16,Neuf
+D4859,246,Décodeur TV,2024-06-10,Retourné
+D6852,246,Décodeur TV,2024-04-29,Retourné
+D2366,247,Routeur,2022-12-19,Neuf
+D5073,248,Décodeur TV,2023-01-17,Réparé
+D7078,248,Décodeur TV,2022-02-17,Réparé
+D8736,249,Smartphone,2021-05-20,Réparé
+D2411,249,Smartphone,2022-06-26,Retourné
+D7748,250,Décodeur TV,2021-03-26,Retourné
+D5799,250,Décodeur TV,2024-09-23,Réparé
+D2786,251,Routeur,2023-08-22,Neuf
+D6195,251,Smartphone,2022-05-22,Neuf
+D7135,252,Routeur,2021-10-18,Retourné
+D1725,252,Smartphone,2020-05-04,Neuf
+D7010,253,Smartphone,2022-05-02,Réparé
+D5569,253,Routeur,2023-01-26,Réparé
+D2686,254,Routeur,2023-11-05,Neuf
+D1437,254,Routeur,2022-08-20,Retourné
+D9562,255,Routeur,2020-03-10,Neuf
+D7786,255,Smartphone,2025-01-16,Neuf
+D1920,256,Routeur,2021-06-22,Neuf
+D5373,257,Décodeur TV,2023-11-10,Retourné
+D6125,258,Routeur,2022-05-25,Neuf
+D8737,259,Smartphone,2022-07-06,Réparé
+D4598,259,Décodeur TV,2024-08-04,Réparé
+D7169,260,Routeur,2022-12-02,Neuf
+D3876,260,Smartphone,2022-09-19,Retourné
+D6359,261,Routeur,2023-01-08,Retourné
+D8240,262,Décodeur TV,2022-07-23,Retourné
+D8076,263,Routeur,2021-08-03,Réparé
+D4171,264,Décodeur TV,2021-11-08,Retourné
+D7235,264,Smartphone,2023-09-21,Réparé
+D6497,265,Décodeur TV,2023-04-03,Neuf
+D2208,266,Smartphone,2024-08-22,Retourné
+D5084,266,Décodeur TV,2023-11-26,Neuf
+D5231,267,Routeur,2022-05-22,Réparé
+D2688,267,Décodeur TV,2022-10-01,Retourné
+D9540,268,Smartphone,2022-08-02,Retourné
+D4402,269,Décodeur TV,2024-01-31,Réparé
+D3457,269,Routeur,2022-12-23,Réparé
+D7856,270,Routeur,2023-01-10,Retourné
+D8532,270,Smartphone,2025-01-02,Réparé
+D1138,271,Routeur,2020-04-17,Neuf
+D3227,272,Smartphone,2021-10-31,Retourné
+D5193,272,Routeur,2024-02-13,Neuf
+D8257,273,Smartphone,2023-02-12,Neuf
+D9028,273,Décodeur TV,2024-03-13,Réparé
+D5127,274,Décodeur TV,2023-06-15,Neuf
+D6351,275,Routeur,2023-04-10,Retourné
+D4235,275,Décodeur TV,2022-10-11,Neuf
+D2883,276,Routeur,2021-07-09,Neuf
+D2904,277,Décodeur TV,2024-05-04,Neuf
+D2154,277,Décodeur TV,2023-11-30,Réparé
+D6879,278,Décodeur TV,2024-05-08,Neuf
+D8304,278,Décodeur TV,2024-06-29,Retourné
+D4826,279,Smartphone,2024-06-10,Neuf
+D5512,279,Smartphone,2023-05-25,Neuf
+D2735,280,Routeur,2021-07-09,Réparé
+D3471,281,Routeur,2022-12-03,Neuf
+D2822,282,Smartphone,2024-09-16,Retourné
+D1141,282,Smartphone,2020-07-29,Retourné
+D8001,283,Smartphone,2022-04-25,Neuf
+D6314,283,Routeur,2020-05-06,Réparé
+D7702,284,Décodeur TV,2022-01-13,Retourné
+D2949,285,Décodeur TV,2020-08-04,Neuf
+D4983,285,Routeur,2023-02-19,Neuf
+D8990,286,Décodeur TV,2020-01-27,Réparé
+D6313,287,Décodeur TV,2023-02-06,Neuf
+D9596,287,Routeur,2020-10-22,Retourné
+D3507,288,Décodeur TV,2024-12-03,Neuf
+D2190,288,Smartphone,2023-12-29,Réparé
+D1235,289,Routeur,2024-11-15,Réparé
+D1024,290,Smartphone,2024-09-01,Retourné
+D9254,290,Smartphone,2021-10-06,Retourné
+D6203,291,Smartphone,2021-07-08,Neuf
+D7309,291,Décodeur TV,2022-03-09,Retourné
+D5132,292,Décodeur TV,2020-08-13,Réparé
+D4415,292,Décodeur TV,2022-08-08,Neuf
+D5143,293,Décodeur TV,2020-01-22,Réparé
+D9123,294,Routeur,2021-10-04,Neuf
+D7394,294,Décodeur TV,2020-12-22,Neuf
+D6669,295,Smartphone,2022-11-06,Réparé
+D6389,295,Routeur,2021-05-05,Neuf
+D2162,296,Smartphone,2023-02-05,Réparé
+D9344,296,Routeur,2022-12-05,Neuf
+D2315,297,Smartphone,2020-08-06,Neuf
+D7278,298,Décodeur TV,2024-12-15,Réparé
+D5814,299,Routeur,2023-02-21,Retourné
+D3910,299,Smartphone,2021-11-20,Neuf
+D4288,300,Décodeur TV,2022-07-23,Neuf
+D2289,300,Décodeur TV,2023-07-04,Réparé
+D5655,301,Routeur,2024-12-12,Réparé
+D5649,302,Décodeur TV,2023-06-20,Réparé
+D7924,303,Décodeur TV,2023-09-14,Retourné
+D3514,303,Smartphone,2020-10-05,Retourné
+D8760,304,Décodeur TV,2024-05-27,Retourné
+D1743,304,Smartphone,2020-05-05,Retourné
+D7051,305,Smartphone,2021-11-22,Neuf
+D2310,306,Décodeur TV,2025-01-05,Retourné
+D2096,306,Décodeur TV,2024-10-21,Neuf
+D2353,307,Smartphone,2021-10-29,Réparé
+D6075,307,Smartphone,2023-05-12,Neuf
+D4387,308,Routeur,2022-02-26,Retourné
+D2210,308,Smartphone,2024-12-20,Réparé
+D4474,309,Routeur,2020-07-07,Neuf
+D3015,310,Routeur,2020-07-08,Neuf
+D7071,310,Routeur,2023-12-17,Réparé
+D4306,311,Routeur,2020-10-27,Retourné
+D4089,311,Routeur,2020-12-02,Réparé
+D1221,312,Routeur,2024-01-11,Neuf
+D9383,313,Décodeur TV,2021-04-14,Réparé
+D4780,314,Routeur,2020-11-13,Réparé
+D2981,315,Décodeur TV,2022-11-08,Neuf
+D9978,315,Routeur,2020-05-12,Retourné
+D4015,316,Routeur,2024-04-10,Réparé
+D7099,317,Smartphone,2023-02-19,Réparé
+D8414,317,Smartphone,2021-10-17,Réparé
+D4344,318,Décodeur TV,2023-05-11,Réparé
+D4388,318,Routeur,2022-05-21,Neuf
+D8365,319,Smartphone,2022-04-21,Neuf
+D3332,320,Routeur,2021-02-22,Réparé
+D3226,321,Routeur,2024-03-12,Neuf
+D5584,321,Routeur,2023-01-28,Réparé
+D4026,322,Smartphone,2021-05-20,Neuf
+D2270,322,Décodeur TV,2022-10-24,Retourné
+D8840,323,Routeur,2022-03-16,Réparé
+D6622,324,Décodeur TV,2020-08-30,Neuf
+D5240,325,Décodeur TV,2023-06-02,Réparé
+D2723,325,Smartphone,2021-05-21,Neuf
+D1575,326,Décodeur TV,2021-08-25,Réparé
+D7371,326,Routeur,2024-08-02,Retourné
+D1589,327,Smartphone,2024-07-11,Réparé
+D6491,328,Routeur,2020-01-20,Retourné
+D1970,329,Smartphone,2022-11-21,Neuf
+D3479,329,Routeur,2020-11-03,Neuf
+D1569,330,Smartphone,2022-08-21,Retourné
+D2831,331,Smartphone,2020-07-10,Retourné
+D3213,332,Routeur,2024-04-17,Réparé
+D4430,333,Décodeur TV,2021-01-18,Réparé
+D1308,333,Routeur,2025-01-05,Réparé
+D3939,334,Décodeur TV,2020-03-16,Retourné
+D9140,335,Décodeur TV,2023-12-31,Retourné
+D1746,335,Routeur,2024-10-24,Neuf
+D1628,336,Smartphone,2022-10-12,Retourné
+D1674,337,Routeur,2024-02-19,Retourné
+D7157,338,Routeur,2020-01-13,Retourné
+D1123,338,Smartphone,2023-06-08,Réparé
+D3784,339,Smartphone,2020-02-07,Réparé
+D3437,340,Routeur,2021-09-17,Neuf
+D2155,340,Routeur,2021-09-27,Retourné
+D3071,341,Smartphone,2022-07-24,Réparé
+D4778,342,Décodeur TV,2024-07-09,Réparé
+D8175,343,Smartphone,2024-11-07,Retourné
+D8663,343,Décodeur TV,2021-11-16,Neuf
+D2605,344,Décodeur TV,2023-07-03,Retourné
+D4574,344,Décodeur TV,2020-05-28,Neuf
+D3464,345,Smartphone,2020-02-03,Réparé
+D8186,345,Routeur,2023-10-06,Réparé
+D6919,346,Smartphone,2021-09-11,Neuf
+D7249,347,Smartphone,2021-06-26,Retourné
+D1713,348,Décodeur TV,2020-02-08,Neuf
+D4050,348,Routeur,2020-12-03,Neuf
+D4604,349,Décodeur TV,2023-02-05,Réparé
+D5985,349,Smartphone,2022-07-28,Retourné
+D8899,350,Décodeur TV,2020-12-16,Neuf
+D2461,350,Décodeur TV,2021-05-30,Réparé
+D9312,351,Décodeur TV,2021-03-01,Réparé
+D2097,351,Smartphone,2020-07-11,Réparé
+D1743,352,Smartphone,2024-03-28,Retourné
+D7339,352,Routeur,2022-03-13,Retourné
+D2966,353,Smartphone,2021-03-24,Neuf
+D2955,354,Décodeur TV,2024-04-01,Neuf
+D6548,354,Smartphone,2022-08-31,Réparé
+D2710,355,Routeur,2021-01-20,Réparé
+D3783,356,Décodeur TV,2024-09-23,Réparé
+D1730,357,Routeur,2023-10-30,Retourné
+D8121,358,Décodeur TV,2021-05-19,Retourné
+D1826,358,Smartphone,2021-10-21,Retourné
+D4243,359,Routeur,2023-11-08,Neuf
+D7819,360,Décodeur TV,2024-07-23,Retourné
+D3947,361,Décodeur TV,2020-01-25,Neuf
+D6771,361,Routeur,2023-11-08,Retourné
+D8750,362,Smartphone,2024-08-12,Réparé
+D5754,363,Smartphone,2020-10-21,Réparé
+D3460,364,Décodeur TV,2020-10-13,Neuf
+D3980,364,Routeur,2025-01-08,Retourné
+D5819,365,Routeur,2020-09-22,Réparé
+D1613,366,Smartphone,2024-05-16,Réparé
+D7772,367,Décodeur TV,2020-02-13,Retourné
+D4757,367,Décodeur TV,2024-10-14,Retourné
+D4699,368,Décodeur TV,2023-08-01,Neuf
+D3913,369,Smartphone,2023-02-16,Retourné
+D2387,369,Smartphone,2021-09-06,Retourné
+D7865,370,Smartphone,2020-01-28,Réparé
+D1352,371,Décodeur TV,2022-05-14,Neuf
+D2646,371,Décodeur TV,2022-03-24,Neuf
+D8994,372,Smartphone,2020-05-18,Neuf
+D2726,373,Décodeur TV,2024-11-07,Neuf
+D3566,373,Smartphone,2021-08-30,Neuf
+D6986,374,Smartphone,2024-10-03,Neuf
+D3023,375,Smartphone,2024-03-08,Neuf
+D7114,376,Décodeur TV,2024-12-23,Neuf
+D8588,376,Smartphone,2023-05-20,Neuf
+D8513,377,Décodeur TV,2020-07-29,Retourné
+D8646,377,Décodeur TV,2023-02-05,Neuf
+D1175,378,Décodeur TV,2021-11-10,Neuf
+D4258,378,Smartphone,2021-01-23,Réparé
+D3442,379,Smartphone,2024-09-01,Neuf
+D8178,380,Routeur,2023-09-19,Neuf
+D3170,380,Décodeur TV,2023-03-02,Retourné
+D6988,381,Smartphone,2020-02-15,Neuf
+D5768,382,Routeur,2021-06-20,Neuf
+D2174,382,Routeur,2021-04-16,Neuf
+D9781,383,Décodeur TV,2020-10-11,Retourné
+D7970,383,Routeur,2023-03-24,Neuf
+D8862,384,Décodeur TV,2023-05-03,Réparé
+D4115,384,Smartphone,2021-03-15,Neuf
+D5809,385,Routeur,2020-09-25,Retourné
+D1306,385,Routeur,2020-11-01,Réparé
+D9847,386,Décodeur TV,2020-12-16,Réparé
+D8335,387,Smartphone,2020-02-13,Neuf
+D3615,388,Décodeur TV,2021-12-19,Neuf
+D9535,388,Décodeur TV,2023-07-04,Retourné
+D3029,389,Routeur,2020-03-20,Réparé
+D7640,390,Routeur,2020-11-30,Neuf
+D5846,391,Décodeur TV,2022-10-09,Réparé
+D4505,392,Décodeur TV,2022-04-29,Retourné
+D8355,392,Smartphone,2022-10-10,Réparé
+D4698,393,Routeur,2023-08-31,Neuf
+D2141,394,Smartphone,2023-11-20,Réparé
+D1602,394,Routeur,2020-11-04,Neuf
+D1037,395,Smartphone,2023-05-07,Retourné
+D4927,395,Routeur,2023-01-15,Retourné
+D1577,396,Routeur,2023-08-16,Retourné
+D8534,397,Décodeur TV,2020-06-25,Neuf
+D3562,397,Décodeur TV,2022-02-16,Retourné
+D8907,398,Routeur,2024-11-22,Retourné
+D7712,398,Décodeur TV,2022-04-09,Réparé
+D4327,399,Routeur,2020-10-22,Réparé
+D2280,399,Routeur,2022-04-18,Retourné
+D3603,400,Smartphone,2020-01-26,Réparé
+D6569,401,Smartphone,2024-01-06,Réparé
+D2962,402,Décodeur TV,2024-06-02,Retourné
+D7980,402,Smartphone,2024-09-17,Neuf
+D4361,403,Décodeur TV,2022-07-16,Neuf
+D9856,403,Routeur,2022-10-22,Retourné
+D2031,404,Décodeur TV,2024-08-06,Réparé
+D7260,405,Décodeur TV,2024-09-02,Réparé
+D7769,405,Routeur,2024-06-22,Neuf
+D4567,406,Décodeur TV,2021-02-06,Neuf
+D1605,407,Décodeur TV,2023-11-28,Retourné
+D1376,407,Décodeur TV,2023-10-18,Neuf
+D4802,408,Décodeur TV,2023-05-07,Retourné
+D9563,408,Décodeur TV,2020-05-03,Retourné
+D7666,409,Décodeur TV,2022-06-08,Réparé
+D7502,409,Routeur,2023-08-12,Neuf
+D4065,410,Smartphone,2023-06-02,Réparé
+D2532,410,Smartphone,2020-05-06,Réparé
+D6651,411,Routeur,2020-11-29,Réparé
+D9985,412,Décodeur TV,2020-03-04,Retourné
+D7100,413,Décodeur TV,2020-10-22,Neuf
+D1149,414,Routeur,2023-09-25,Retourné
+D4938,415,Smartphone,2022-05-18,Retourné
+D5809,416,Smartphone,2023-10-17,Réparé
+D1950,416,Routeur,2023-11-03,Neuf
+D6569,417,Routeur,2023-11-28,Réparé
+D9587,418,Routeur,2023-07-04,Réparé
+D1791,418,Smartphone,2022-01-18,Neuf
+D3720,419,Routeur,2024-04-21,Réparé
+D6195,420,Décodeur TV,2022-06-12,Réparé
+D4666,421,Smartphone,2024-12-24,Réparé
+D9301,421,Smartphone,2024-08-23,Réparé
+D4227,422,Smartphone,2023-02-27,Réparé
+D3001,422,Routeur,2023-12-27,Neuf
+D1478,423,Routeur,2023-06-27,Neuf
+D3838,424,Routeur,2020-08-20,Neuf
+D8120,425,Décodeur TV,2024-12-08,Retourné
+D7518,425,Décodeur TV,2021-08-13,Neuf
+D2044,426,Smartphone,2022-10-24,Neuf
+D6352,426,Routeur,2020-03-09,Retourné
+D3584,427,Décodeur TV,2024-10-17,Réparé
+D9188,427,Routeur,2021-07-30,Réparé
+D1967,428,Smartphone,2023-03-02,Retourné
+D7977,428,Décodeur TV,2022-10-09,Neuf
+D7984,429,Smartphone,2023-02-23,Neuf
+D2129,429,Smartphone,2020-01-24,Neuf
+D9326,430,Routeur,2023-11-30,Réparé
+D5996,430,Routeur,2021-05-23,Retourné
+D4942,431,Décodeur TV,2020-05-08,Neuf
+D5769,432,Smartphone,2024-11-27,Réparé
+D6190,432,Routeur,2021-03-29,Retourné
+D9972,433,Routeur,2022-09-16,Réparé
+D2053,434,Décodeur TV,2021-03-31,Réparé
+D1627,435,Décodeur TV,2020-12-29,Retourné
+D1898,436,Routeur,2022-01-17,Neuf
+D5528,437,Smartphone,2023-04-18,Neuf
+D5370,438,Smartphone,2023-08-01,Neuf
+D3451,439,Smartphone,2021-04-18,Retourné
+D1200,440,Smartphone,2022-08-03,Neuf
+D2024,440,Smartphone,2024-06-10,Neuf
+D8763,441,Smartphone,2023-06-03,Réparé
+D7494,441,Smartphone,2025-01-09,Retourné
+D4469,442,Smartphone,2021-03-16,Retourné
+D2690,443,Smartphone,2021-11-02,Réparé
+D3183,444,Smartphone,2022-04-26,Neuf
+D5759,444,Routeur,2023-07-07,Neuf
+D2988,445,Smartphone,2021-07-08,Retourné
+D2417,446,Décodeur TV,2022-01-14,Réparé
+D9938,446,Routeur,2024-02-07,Neuf
+D8537,447,Décodeur TV,2022-03-12,Réparé
+D6155,447,Routeur,2021-12-18,Retourné
+D1889,448,Routeur,2022-06-08,Neuf
+D1080,448,Décodeur TV,2022-08-17,Retourné
+D6787,449,Smartphone,2022-01-02,Neuf
+D8545,450,Routeur,2020-03-09,Neuf
+D1129,450,Décodeur TV,2020-06-05,Retourné
+D8058,451,Routeur,2023-03-20,Réparé
+D5364,452,Décodeur TV,2023-01-10,Retourné
+D9025,452,Routeur,2024-09-08,Neuf
+D3076,453,Décodeur TV,2023-09-19,Réparé
+D1708,454,Décodeur TV,2023-01-28,Neuf
+D6404,455,Décodeur TV,2020-05-22,Retourné
+D5413,456,Smartphone,2020-01-17,Neuf
+D3999,456,Routeur,2024-06-20,Neuf
+D8645,457,Smartphone,2024-09-11,Neuf
+D5496,458,Décodeur TV,2021-08-08,Retourné
+D4092,459,Décodeur TV,2024-02-22,Retourné
+D6112,460,Routeur,2021-06-23,Retourné
+D9422,461,Routeur,2023-06-23,Retourné
+D3531,462,Décodeur TV,2023-09-27,Retourné
+D6309,463,Décodeur TV,2024-02-06,Réparé
+D8109,464,Routeur,2022-08-16,Réparé
+D1311,464,Routeur,2024-03-30,Retourné
+D1385,465,Décodeur TV,2020-08-24,Retourné
+D5348,465,Routeur,2021-09-12,Réparé
+D7879,466,Décodeur TV,2024-01-26,Neuf
+D6695,466,Routeur,2022-05-30,Retourné
+D9694,467,Routeur,2023-07-04,Réparé
+D5912,468,Routeur,2021-11-17,Retourné
+D4318,469,Smartphone,2022-09-14,Retourné
+D7269,469,Smartphone,2024-07-02,Retourné
+D1073,470,Smartphone,2021-06-10,Neuf
+D2319,471,Décodeur TV,2024-08-22,Neuf
+D4943,472,Smartphone,2021-04-12,Réparé
+D6231,472,Routeur,2023-02-18,Retourné
+D2681,473,Smartphone,2021-06-20,Réparé
+D9055,474,Routeur,2021-01-01,Réparé
+D7568,475,Routeur,2020-02-08,Neuf
+D9287,476,Décodeur TV,2020-12-17,Retourné
+D9643,476,Routeur,2023-10-05,Neuf
+D4104,477,Décodeur TV,2022-03-10,Réparé
+D4044,477,Décodeur TV,2023-05-25,Réparé
+D3540,478,Décodeur TV,2021-12-29,Réparé
+D2435,478,Décodeur TV,2020-04-06,Retourné
+D8960,479,Décodeur TV,2023-07-03,Neuf
+D9235,479,Décodeur TV,2024-04-10,Retourné
+D3055,480,Smartphone,2021-07-28,Réparé
+D7729,481,Routeur,2023-02-07,Réparé
+D7237,482,Smartphone,2020-01-27,Retourné
+D3353,482,Smartphone,2021-02-20,Réparé
+D6523,483,Smartphone,2022-04-28,Retourné
+D4631,483,Routeur,2020-06-10,Retourné
+D3204,484,Routeur,2024-12-14,Neuf
+D8046,484,Smartphone,2021-02-25,Réparé
+D3849,485,Routeur,2020-12-24,Neuf
+D9582,486,Smartphone,2023-08-01,Retourné
+D4597,487,Smartphone,2020-11-04,Retourné
+D7818,488,Décodeur TV,2021-11-08,Réparé
+D4276,488,Routeur,2023-12-09,Réparé
+D8782,489,Routeur,2021-01-17,Réparé
+D5508,490,Décodeur TV,2021-07-19,Réparé
+D1761,490,Décodeur TV,2020-12-18,Neuf
+D2706,491,Décodeur TV,2023-09-20,Retourné
+D6659,491,Décodeur TV,2020-04-06,Neuf
+D9520,492,Routeur,2024-01-31,Réparé
+D6109,492,Smartphone,2024-10-24,Retourné
+D8009,493,Routeur,2021-01-29,Retourné
+D9691,493,Décodeur TV,2022-10-28,Réparé
+D2835,494,Smartphone,2023-11-04,Réparé
+D6172,494,Routeur,2021-11-28,Retourné
+D6859,495,Smartphone,2021-11-04,Neuf
+D8110,496,Routeur,2023-08-31,Réparé
+D8849,496,Routeur,2023-09-21,Neuf
+D3189,497,Décodeur TV,2021-12-24,Réparé
+D6807,498,Smartphone,2023-11-28,Retourné
+D6039,498,Décodeur TV,2024-10-01,Retourné
+D8718,499,Routeur,2024-08-09,Neuf
+D4134,500,Décodeur TV,2023-07-21,Retourné
+D8129,500,Smartphone,2021-08-13,Retourné
+D4213,501,Routeur,2024-03-14,Réparé
+D1844,501,Smartphone,2022-09-02,Retourné
+D4776,502,Routeur,2023-12-23,Neuf
+D2442,503,Décodeur TV,2024-02-09,Réparé
+D4568,504,Smartphone,2022-03-13,Neuf
+D4593,504,Smartphone,2021-02-19,Neuf
+D2431,505,Décodeur TV,2021-04-06,Retourné
+D3958,505,Smartphone,2022-08-26,Neuf
+D9603,506,Décodeur TV,2022-03-14,Réparé
+D4077,506,Routeur,2023-04-29,Neuf
+D9036,507,Décodeur TV,2020-10-03,Retourné
+D6382,507,Smartphone,2022-05-09,Neuf
+D3214,508,Routeur,2020-03-21,Retourné
+D6711,509,Routeur,2023-07-20,Retourné
+D2714,510,Décodeur TV,2023-10-19,Retourné
+D1071,511,Smartphone,2023-04-01,Neuf
+D5501,511,Smartphone,2022-10-04,Réparé
+D2006,512,Smartphone,2023-07-25,Neuf
+D5066,512,Routeur,2022-05-06,Neuf
+D2926,513,Smartphone,2020-11-05,Réparé
+D4007,514,Routeur,2020-03-02,Réparé
+D5446,515,Décodeur TV,2021-03-27,Réparé
+D5238,515,Décodeur TV,2024-07-29,Retourné
+D7338,516,Smartphone,2020-07-25,Neuf
+D1663,516,Routeur,2020-01-05,Neuf
+D1961,517,Décodeur TV,2024-12-20,Retourné
+D2361,517,Décodeur TV,2024-09-07,Neuf
+D9363,518,Smartphone,2022-05-15,Neuf
+D3856,519,Décodeur TV,2020-10-03,Réparé
+D7710,519,Décodeur TV,2020-04-23,Neuf
+D7256,520,Smartphone,2023-01-24,Neuf
+D8017,521,Routeur,2021-02-21,Neuf
+D5595,521,Smartphone,2020-11-20,Retourné
+D2170,522,Décodeur TV,2024-08-18,Retourné
+D5119,522,Routeur,2020-12-10,Retourné
+D8734,523,Routeur,2023-07-28,Neuf
+D3554,524,Décodeur TV,2023-12-21,Retourné
+D6116,525,Smartphone,2023-02-13,Neuf
+D3523,526,Routeur,2020-03-24,Retourné
+D8585,526,Routeur,2023-11-03,Retourné
+D8879,527,Décodeur TV,2023-08-17,Réparé
+D8928,528,Routeur,2021-03-25,Neuf
+D1339,529,Smartphone,2023-03-30,Neuf
+D6848,529,Décodeur TV,2022-05-02,Retourné
+D1554,530,Routeur,2024-07-22,Réparé
+D1523,531,Décodeur TV,2025-01-17,Retourné
+D1640,531,Décodeur TV,2022-08-31,Neuf
+D5070,532,Décodeur TV,2023-08-21,Réparé
+D7818,532,Routeur,2024-03-01,Retourné
+D6181,533,Smartphone,2023-07-16,Neuf
+D5813,534,Routeur,2024-07-07,Réparé
+D3043,535,Décodeur TV,2021-07-08,Réparé
+D5083,535,Smartphone,2020-12-27,Réparé
+D1321,536,Smartphone,2022-05-08,Retourné
+D4248,536,Smartphone,2021-05-29,Neuf
+D5504,537,Smartphone,2021-06-12,Réparé
+D6067,537,Smartphone,2023-03-09,Retourné
+D8941,538,Décodeur TV,2021-05-22,Neuf
+D5359,539,Smartphone,2024-07-18,Neuf
+D5549,540,Smartphone,2023-05-15,Neuf
+D2110,541,Smartphone,2021-08-10,Réparé
+D1872,542,Routeur,2020-09-07,Neuf
+D1485,542,Décodeur TV,2021-03-28,Neuf
+D9472,543,Routeur,2021-06-09,Retourné
+D5718,544,Routeur,2024-01-14,Réparé
+D6070,545,Routeur,2021-02-25,Retourné
+D1740,546,Smartphone,2024-04-07,Neuf
+D6766,547,Décodeur TV,2022-09-04,Réparé
+D8403,548,Routeur,2021-07-28,Retourné
+D4541,548,Smartphone,2020-11-03,Neuf
+D2830,549,Routeur,2022-06-21,Réparé
+D8108,550,Décodeur TV,2024-07-02,Réparé
+D3177,550,Décodeur TV,2024-03-27,Réparé
+D7438,551,Smartphone,2021-03-27,Réparé
+D5615,551,Smartphone,2022-05-24,Neuf
+D9461,552,Smartphone,2020-05-06,Réparé
+D9232,552,Smartphone,2020-06-10,Retourné
+D3472,553,Smartphone,2022-02-16,Retourné
+D2963,553,Décodeur TV,2024-05-22,Réparé
+D7795,554,Décodeur TV,2022-10-09,Neuf
+D4580,554,Routeur,2024-05-25,Retourné
+D6001,555,Routeur,2023-09-29,Neuf
+D1996,555,Routeur,2023-03-04,Neuf
+D6982,556,Smartphone,2023-11-10,Neuf
+D3097,557,Smartphone,2024-12-20,Réparé
+D4562,558,Décodeur TV,2023-01-27,Réparé
+D2558,558,Décodeur TV,2021-09-15,Retourné
+D3514,559,Routeur,2020-10-18,Retourné
+D3793,559,Décodeur TV,2023-08-04,Réparé
+D8980,560,Décodeur TV,2020-04-18,Neuf
+D5514,561,Décodeur TV,2022-07-30,Réparé
+D3482,561,Routeur,2021-10-25,Neuf
+D4675,562,Décodeur TV,2021-05-08,Retourné
+D7354,562,Smartphone,2020-09-18,Réparé
+D6822,563,Smartphone,2024-01-12,Neuf
+D8998,564,Décodeur TV,2021-11-21,Réparé
+D9602,565,Smartphone,2022-05-26,Retourné
+D5189,565,Décodeur TV,2023-12-27,Neuf
+D4347,566,Smartphone,2025-01-10,Réparé
+D2112,567,Routeur,2020-04-29,Retourné
+D5798,568,Routeur,2020-05-19,Neuf
+D9145,569,Décodeur TV,2023-12-07,Neuf
+D6081,570,Routeur,2023-01-12,Réparé
+D1349,570,Smartphone,2021-10-24,Neuf
+D5007,571,Routeur,2024-03-01,Retourné
+D6678,571,Smartphone,2024-05-04,Réparé
+D4745,572,Smartphone,2024-07-11,Retourné
+D8117,572,Smartphone,2021-08-28,Neuf
+D1188,573,Smartphone,2020-04-12,Neuf
+D9433,573,Décodeur TV,2024-01-25,Neuf
+D4691,574,Smartphone,2021-02-23,Neuf
+D1699,575,Smartphone,2022-03-04,Retourné
+D7543,576,Routeur,2021-06-04,Réparé
+D8668,576,Routeur,2022-12-28,Réparé
+D7822,577,Routeur,2023-06-16,Neuf
+D8467,577,Routeur,2022-09-13,Réparé
+D1715,578,Décodeur TV,2021-11-17,Réparé
+D9923,578,Décodeur TV,2022-07-30,Retourné
+D4143,579,Smartphone,2021-05-19,Retourné
+D6304,579,Décodeur TV,2020-04-21,Neuf
+D9544,580,Routeur,2025-01-12,Réparé
+D8195,580,Décodeur TV,2021-12-16,Réparé
+D5097,581,Routeur,2021-02-21,Retourné
+D8078,582,Routeur,2022-01-27,Neuf
+D5476,582,Routeur,2024-08-10,Réparé
+D9200,583,Smartphone,2020-05-19,Réparé
+D4468,584,Routeur,2020-03-19,Neuf
+D5076,584,Décodeur TV,2023-06-26,Réparé
+D8745,585,Décodeur TV,2020-04-12,Neuf
+D5184,586,Smartphone,2022-07-13,Réparé
+D8200,587,Smartphone,2023-11-30,Réparé
+D2557,588,Routeur,2023-09-28,Réparé
+D6001,588,Routeur,2021-06-13,Réparé
+D7653,589,Décodeur TV,2020-09-29,Neuf
+D5976,589,Routeur,2023-07-06,Neuf
+D1441,590,Smartphone,2021-01-23,Retourné
+D5604,591,Smartphone,2022-03-19,Réparé
+D6194,591,Décodeur TV,2024-06-22,Retourné
+D4220,592,Décodeur TV,2022-12-17,Retourné
+D4933,593,Décodeur TV,2024-03-31,Retourné
+D1830,594,Décodeur TV,2020-02-14,Neuf
+D2560,595,Routeur,2025-01-11,Réparé
+D7615,596,Routeur,2020-11-27,Retourné
+D4254,596,Décodeur TV,2022-05-05,Réparé
+D1748,597,Routeur,2020-05-02,Réparé
+D7038,598,Décodeur TV,2021-04-30,Neuf
+D9443,598,Décodeur TV,2023-02-03,Neuf
+D6962,599,Routeur,2021-06-10,Retourné
+D2552,600,Smartphone,2024-05-27,Neuf
+D7492,600,Routeur,2020-07-14,Neuf
+D8353,601,Décodeur TV,2023-10-12,Retourné
+D7931,602,Smartphone,2020-01-16,Neuf
+D6097,603,Décodeur TV,2021-06-26,Retourné
+D6786,603,Décodeur TV,2021-09-26,Réparé
+D6258,604,Smartphone,2021-04-10,Neuf
+D5398,604,Smartphone,2021-04-07,Neuf
+D6252,605,Smartphone,2024-03-10,Retourné
+D8170,605,Smartphone,2021-09-06,Réparé
+D7832,606,Routeur,2021-06-03,Neuf
+D8611,607,Décodeur TV,2024-12-24,Réparé
+D7882,608,Routeur,2022-04-17,Réparé
+D5501,608,Smartphone,2022-03-20,Retourné
+D2795,609,Routeur,2024-01-01,Retourné
+D1368,610,Décodeur TV,2023-10-06,Neuf
+D4992,610,Routeur,2022-07-31,Réparé
+D9347,611,Routeur,2020-07-05,Réparé
+D7894,612,Décodeur TV,2020-11-01,Réparé
+D5542,612,Routeur,2022-06-03,Neuf
+D7926,613,Décodeur TV,2024-06-16,Réparé
+D7111,613,Décodeur TV,2023-07-30,Réparé
+D1883,614,Smartphone,2024-02-14,Neuf
+D3119,614,Décodeur TV,2023-02-18,Retourné
+D8940,615,Routeur,2024-06-28,Neuf
+D5700,615,Smartphone,2022-09-10,Neuf
+D7616,616,Décodeur TV,2024-06-12,Réparé
+D7617,617,Smartphone,2022-08-02,Retourné
+D8584,617,Décodeur TV,2022-04-09,Neuf
+D1696,618,Smartphone,2022-03-24,Retourné
+D9766,619,Routeur,2021-04-02,Réparé
+D8051,620,Décodeur TV,2022-07-08,Réparé
+D3245,620,Routeur,2021-06-20,Réparé
+D1742,621,Smartphone,2021-07-20,Réparé
+D1539,621,Décodeur TV,2023-02-15,Neuf
+D6719,622,Routeur,2023-08-15,Retourné
+D5906,622,Smartphone,2024-11-06,Retourné
+D6349,623,Décodeur TV,2023-09-03,Retourné
+D8490,623,Smartphone,2024-04-04,Retourné
+D3791,624,Smartphone,2021-06-09,Neuf
+D6903,625,Smartphone,2024-05-20,Retourné
+D8411,625,Routeur,2022-03-17,Réparé
+D1262,626,Smartphone,2021-07-19,Réparé
+D5836,626,Décodeur TV,2023-08-14,Neuf
+D4418,627,Décodeur TV,2022-02-08,Retourné
+D7623,627,Smartphone,2023-08-24,Réparé
+D1790,628,Décodeur TV,2021-12-01,Retourné
+D1779,628,Décodeur TV,2023-07-31,Réparé
+D8870,629,Routeur,2024-07-23,Réparé
+D8880,630,Smartphone,2023-01-20,Retourné
+D1970,631,Routeur,2020-05-07,Réparé
+D7393,632,Routeur,2024-11-16,Neuf
+D9561,632,Décodeur TV,2023-03-06,Réparé
+D8957,633,Décodeur TV,2021-08-09,Neuf
+D4090,633,Smartphone,2022-08-19,Retourné
+D8411,634,Décodeur TV,2023-03-03,Retourné
+D3438,634,Routeur,2020-07-22,Réparé
+D6186,635,Routeur,2022-10-13,Neuf
+D7949,636,Smartphone,2022-04-02,Neuf
+D3723,637,Routeur,2020-07-05,Retourné
+D5325,637,Smartphone,2021-05-16,Réparé
+D4909,638,Smartphone,2021-06-06,Retourné
+D3560,638,Smartphone,2023-06-08,Réparé
+D4823,639,Routeur,2021-12-15,Réparé
+D7642,639,Routeur,2024-07-13,Retourné
+D7354,640,Décodeur TV,2023-10-31,Neuf
+D9311,640,Routeur,2021-03-09,Neuf
+D8806,641,Smartphone,2023-05-06,Retourné
+D5431,642,Routeur,2022-01-16,Retourné
+D2710,643,Routeur,2024-05-28,Réparé
+D9704,643,Décodeur TV,2021-03-29,Retourné
+D1551,644,Smartphone,2023-02-16,Retourné
+D7933,645,Routeur,2024-05-18,Neuf
+D1086,646,Smartphone,2024-02-27,Retourné
+D1945,647,Routeur,2024-06-04,Réparé
+D8607,647,Routeur,2021-05-15,Retourné
+D6974,648,Smartphone,2023-01-04,Réparé
+D3051,648,Routeur,2024-09-09,Retourné
+D1173,649,Décodeur TV,2023-03-11,Retourné
+D3890,650,Routeur,2021-07-04,Neuf
+D3514,651,Routeur,2024-07-06,Réparé
+D6578,652,Décodeur TV,2024-03-04,Neuf
+D4892,652,Smartphone,2024-07-30,Neuf
+D1598,653,Smartphone,2021-10-26,Réparé
+D4679,654,Décodeur TV,2024-04-25,Réparé
+D4090,654,Smartphone,2024-04-17,Neuf
+D3303,655,Décodeur TV,2021-03-21,Neuf
+D7712,656,Routeur,2024-10-11,Réparé
+D3938,656,Routeur,2023-09-25,Retourné
+D7669,657,Décodeur TV,2024-08-26,Réparé
+D5837,658,Décodeur TV,2022-11-30,Neuf
+D9983,659,Routeur,2022-10-07,Neuf
+D6807,660,Smartphone,2022-08-28,Réparé
+D5333,660,Smartphone,2024-06-29,Réparé
+D2557,661,Décodeur TV,2022-06-04,Retourné
+D4226,661,Décodeur TV,2024-05-14,Retourné
+D3723,662,Routeur,2021-07-17,Retourné
+D6386,663,Décodeur TV,2021-01-14,Neuf
+D2244,664,Décodeur TV,2021-08-18,Réparé
+D8552,665,Routeur,2024-05-09,Neuf
+D5600,666,Smartphone,2022-07-04,Retourné
+D7093,667,Routeur,2020-08-27,Réparé
+D1553,667,Smartphone,2021-08-26,Retourné
+D6711,668,Smartphone,2020-01-15,Retourné
+D7072,668,Routeur,2020-01-08,Neuf
+D5680,669,Routeur,2023-03-17,Retourné
+D2458,669,Décodeur TV,2022-01-24,Réparé
+D1065,670,Décodeur TV,2021-12-24,Retourné
+D9817,671,Décodeur TV,2024-12-23,Retourné
+D4296,672,Routeur,2020-11-29,Réparé
+D2785,673,Décodeur TV,2024-06-21,Retourné
+D3475,673,Smartphone,2022-08-31,Neuf
+D4485,674,Smartphone,2022-08-26,Retourné
+D6817,675,Routeur,2020-07-18,Neuf
+D5508,675,Smartphone,2020-08-03,Neuf
+D4421,676,Décodeur TV,2020-08-16,Retourné
+D7574,677,Décodeur TV,2021-09-19,Réparé
+D4701,678,Routeur,2023-05-12,Retourné
+D8817,679,Smartphone,2023-02-18,Retourné
+D8529,679,Routeur,2023-09-05,Réparé
+D5531,680,Smartphone,2023-09-15,Neuf
+D2202,681,Smartphone,2020-04-05,Neuf
+D7400,681,Décodeur TV,2021-04-01,Retourné
+D2095,682,Smartphone,2020-01-13,Neuf
+D9339,683,Smartphone,2022-03-29,Neuf
+D3822,683,Routeur,2024-05-17,Neuf
+D2652,684,Décodeur TV,2021-03-26,Retourné
+D1300,684,Décodeur TV,2020-07-04,Neuf
+D9118,685,Routeur,2023-01-25,Neuf
+D3648,686,Smartphone,2021-10-11,Retourné
+D4521,686,Smartphone,2021-05-09,Neuf
+D1956,687,Smartphone,2024-09-26,Retourné
+D4538,688,Décodeur TV,2020-06-19,Réparé
+D8777,688,Routeur,2022-04-04,Réparé
+D8862,689,Routeur,2021-04-23,Neuf
+D9807,690,Smartphone,2022-06-05,Neuf
+D1951,690,Décodeur TV,2024-01-27,Retourné
+D1235,691,Routeur,2022-11-22,Retourné
+D6372,692,Smartphone,2022-04-05,Retourné
+D7013,693,Routeur,2023-07-31,Réparé
+D2881,693,Smartphone,2020-12-10,Réparé
+D2355,694,Smartphone,2024-02-09,Retourné
+D8723,695,Décodeur TV,2021-10-15,Retourné
+D4849,695,Routeur,2023-06-12,Neuf
+D9377,696,Routeur,2024-01-12,Retourné
+D1689,696,Décodeur TV,2021-11-29,Retourné
+D1177,697,Décodeur TV,2024-09-01,Retourné
+D6203,697,Décodeur TV,2024-01-26,Réparé
+D6079,698,Routeur,2021-11-11,Retourné
+D3423,698,Routeur,2022-04-19,Neuf
+D6605,699,Décodeur TV,2022-06-23,Réparé
+D6659,700,Routeur,2023-05-21,Réparé
+D5691,701,Décodeur TV,2021-10-06,Réparé
+D7491,702,Routeur,2023-01-16,Réparé
+D6136,703,Smartphone,2024-08-19,Retourné
+D4555,704,Routeur,2023-11-28,Neuf
+D2722,705,Décodeur TV,2021-05-19,Réparé
+D3234,706,Smartphone,2022-09-20,Réparé
+D2375,706,Smartphone,2021-06-29,Réparé
+D9252,707,Routeur,2024-07-28,Réparé
+D6616,708,Décodeur TV,2020-09-09,Réparé
+D1273,709,Smartphone,2023-01-12,Réparé
+D5515,710,Routeur,2022-02-28,Retourné
+D9060,711,Routeur,2022-08-15,Réparé
+D6729,712,Routeur,2023-09-24,Retourné
+D6650,713,Décodeur TV,2023-12-23,Retourné
+D6586,713,Smartphone,2020-12-16,Retourné
+D7019,714,Décodeur TV,2022-10-02,Retourné
+D9868,715,Décodeur TV,2024-03-14,Neuf
+D5331,715,Smartphone,2024-04-15,Retourné
+D5765,716,Décodeur TV,2020-02-16,Réparé
+D3269,716,Décodeur TV,2022-04-21,Retourné
+D7632,717,Décodeur TV,2024-05-12,Neuf
+D2174,717,Décodeur TV,2022-04-09,Retourné
+D7409,718,Décodeur TV,2022-10-03,Réparé
+D7954,719,Décodeur TV,2024-12-23,Retourné
+D6869,719,Routeur,2021-06-29,Neuf
+D9061,720,Décodeur TV,2023-07-05,Retourné
+D5487,720,Smartphone,2022-06-22,Réparé
+D5438,721,Routeur,2024-01-22,Neuf
+D2568,721,Décodeur TV,2020-10-23,Retourné
+D8251,722,Smartphone,2020-04-26,Réparé
+D8483,723,Routeur,2024-08-01,Neuf
+D3485,724,Smartphone,2024-10-03,Retourné
+D8628,725,Smartphone,2023-08-19,Retourné
+D1032,726,Smartphone,2021-10-04,Retourné
+D4801,727,Smartphone,2022-05-06,Retourné
+D1458,727,Smartphone,2022-09-04,Neuf
+D4175,728,Routeur,2024-07-31,Neuf
+D7606,728,Décodeur TV,2024-08-13,Neuf
+D3057,729,Décodeur TV,2023-03-07,Retourné
+D4701,730,Décodeur TV,2024-04-26,Retourné
+D5790,730,Routeur,2024-11-18,Réparé
+D2964,731,Décodeur TV,2021-08-12,Retourné
+D1394,732,Routeur,2022-01-28,Neuf
+D4982,733,Routeur,2023-03-08,Neuf
+D7164,734,Smartphone,2022-04-15,Neuf
+D6647,735,Décodeur TV,2021-01-10,Retourné
+D8189,736,Smartphone,2023-12-21,Neuf
+D4046,737,Routeur,2022-05-08,Réparé
+D4317,738,Smartphone,2024-09-01,Retourné
+D8646,738,Smartphone,2023-04-08,Neuf
+D5473,739,Routeur,2024-01-26,Neuf
+D8246,740,Décodeur TV,2024-10-09,Neuf
+D3590,740,Smartphone,2023-12-09,Retourné
+D1706,741,Smartphone,2021-07-26,Réparé
+D9026,742,Décodeur TV,2022-06-12,Retourné
+D6783,743,Smartphone,2020-02-15,Neuf
+D2741,744,Décodeur TV,2020-05-01,Réparé
+D8399,745,Décodeur TV,2020-01-01,Retourné
+D1633,745,Smartphone,2023-11-17,Neuf
+D1136,746,Décodeur TV,2020-01-14,Réparé
+D6587,747,Routeur,2021-11-17,Neuf
+D7209,747,Routeur,2023-04-30,Retourné
+D9697,748,Décodeur TV,2024-09-24,Neuf
+D3524,748,Smartphone,2021-01-16,Retourné
+D1972,749,Décodeur TV,2021-12-19,Neuf
+D9320,750,Smartphone,2024-06-06,Retourné
+D7339,751,Routeur,2022-12-10,Réparé
+D5651,751,Décodeur TV,2020-10-14,Neuf
+D4606,752,Routeur,2024-08-13,Retourné
+D9031,753,Routeur,2022-05-26,Neuf
+D8232,754,Routeur,2024-12-06,Neuf
+D9854,755,Routeur,2023-11-22,Retourné
+D2432,755,Décodeur TV,2021-03-20,Neuf
+D4110,756,Smartphone,2023-09-10,Neuf
+D4234,756,Smartphone,2020-03-05,Réparé
+D8938,757,Routeur,2023-03-19,Réparé
+D8099,758,Routeur,2023-08-24,Retourné
+D9796,758,Smartphone,2020-04-01,Retourné
+D1976,759,Smartphone,2021-02-24,Retourné
+D1677,759,Routeur,2023-08-12,Neuf
+D3847,760,Décodeur TV,2021-07-08,Neuf
+D6424,761,Décodeur TV,2020-03-02,Réparé
+D4443,761,Smartphone,2021-06-26,Réparé
+D3939,762,Routeur,2024-04-19,Réparé
+D6676,762,Smartphone,2022-09-18,Neuf
+D2797,763,Routeur,2022-07-20,Retourné
+D1728,763,Smartphone,2021-02-23,Neuf
+D1817,764,Décodeur TV,2022-09-13,Réparé
+D5230,765,Routeur,2022-10-16,Neuf
+D8853,766,Décodeur TV,2024-05-22,Retourné
+D6979,767,Décodeur TV,2021-06-11,Réparé
+D4946,767,Smartphone,2024-07-22,Réparé
+D8164,768,Décodeur TV,2023-08-22,Neuf
+D6478,768,Routeur,2024-03-08,Neuf
+D6128,769,Routeur,2024-11-07,Neuf
+D8556,769,Routeur,2023-03-25,Retourné
+D6520,770,Décodeur TV,2023-11-01,Neuf
+D8565,771,Routeur,2024-11-06,Retourné
+D5738,772,Décodeur TV,2023-12-20,Retourné
+D4960,772,Smartphone,2021-08-07,Retourné
+D1398,773,Décodeur TV,2024-03-28,Retourné
+D9450,773,Décodeur TV,2021-03-27,Retourné
+D4736,774,Smartphone,2024-11-04,Réparé
+D1384,774,Smartphone,2023-07-19,Réparé
+D3863,775,Décodeur TV,2020-12-04,Réparé
+D7143,775,Décodeur TV,2024-09-26,Réparé
+D4512,776,Routeur,2022-11-01,Neuf
+D9531,776,Décodeur TV,2020-07-23,Neuf
+D1838,777,Routeur,2020-09-28,Neuf
+D4102,778,Smartphone,2023-01-06,Réparé
+D5281,778,Décodeur TV,2024-12-14,Réparé
+D2586,779,Smartphone,2022-07-18,Retourné
+D1349,780,Routeur,2021-06-21,Réparé
+D2006,781,Routeur,2022-02-10,Réparé
+D7530,781,Décodeur TV,2022-06-09,Réparé
+D6629,782,Routeur,2024-08-04,Neuf
+D8331,782,Décodeur TV,2024-04-22,Réparé
+D2127,783,Routeur,2022-03-21,Réparé
+D3941,784,Routeur,2024-06-19,Réparé
+D1693,784,Décodeur TV,2020-06-18,Réparé
+D5533,785,Routeur,2024-02-16,Neuf
+D9181,785,Smartphone,2020-08-15,Réparé
+D4393,786,Décodeur TV,2024-04-12,Réparé
+D7269,787,Décodeur TV,2020-01-31,Retourné
+D4071,788,Routeur,2024-01-21,Retourné
+D4912,789,Décodeur TV,2022-09-12,Réparé
+D8850,789,Routeur,2020-06-08,Réparé
+D2106,790,Décodeur TV,2020-10-03,Retourné
+D6112,790,Décodeur TV,2020-12-03,Réparé
+D4149,791,Smartphone,2024-09-09,Réparé
+D4085,792,Smartphone,2021-09-02,Retourné
+D8635,793,Routeur,2024-12-20,Réparé
+D6969,794,Smartphone,2022-05-04,Neuf
+D8236,794,Routeur,2021-09-04,Réparé
+D8586,795,Décodeur TV,2024-12-18,Réparé
+D1667,796,Smartphone,2022-03-03,Réparé
+D7040,797,Décodeur TV,2022-07-20,Retourné
+D7158,798,Routeur,2020-09-22,Neuf
+D9607,799,Décodeur TV,2020-03-09,Réparé
+D4658,799,Smartphone,2021-10-03,Réparé
+D2500,800,Routeur,2024-12-16,Neuf
+D6704,801,Routeur,2022-07-05,Réparé
+D1960,802,Smartphone,2022-06-27,Neuf
+D2420,802,Smartphone,2023-12-16,Réparé
+D4359,803,Routeur,2020-06-28,Réparé
+D5517,803,Décodeur TV,2022-12-23,Retourné
+D8110,804,Routeur,2020-01-15,Retourné
+D7319,804,Décodeur TV,2020-08-13,Neuf
+D9824,805,Décodeur TV,2022-04-02,Réparé
+D7123,805,Décodeur TV,2021-01-28,Retourné
+D5358,806,Smartphone,2021-11-30,Réparé
+D3898,807,Décodeur TV,2022-07-12,Retourné
+D9937,807,Routeur,2023-02-21,Retourné
+D9863,808,Décodeur TV,2021-11-18,Réparé
+D4615,809,Décodeur TV,2023-04-01,Retourné
+D1176,810,Smartphone,2023-02-04,Neuf
+D1061,810,Décodeur TV,2021-08-17,Réparé
+D1057,811,Smartphone,2024-09-03,Neuf
+D4010,811,Smartphone,2023-04-09,Retourné
+D4548,812,Décodeur TV,2021-02-01,Neuf
+D9737,813,Smartphone,2020-01-18,Réparé
+D8434,813,Smartphone,2023-01-06,Neuf
+D3115,814,Routeur,2023-12-19,Réparé
+D7395,814,Décodeur TV,2022-06-13,Réparé
+D4733,815,Smartphone,2024-11-08,Neuf
+D4094,815,Routeur,2020-09-17,Réparé
+D4702,816,Décodeur TV,2023-11-18,Retourné
+D4818,816,Routeur,2021-05-31,Retourné
+D6097,817,Routeur,2021-03-31,Retourné
+D9797,818,Smartphone,2024-02-15,Neuf
+D4145,819,Smartphone,2024-01-13,Retourné
+D5711,820,Décodeur TV,2023-10-14,Réparé
+D4005,821,Smartphone,2020-11-21,Réparé
+D1707,821,Smartphone,2024-08-26,Retourné
+D5858,822,Smartphone,2024-03-23,Retourné
+D8015,822,Décodeur TV,2020-11-20,Réparé
+D6938,823,Routeur,2021-09-02,Retourné
+D3360,824,Décodeur TV,2023-10-14,Réparé
+D5750,824,Routeur,2024-12-30,Retourné
+D4794,825,Routeur,2023-08-06,Réparé
+D4955,826,Décodeur TV,2022-12-09,Réparé
+D6766,826,Smartphone,2021-01-12,Réparé
+D4234,827,Smartphone,2022-04-26,Neuf
+D5082,827,Routeur,2022-07-07,Neuf
+D8190,828,Routeur,2024-01-26,Réparé
+D5231,828,Smartphone,2022-03-15,Neuf
+D8363,829,Routeur,2022-03-17,Neuf
+D6546,829,Smartphone,2023-08-14,Réparé
+D5624,830,Décodeur TV,2020-10-24,Neuf
+D1541,830,Routeur,2022-07-31,Réparé
+D1894,831,Routeur,2021-07-10,Réparé
+D2066,832,Routeur,2021-09-16,Réparé
+D4926,833,Décodeur TV,2020-06-21,Neuf
+D7996,833,Décodeur TV,2024-05-27,Neuf
+D5241,834,Routeur,2023-05-29,Neuf
+D6737,835,Routeur,2023-01-08,Retourné
+D7528,835,Routeur,2024-10-06,Neuf
+D1425,836,Routeur,2021-08-29,Réparé
+D2923,836,Décodeur TV,2022-12-06,Retourné
+D7201,837,Routeur,2021-05-21,Retourné
+D3187,838,Routeur,2021-03-10,Retourné
+D2697,839,Routeur,2020-08-20,Retourné
+D6031,839,Décodeur TV,2022-04-18,Retourné
+D7864,840,Décodeur TV,2024-06-25,Neuf
+D2909,840,Routeur,2024-01-25,Retourné
+D8670,841,Décodeur TV,2022-08-11,Neuf
+D3004,841,Décodeur TV,2021-01-07,Retourné
+D3157,842,Routeur,2021-04-15,Retourné
+D3259,842,Routeur,2022-09-15,Neuf
+D6145,843,Routeur,2023-05-10,Neuf
+D6437,844,Smartphone,2023-03-10,Réparé
+D7584,844,Routeur,2020-06-07,Retourné
+D7270,845,Smartphone,2020-02-05,Retourné
+D2543,845,Décodeur TV,2023-12-12,Retourné
+D4185,846,Routeur,2023-02-16,Neuf
+D6793,846,Smartphone,2023-04-09,Réparé
+D4603,847,Décodeur TV,2021-10-03,Réparé
+D2892,847,Routeur,2020-03-20,Retourné
+D5739,848,Smartphone,2020-02-27,Neuf
+D5510,849,Routeur,2020-05-14,Réparé
+D5221,850,Routeur,2020-12-12,Retourné
+D4915,850,Smartphone,2024-06-01,Retourné
+D4061,851,Décodeur TV,2023-04-12,Retourné
+D8142,852,Smartphone,2024-07-29,Réparé
+D6144,852,Décodeur TV,2022-01-18,Réparé
+D7238,853,Smartphone,2021-02-10,Réparé
+D9456,854,Routeur,2024-11-26,Retourné
+D6990,854,Décodeur TV,2020-11-26,Retourné
+D1245,855,Décodeur TV,2022-03-28,Neuf
+D1858,856,Décodeur TV,2021-03-09,Réparé
+D6733,856,Décodeur TV,2022-04-07,Retourné
+D6766,857,Smartphone,2020-10-26,Réparé
+D2232,858,Routeur,2021-08-09,Réparé
+D6158,858,Décodeur TV,2023-11-21,Neuf
+D1894,859,Routeur,2022-01-17,Retourné
+D2926,859,Smartphone,2022-09-26,Neuf
+D8677,860,Décodeur TV,2024-05-25,Neuf
+D4645,861,Décodeur TV,2020-05-27,Neuf
+D5677,862,Smartphone,2024-10-21,Réparé
+D9031,862,Smartphone,2020-10-15,Retourné
+D6216,863,Décodeur TV,2024-12-13,Retourné
+D9852,863,Décodeur TV,2022-04-12,Retourné
+D2245,864,Routeur,2021-07-23,Neuf
+D5005,865,Décodeur TV,2021-11-06,Neuf
+D9814,866,Smartphone,2020-06-26,Neuf
+D4610,866,Smartphone,2023-08-05,Retourné
+D9609,867,Décodeur TV,2023-06-09,Réparé
+D2050,868,Décodeur TV,2020-02-09,Neuf
+D4468,868,Smartphone,2024-11-16,Neuf
+D9275,869,Décodeur TV,2020-08-02,Neuf
+D8635,869,Décodeur TV,2024-06-27,Retourné
+D4392,870,Routeur,2025-01-04,Réparé
+D4549,871,Routeur,2021-04-15,Retourné
+D3460,871,Routeur,2023-06-04,Retourné
+D3910,872,Smartphone,2021-02-18,Retourné
+D8861,872,Smartphone,2022-01-04,Neuf
+D1252,873,Smartphone,2024-02-18,Retourné
+D7530,874,Décodeur TV,2021-02-10,Retourné
+D8174,874,Smartphone,2023-04-08,Neuf
+D8657,875,Smartphone,2022-12-20,Retourné
+D9675,875,Décodeur TV,2020-06-26,Réparé
+D1809,876,Smartphone,2021-06-22,Retourné
+D6987,876,Smartphone,2020-09-04,Retourné
+D9156,877,Routeur,2024-07-14,Neuf
+D8187,877,Routeur,2023-06-20,Neuf
+D8271,878,Smartphone,2023-08-23,Retourné
+D7981,878,Routeur,2021-09-13,Réparé
+D2138,879,Smartphone,2022-12-04,Neuf
+D4136,879,Décodeur TV,2022-09-06,Neuf
+D4651,880,Décodeur TV,2021-02-09,Neuf
+D1504,881,Smartphone,2024-05-21,Réparé
+D1111,882,Routeur,2022-07-18,Réparé
+D9237,883,Routeur,2020-05-07,Réparé
+D9134,883,Smartphone,2020-01-13,Réparé
+D2473,884,Routeur,2021-05-06,Neuf
+D5855,885,Smartphone,2021-02-09,Réparé
+D9992,886,Routeur,2023-12-29,Réparé
+D2211,886,Routeur,2023-11-19,Réparé
+D9312,887,Routeur,2023-02-17,Neuf
+D9017,887,Smartphone,2024-12-06,Neuf
+D6326,888,Décodeur TV,2023-09-29,Retourné
+D3249,889,Routeur,2023-03-11,Retourné
+D8659,890,Smartphone,2023-02-02,Réparé
+D7138,890,Décodeur TV,2022-07-12,Neuf
+D5698,891,Routeur,2024-01-17,Réparé
+D3532,892,Smartphone,2021-02-25,Réparé
+D7581,893,Décodeur TV,2023-01-29,Neuf
+D2162,894,Routeur,2022-02-09,Neuf
+D7029,895,Décodeur TV,2022-07-10,Réparé
+D2465,896,Décodeur TV,2024-10-01,Neuf
+D7071,897,Décodeur TV,2021-08-19,Neuf
+D1581,897,Décodeur TV,2021-12-03,Réparé
+D7271,898,Décodeur TV,2022-02-28,Neuf
+D2326,899,Smartphone,2023-03-18,Neuf
+D1778,899,Smartphone,2023-10-15,Retourné
+D5858,900,Décodeur TV,2024-05-15,Neuf
+D6686,901,Smartphone,2021-05-11,Réparé
+D4454,902,Décodeur TV,2021-05-15,Neuf
+D2112,902,Smartphone,2022-04-28,Réparé
+D9790,903,Smartphone,2024-11-19,Réparé
+D8967,904,Décodeur TV,2021-05-29,Retourné
+D4583,905,Routeur,2022-07-04,Retourné
+D3311,905,Décodeur TV,2024-01-16,Réparé
+D9481,906,Décodeur TV,2022-12-15,Réparé
+D1474,907,Smartphone,2020-12-03,Réparé
+D9947,907,Smartphone,2023-09-23,Retourné
+D2375,908,Décodeur TV,2020-02-05,Retourné
+D6794,909,Smartphone,2021-07-29,Réparé
+D5178,910,Décodeur TV,2023-09-27,Neuf
+D9790,911,Smartphone,2022-11-28,Neuf
+D1938,911,Smartphone,2021-03-09,Réparé
+D9519,912,Routeur,2020-01-05,Neuf
+D5132,913,Smartphone,2020-11-24,Réparé
+D2899,913,Décodeur TV,2022-07-19,Retourné
+D6449,914,Décodeur TV,2024-01-08,Réparé
+D7290,915,Routeur,2022-02-07,Réparé
+D4015,915,Décodeur TV,2024-06-20,Retourné
+D5038,916,Routeur,2023-06-17,Réparé
+D3036,916,Décodeur TV,2020-08-30,Retourné
+D2433,917,Décodeur TV,2020-05-30,Neuf
+D5642,917,Smartphone,2023-04-07,Retourné
+D7182,918,Smartphone,2021-01-23,Neuf
+D5360,919,Smartphone,2024-12-19,Neuf
+D6631,919,Routeur,2020-06-24,Réparé
+D1652,920,Décodeur TV,2023-08-23,Retourné
+D8756,920,Routeur,2022-03-14,Retourné
+D3820,921,Smartphone,2021-11-05,Réparé
+D7421,922,Smartphone,2022-02-27,Neuf
+D2966,923,Routeur,2020-03-28,Retourné
+D1435,924,Routeur,2024-05-12,Réparé
+D9687,924,Décodeur TV,2023-01-20,Retourné
+D3211,925,Décodeur TV,2023-01-22,Réparé
+D1771,926,Smartphone,2023-02-04,Neuf
+D1771,926,Routeur,2023-03-31,Retourné
+D6519,927,Routeur,2022-10-25,Retourné
+D9816,927,Décodeur TV,2020-04-23,Réparé
+D1374,928,Routeur,2023-06-04,Neuf
+D2785,929,Routeur,2022-07-08,Réparé
+D3496,930,Routeur,2023-10-18,Neuf
+D5812,931,Smartphone,2023-10-26,Réparé
+D1885,931,Routeur,2022-11-05,Retourné
+D6591,932,Décodeur TV,2020-11-01,Neuf
+D4762,933,Smartphone,2024-08-10,Retourné
+D7002,933,Décodeur TV,2022-07-24,Réparé
+D4123,934,Routeur,2024-04-12,Neuf
+D2717,934,Routeur,2020-09-10,Neuf
+D3602,935,Smartphone,2023-03-06,Neuf
+D6931,936,Routeur,2023-12-21,Réparé
+D6676,936,Routeur,2025-01-16,Retourné
+D5956,937,Routeur,2020-08-17,Neuf
+D8245,937,Décodeur TV,2024-07-21,Réparé
+D7118,938,Routeur,2021-06-09,Neuf
+D1852,939,Routeur,2024-11-15,Retourné
+D2859,939,Décodeur TV,2024-12-12,Retourné
+D3868,940,Routeur,2024-10-02,Retourné
+D7392,941,Routeur,2020-12-13,Retourné
+D2903,942,Smartphone,2022-06-23,Retourné
+D9115,942,Smartphone,2020-07-20,Réparé
+D1605,943,Décodeur TV,2023-11-27,Réparé
+D4855,944,Smartphone,2023-03-14,Retourné
+D5556,945,Décodeur TV,2020-07-18,Retourné
+D7016,945,Routeur,2022-06-13,Réparé
+D1706,946,Routeur,2020-11-27,Retourné
+D7973,946,Routeur,2021-04-10,Réparé
+D7208,947,Routeur,2021-02-28,Réparé
+D8465,947,Décodeur TV,2020-08-19,Réparé
+D7650,948,Décodeur TV,2024-03-11,Réparé
+D7380,948,Smartphone,2020-07-20,Retourné
+D8030,949,Routeur,2024-01-19,Réparé
+D4942,950,Smartphone,2024-01-20,Neuf
+D4220,951,Décodeur TV,2022-02-05,Neuf
+D1766,951,Routeur,2021-02-13,Neuf
+D1622,952,Décodeur TV,2020-12-07,Retourné
+D6182,952,Routeur,2021-05-26,Retourné
+D4957,953,Décodeur TV,2022-01-13,Réparé
+D1614,953,Décodeur TV,2022-03-12,Neuf
+D3020,954,Décodeur TV,2021-03-25,Neuf
+D9263,954,Routeur,2021-05-18,Retourné
+D4154,955,Décodeur TV,2024-06-24,Neuf
+D4947,955,Routeur,2025-01-14,Réparé
+D3916,956,Routeur,2020-11-06,Neuf
+D6230,957,Décodeur TV,2021-08-05,Neuf
+D4390,957,Routeur,2021-10-21,Retourné
+D6749,958,Routeur,2020-02-20,Réparé
+D2197,959,Routeur,2020-06-09,Neuf
+D2704,960,Smartphone,2024-08-12,Retourné
+D7643,961,Routeur,2023-10-04,Retourné
+D7329,962,Smartphone,2021-10-11,Retourné
+D1311,963,Routeur,2023-12-15,Retourné
+D4837,963,Routeur,2021-03-15,Neuf
+D2321,964,Smartphone,2022-09-28,Neuf
+D3039,965,Smartphone,2020-03-15,Réparé
+D8371,965,Décodeur TV,2020-10-08,Retourné
+D8964,966,Routeur,2020-10-20,Réparé
+D2601,967,Décodeur TV,2021-03-04,Réparé
+D4077,967,Routeur,2021-05-14,Réparé
+D3311,968,Décodeur TV,2023-10-04,Retourné
+D5125,969,Routeur,2022-07-09,Réparé
+D6231,969,Smartphone,2022-09-28,Neuf
+D2046,970,Routeur,2020-01-12,Réparé
+D2881,971,Smartphone,2020-09-17,Retourné
+D2584,972,Routeur,2023-03-15,Réparé
+D6623,973,Décodeur TV,2025-01-09,Réparé
+D1208,974,Smartphone,2023-07-07,Réparé
+D3600,975,Routeur,2024-08-16,Retourné
+D5719,976,Décodeur TV,2022-03-27,Neuf
+D5744,977,Décodeur TV,2022-05-27,Réparé
+D9796,978,Routeur,2022-11-16,Retourné
+D8926,979,Smartphone,2021-11-02,Neuf
+D1345,979,Décodeur TV,2024-07-05,Neuf
+D9634,980,Décodeur TV,2024-09-01,Retourné
+D8738,980,Routeur,2023-02-02,Neuf
+D7815,981,Décodeur TV,2021-11-15,Réparé
+D2152,981,Décodeur TV,2023-03-14,Réparé
+D4205,982,Décodeur TV,2023-09-23,Neuf
+D2855,982,Smartphone,2024-05-26,Retourné
+D3186,983,Décodeur TV,2023-05-31,Neuf
+D7807,984,Décodeur TV,2024-10-12,Réparé
+D7167,984,Décodeur TV,2023-10-18,Retourné
+D5284,985,Routeur,2021-04-15,Neuf
+D7546,985,Routeur,2021-03-13,Réparé
+D5333,986,Décodeur TV,2020-01-06,Réparé
+D4909,986,Décodeur TV,2020-03-19,Réparé
+D2446,987,Routeur,2023-10-03,Neuf
+D3382,988,Smartphone,2021-12-09,Retourné
+D7935,988,Routeur,2023-11-12,Retourné
+D6384,989,Routeur,2020-07-22,Réparé
+D3452,989,Décodeur TV,2023-03-14,Neuf
+D1320,990,Smartphone,2021-05-17,Neuf
+D7181,991,Décodeur TV,2022-11-21,Réparé
+D3969,991,Routeur,2021-07-12,Réparé
+D9560,992,Smartphone,2021-04-09,Neuf
+D2956,993,Smartphone,2023-09-16,Retourné
+D7661,994,Décodeur TV,2022-12-19,Retourné
+D1518,995,Décodeur TV,2024-07-15,Réparé
+D9318,996,Routeur,2022-02-25,Réparé
+D2052,996,Smartphone,2022-12-02,Réparé
+D2684,997,Routeur,2023-10-01,Neuf
+D5545,998,Smartphone,2022-03-23,Réparé
+D8524,999,Routeur,2022-03-10,Retourné
+D1995,999,Décodeur TV,2021-05-01,Réparé
+D6631,1000,Smartphone,2024-11-10,Neuf
+D4614,1000,Routeur,2023-08-10,Retourné

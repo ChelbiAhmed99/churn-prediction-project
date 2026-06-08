@@ -1,0 +1,212 @@
+Churn_ID,Client_ID,Date_Churn,Motif_Churn,Impact_Churn,Date_Retour
+CH8410,7,2023-01-07,Problème de couverture,Réduction d’activité,
+CH8828,9,2020-08-31,Service client insatisfaisant,Faible fidélité,
+CH4719,12,2021-09-14,Facturation erronée,Faible fidélité,
+CH3681,14,2020-12-20,Problème technique,Réduction d’activité,2022-07-14
+CH7243,20,2020-06-24,Problème technique,Perte financière,
+CH9135,24,2020-05-21,Problème de couverture,Perte financière,
+CH8914,37,2020-03-14,Facturation erronée,Réduction d’activité,2022-02-04
+CH7090,42,2022-08-07,Problème technique,Faible fidélité,
+CH1514,64,2020-07-08,Problème technique,Perte financière,
+CH9629,68,2021-07-13,Problème de couverture,Réduction d’activité,2024-02-01
+CH8260,75,2023-10-19,Problème technique,Faible fidélité,2022-01-11
+CH2442,79,2023-09-26,Problème technique,Réduction d’activité,
+CH7706,80,2025-01-08,Problème technique,Réduction d’activité,
+CH1320,85,2020-03-25,Service client insatisfaisant,Réduction d’activité,
+CH1211,93,2022-11-25,Problème technique,Perte financière,
+CH3610,95,2020-08-08,Facturation erronée,Réduction d’activité,
+CH2675,99,2023-12-01,Problème de couverture,Faible fidélité,2021-10-29
+CH3024,112,2024-09-01,Facturation erronée,Faible fidélité,2023-11-04
+CH6125,116,2021-11-01,Problème technique,Perte financière,
+CH4798,117,2021-10-02,Problème technique,Faible fidélité,2020-05-06
+CH8079,137,2022-08-01,Facturation erronée,Faible fidélité,
+CH2361,141,2021-07-14,Facturation erronée,Réduction d’activité,2021-07-17
+CH6435,145,2020-12-29,Problème technique,Perte financière,
+CH7012,151,2020-06-10,Service client insatisfaisant,Perte financière,
+CH5608,153,2021-01-15,Facturation erronée,Réduction d’activité,
+CH3868,155,2025-01-03,Facturation erronée,Faible fidélité,
+CH7919,156,2020-04-06,Facturation erronée,Perte financière,2023-04-28
+CH9943,159,2024-09-18,Problème de couverture,Faible fidélité,2020-12-27
+CH2914,166,2021-11-08,Problème de couverture,Faible fidélité,
+CH4400,168,2022-03-03,Problème de couverture,Perte financière,2024-03-28
+CH5603,169,2022-11-28,Problème technique,Perte financière,2021-12-11
+CH2483,174,2021-08-20,Problème technique,Perte financière,2023-01-16
+CH7830,183,2021-01-27,Problème de couverture,Faible fidélité,2023-08-02
+CH5922,186,2022-07-24,Facturation erronée,Réduction d’activité,2023-04-17
+CH8855,191,2022-02-14,Problème de couverture,Perte financière,2024-03-20
+CH9872,199,2023-11-06,Problème technique,Perte financière,2022-08-04
+CH5265,201,2020-03-26,Problème de couverture,Réduction d’activité,
+CH4429,204,2022-12-14,Problème de couverture,Faible fidélité,
+CH2444,225,2023-08-14,Facturation erronée,Réduction d’activité,2023-06-01
+CH7444,227,2021-03-27,Service client insatisfaisant,Réduction d’activité,
+CH8421,236,2022-11-01,Problème technique,Perte financière,
+CH7602,244,2022-10-06,Problème technique,Réduction d’activité,
+CH2707,245,2023-09-05,Facturation erronée,Perte financière,
+CH8295,254,2021-12-01,Service client insatisfaisant,Faible fidélité,
+CH2794,256,2024-09-18,Problème de couverture,Faible fidélité,2022-04-29
+CH3448,258,2022-01-17,Problème technique,Faible fidélité,2023-02-01
+CH9539,268,2021-07-25,Problème technique,Perte financière,
+CH5540,272,2021-11-19,Facturation erronée,Perte financière,
+CH7717,282,2023-08-01,Problème de couverture,Perte financière,
+CH1273,297,2021-07-30,Facturation erronée,Perte financière,
+CH3742,298,2023-01-08,Facturation erronée,Réduction d’activité,
+CH7415,308,2020-02-14,Problème technique,Réduction d’activité,
+CH9335,326,2020-07-08,Service client insatisfaisant,Réduction d’activité,2021-03-29
+CH7741,342,2020-07-02,Service client insatisfaisant,Réduction d’activité,2023-07-27
+CH7624,344,2021-01-24,Problème de couverture,Réduction d’activité,2023-10-07
+CH2965,350,2024-06-11,Service client insatisfaisant,Perte financière,2020-09-14
+CH7389,353,2023-01-28,Service client insatisfaisant,Réduction d’activité,
+CH8893,355,2024-09-22,Problème de couverture,Réduction d’activité,2024-03-10
+CH4267,356,2021-02-11,Service client insatisfaisant,Perte financière,
+CH2721,357,2023-12-19,Facturation erronée,Perte financière,
+CH3441,362,2022-02-15,Problème technique,Réduction d’activité,
+CH6039,364,2024-04-21,Problème de couverture,Perte financière,2023-12-13
+CH8972,368,2024-04-29,Facturation erronée,Perte financière,2024-11-04
+CH8181,369,2024-10-09,Problème technique,Perte financière,
+CH9215,376,2024-11-16,Service client insatisfaisant,Réduction d’activité,2024-02-02
+CH7488,383,2022-05-19,Problème de couverture,Faible fidélité,
+CH2829,384,2020-02-18,Problème de couverture,Perte financière,2024-01-01
+CH5055,391,2023-04-11,Facturation erronée,Faible fidélité,2024-02-17
+CH9372,395,2023-03-13,Facturation erronée,Faible fidélité,2020-05-24
+CH5339,399,2024-01-14,Problème technique,Réduction d’activité,
+CH2454,403,2021-09-08,Service client insatisfaisant,Perte financière,
+CH4867,407,2022-07-04,Service client insatisfaisant,Faible fidélité,2022-02-06
+CH1861,410,2022-05-15,Problème technique,Réduction d’activité,2021-04-18
+CH1618,411,2024-02-04,Service client insatisfaisant,Faible fidélité,2020-08-26
+CH9461,417,2024-05-02,Facturation erronée,Perte financière,
+CH2011,418,2023-08-08,Service client insatisfaisant,Perte financière,2024-02-02
+CH1883,428,2023-10-15,Service client insatisfaisant,Faible fidélité,
+CH3411,430,2021-05-31,Problème technique,Perte financière,2024-11-04
+CH8717,431,2024-11-03,Service client insatisfaisant,Réduction d’activité,2020-03-30
+CH9735,432,2021-06-04,Service client insatisfaisant,Perte financière,2022-06-02
+CH1170,449,2021-04-25,Problème technique,Faible fidélité,2021-08-08
+CH2187,451,2022-07-25,Service client insatisfaisant,Réduction d’activité,
+CH1913,455,2024-06-11,Problème de couverture,Réduction d’activité,
+CH8096,461,2023-01-10,Problème de couverture,Perte financière,2022-01-24
+CH3299,466,2024-11-07,Problème de couverture,Réduction d’activité,
+CH9812,471,2023-12-12,Problème de couverture,Réduction d’activité,2023-02-02
+CH5317,491,2023-11-28,Problème technique,Faible fidélité,2022-06-21
+CH3820,494,2023-12-28,Facturation erronée,Réduction d’activité,
+CH8405,496,2023-02-01,Service client insatisfaisant,Réduction d’activité,
+CH1593,499,2022-01-02,Service client insatisfaisant,Réduction d’activité,
+CH7663,500,2021-12-10,Problème technique,Perte financière,2022-09-29
+CH7402,505,2022-09-01,Problème technique,Perte financière,2024-01-04
+CH1026,516,2023-03-19,Service client insatisfaisant,Perte financière,
+CH1723,518,2022-04-10,Facturation erronée,Faible fidélité,2024-06-03
+CH7204,521,2020-02-22,Service client insatisfaisant,Faible fidélité,
+CH4547,525,2021-04-11,Service client insatisfaisant,Réduction d’activité,
+CH8936,535,2020-06-12,Service client insatisfaisant,Perte financière,
+CH1751,539,2024-11-15,Problème technique,Réduction d’activité,
+CH7005,540,2021-08-23,Problème de couverture,Perte financière,
+CH2480,541,2023-10-26,Facturation erronée,Perte financière,
+CH9175,550,2020-08-12,Service client insatisfaisant,Perte financière,
+CH6844,551,2020-12-08,Facturation erronée,Faible fidélité,2020-03-11
+CH7135,565,2024-09-06,Problème technique,Perte financière,2020-10-29
+CH9828,567,2022-03-04,Facturation erronée,Réduction d’activité,2023-12-25
+CH3617,573,2021-04-13,Problème de couverture,Réduction d’activité,
+CH8002,574,2020-07-10,Problème technique,Faible fidélité,2022-08-19
+CH3589,577,2024-07-22,Facturation erronée,Perte financière,2021-03-22
+CH3129,580,2024-09-02,Facturation erronée,Perte financière,2024-01-26
+CH5743,582,2024-03-11,Problème de couverture,Réduction d’activité,
+CH6651,583,2020-05-04,Service client insatisfaisant,Perte financière,
+CH7452,584,2021-09-17,Problème de couverture,Réduction d’activité,
+CH5487,585,2024-03-18,Problème technique,Perte financière,2021-08-01
+CH4736,589,2020-07-20,Facturation erronée,Réduction d’activité,2024-02-06
+CH4739,590,2021-02-19,Problème technique,Réduction d’activité,
+CH1845,603,2022-08-03,Service client insatisfaisant,Réduction d’activité,
+CH9863,609,2022-05-18,Problème technique,Faible fidélité,
+CH7367,610,2023-01-11,Problème technique,Perte financière,2022-08-05
+CH5523,613,2023-10-08,Problème technique,Perte financière,2022-11-01
+CH5461,618,2021-08-01,Facturation erronée,Perte financière,2022-09-13
+CH9433,621,2023-10-12,Problème technique,Réduction d’activité,
+CH2094,624,2021-01-11,Service client insatisfaisant,Réduction d’activité,
+CH8282,632,2020-12-20,Facturation erronée,Perte financière,
+CH2464,633,2020-12-24,Problème de couverture,Perte financière,
+CH9395,645,2023-06-10,Facturation erronée,Perte financière,
+CH4739,646,2025-01-12,Problème de couverture,Faible fidélité,
+CH3587,648,2024-10-12,Facturation erronée,Réduction d’activité,
+CH9284,661,2021-06-13,Service client insatisfaisant,Faible fidélité,
+CH9250,668,2024-01-18,Facturation erronée,Perte financière,
+CH5327,670,2024-06-18,Service client insatisfaisant,Réduction d’activité,
+CH8649,672,2020-04-03,Problème de couverture,Réduction d’activité,2024-09-07
+CH6851,674,2022-01-08,Service client insatisfaisant,Perte financière,
+CH7678,676,2024-06-10,Problème technique,Faible fidélité,2025-01-17
+CH7438,680,2022-02-04,Problème technique,Perte financière,2023-01-04
+CH8303,682,2024-04-08,Facturation erronée,Perte financière,2022-06-06
+CH9641,691,2020-08-20,Facturation erronée,Réduction d’activité,
+CH2843,695,2021-02-16,Facturation erronée,Perte financière,2021-12-03
+CH1150,700,2023-11-10,Facturation erronée,Faible fidélité,
+CH1694,701,2021-03-14,Problème de couverture,Réduction d’activité,2024-05-20
+CH5955,706,2022-12-29,Facturation erronée,Faible fidélité,2023-05-07
+CH7059,707,2021-03-16,Facturation erronée,Faible fidélité,2023-12-07
+CH5483,711,2023-08-17,Problème de couverture,Réduction d’activité,
+CH4344,712,2021-01-30,Problème de couverture,Réduction d’activité,2020-07-03
+CH8841,721,2021-06-18,Facturation erronée,Réduction d’activité,
+CH4800,722,2023-02-12,Problème de couverture,Faible fidélité,
+CH8269,724,2021-10-22,Service client insatisfaisant,Perte financière,
+CH7873,725,2024-04-05,Service client insatisfaisant,Réduction d’activité,
+CH6372,729,2024-06-11,Facturation erronée,Faible fidélité,2020-03-22
+CH3318,730,2022-07-28,Service client insatisfaisant,Réduction d’activité,2024-10-03
+CH6406,737,2021-05-08,Facturation erronée,Perte financière,2021-01-17
+CH5524,739,2024-12-25,Facturation erronée,Faible fidélité,
+CH3523,740,2022-05-20,Problème technique,Réduction d’activité,2024-02-27
+CH8868,742,2023-08-03,Problème de couverture,Réduction d’activité,2023-02-13
+CH1319,754,2023-09-28,Facturation erronée,Faible fidélité,
+CH7948,757,2020-07-06,Facturation erronée,Réduction d’activité,
+CH8708,759,2022-09-29,Service client insatisfaisant,Perte financière,
+CH5065,761,2023-02-25,Service client insatisfaisant,Faible fidélité,
+CH6094,764,2023-03-31,Facturation erronée,Perte financière,2020-11-01
+CH9806,767,2020-07-06,Service client insatisfaisant,Faible fidélité,
+CH8714,771,2022-02-26,Service client insatisfaisant,Réduction d’activité,
+CH8751,774,2021-04-21,Facturation erronée,Faible fidélité,2022-03-14
+CH1168,792,2024-11-09,Problème de couverture,Faible fidélité,
+CH5678,798,2023-10-01,Problème de couverture,Perte financière,
+CH1545,802,2020-03-18,Facturation erronée,Perte financière,
+CH9697,806,2024-10-12,Service client insatisfaisant,Réduction d’activité,
+CH6699,809,2020-08-28,Problème technique,Faible fidélité,
+CH2591,810,2021-09-10,Service client insatisfaisant,Perte financière,2023-08-27
+CH3948,820,2020-03-26,Problème de couverture,Faible fidélité,2023-02-14
+CH3252,823,2023-05-09,Service client insatisfaisant,Perte financière,2023-09-15
+CH4015,824,2023-03-05,Service client insatisfaisant,Perte financière,
+CH2915,826,2022-01-14,Facturation erronée,Réduction d’activité,2023-03-23
+CH3669,832,2021-06-02,Problème technique,Perte financière,2023-10-28
+CH1432,844,2024-02-04,Service client insatisfaisant,Réduction d’activité,2022-12-10
+CH1054,846,2021-07-15,Problème de couverture,Perte financière,2023-06-08
+CH5054,847,2024-02-11,Problème de couverture,Faible fidélité,
+CH5813,848,2021-11-16,Problème technique,Faible fidélité,2021-08-19
+CH1974,849,2022-01-23,Problème de couverture,Réduction d’activité,2023-12-05
+CH2830,856,2021-12-12,Problème technique,Réduction d’activité,
+CH7848,859,2024-05-17,Facturation erronée,Faible fidélité,
+CH6081,862,2020-04-06,Facturation erronée,Faible fidélité,2024-11-05
+CH5701,870,2022-09-29,Facturation erronée,Perte financière,2023-08-29
+CH3686,871,2021-04-30,Problème technique,Perte financière,
+CH9488,872,2023-01-16,Service client insatisfaisant,Perte financière,
+CH6645,877,2023-09-07,Facturation erronée,Faible fidélité,
+CH8553,880,2021-08-17,Problème de couverture,Faible fidélité,
+CH8700,894,2024-09-12,Problème technique,Faible fidélité,
+CH4002,904,2024-10-17,Problème de couverture,Réduction d’activité,2021-01-08
+CH1730,907,2022-03-04,Problème technique,Réduction d’activité,2022-11-27
+CH7457,909,2023-06-24,Problème technique,Réduction d’activité,
+CH1454,917,2022-07-25,Problème technique,Faible fidélité,2023-06-01
+CH9137,927,2022-01-09,Service client insatisfaisant,Réduction d’activité,2020-05-07
+CH4707,931,2024-02-12,Problème de couverture,Réduction d’activité,
+CH9204,932,2024-04-07,Problème technique,Faible fidélité,2020-06-10
+CH6578,935,2023-01-29,Service client insatisfaisant,Perte financière,2020-08-05
+CH9414,937,2021-04-02,Service client insatisfaisant,Faible fidélité,2020-08-21
+CH1756,939,2020-05-15,Problème de couverture,Perte financière,
+CH9500,945,2020-02-07,Problème de couverture,Réduction d’activité,
+CH2163,951,2020-01-31,Facturation erronée,Perte financière,2024-02-02
+CH1454,954,2020-05-12,Facturation erronée,Perte financière,2020-01-19
+CH6395,961,2021-02-20,Problème technique,Faible fidélité,
+CH3275,964,2021-10-04,Problème de couverture,Perte financière,
+CH5450,969,2024-11-20,Problème de couverture,Réduction d’activité,
+CH9467,971,2021-05-09,Service client insatisfaisant,Faible fidélité,
+CH4206,977,2020-07-14,Problème technique,Perte financière,
+CH5381,978,2022-12-23,Problème de couverture,Perte financière,2020-05-18
+CH3062,983,2023-02-07,Problème technique,Réduction d’activité,2022-09-11
+CH7792,988,2023-06-15,Problème technique,Réduction d’activité,2023-08-31
+CH1260,989,2020-09-01,Problème technique,Réduction d’activité,2021-04-11
+CH2877,991,2024-12-20,Service client insatisfaisant,Perte financière,2023-12-31
+CH2261,993,2021-06-16,Problème de couverture,Perte financière,2024-10-04
+CH8330,997,2020-06-29,Problème technique,Perte financière,
+CH4167,998,2024-05-11,Problème de couverture,Perte financière,

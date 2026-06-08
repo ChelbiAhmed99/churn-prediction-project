@@ -1,0 +1,5 @@
+﻿tranche_satisfaction,nb_clients,nb_churnes,revenu_moyen,taux_churn_pct
+Tres insatisfait (1-2),252,111,464.35,44.05
+Insatisfait (2-3),552,225,470.28,40.76
+Neutre (3-4),467,219,478.41,46.9
+Satisfait (4-5),151,78,504.21,51.66

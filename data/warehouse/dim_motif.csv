@@ -1,0 +1,13 @@
+﻿Motif_ID,Motif_Churn,Impact_Churn,categorie_motif
+1,Problème de couverture,Réduction dactivité,Reseau
+2,Service client insatisfaisant,Faible fidélité,Service
+3,Facturation erronée,Faible fidélité,Commercial
+4,Problème technique,Réduction dactivité,Technique
+5,Problème technique,Perte financière,Technique
+6,Problème de couverture,Perte financière,Reseau
+7,Facturation erronée,Réduction dactivité,Commercial
+8,Problème technique,Faible fidélité,Technique
+9,Service client insatisfaisant,Réduction dactivité,Service
+10,Problème de couverture,Faible fidélité,Reseau
+11,Service client insatisfaisant,Perte financière,Service
+12,Facturation erronée,Perte financière,Commercial

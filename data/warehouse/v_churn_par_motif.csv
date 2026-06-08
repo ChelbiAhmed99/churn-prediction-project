@@ -1,0 +1,13 @@
+﻿Motif_Churn,categorie_motif,Impact_Churn,nb_clients,pct_du_total_churn
+Problème technique,Technique,Faible fidélité,56,8.85
+Problème technique,Technique,Réduction dactivité,56,8.85
+Problème technique,Technique,Perte financière,56,8.85
+Facturation erronée,Commercial,Faible fidélité,55,8.69
+Facturation erronée,Commercial,Perte financière,55,8.69
+Facturation erronée,Commercial,Réduction dactivité,55,8.69
+Problème de couverture,Reseau,Faible fidélité,50,7.9
+Problème de couverture,Reseau,Réduction dactivité,50,7.9
+Problème de couverture,Reseau,Perte financière,50,7.9
+Service client insatisfaisant,Service,Faible fidélité,50,7.9
+Service client insatisfaisant,Service,Perte financière,50,7.9
+Service client insatisfaisant,Service,Réduction dactivité,50,7.9
